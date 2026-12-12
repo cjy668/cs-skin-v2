@@ -1,0 +1,27 @@
+{
+ "v": 2,
+ "at": 1793717856678,
+ "atText": "2026-11-03 22:57:36",
+ "script": "cs-quant/dead_detector.cjs (DEPRECATED)",
+ "deprecated": true,
+ "replacedBy": "data/supply-dead.json",
+ "replacementScript": "cs-quant/supply_dead_detector.cjs",
+ "status": "DEPRECATED — 价格跌幅口径已被 DiD 否定（台账 M41），本文件不再含任何 dead 名单，也不再被任何脚本读取。",
+ "reason": "用户原话「真死不是跌了，是没人接了」。旧口径把「跌得多」当「死了」，全池判出 758 个 dead（占 71%），用历史快照做匹配对照 DiD 检验后无预测力 → 判据换成纯供给端 S1/S2/S4（≥3 = dead，全池 27）。",
+ "userQuote": "真死不是跌了，是没人接了",
+ "archive": {
+  "file": "data/_deprecated/dead-items-price-criterion-20261103.json",
+  "note": "旧口径的完整证据链（758 dead / 267 dying / 48 alive）原样留档，供复核与反例引用；不要再驱动任何页面或列表。"
+ },
+ "counts": {
+  "dead": 0,
+  "dying": 0,
+  "alive": 0,
+  "items": 0,
+  "note": "本文件不参与判定；真实计数见 data/supply-dead.json"
+ },
+ "readers": [
+  "（无）已全部改读 cs-quant/dead_lib.cjs → data/supply-dead.json"
+ ],
+ "items": []
+}

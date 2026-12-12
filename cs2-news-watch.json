@@ -1,0 +1,144 @@
+{
+ "v": 1,
+ "at": 1797077060011,
+ "atText": "2026-12-12 20:04:20",
+ "src": "Steam ISteamNews API + RSS",
+ "usedSources": [
+  "ISteamNews",
+  "RSS(对账)"
+ ],
+ "cadenceMin": 30,
+ "staleAfterMin": 90,
+ "windowDays": 7,
+ "task": {
+  "name": "CSQuant_UpdateWatch",
+  "registered": true,
+  "checkedAt": 1797077062225,
+  "note": "计划任务已注册（每 30 分钟巡检）"
+ },
+ "lastSeen": "1851095567592272",
+ "lastSeenTitle": "Playoffs at the PGL Singapore Major",
+ "lastSeenDate": "2026-12-08",
+ "lastSeenAtText": "2026-12-09 01:21:42",
+ "lastSeenUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
+ "newCount": 0,
+ "firstRun": false,
+ "lastKnownDate": "2026-12-08",
+ "hist": {
+  "updatesTotal": 265,
+  "coreEventDates": 27,
+  "syncJumpCount": 1,
+  "syncJumpDate": "2025-10-22",
+  "syncJumpReaction": "2025-10-23",
+  "syncJumpMedPct": -29.4,
+  "eventsInClassTable": 27
+ },
+ "caveat": "本机只能检测到【有更新】（标题/时间/链接/关键词），无法预测这次更新会让哪些品涨跌。历史 27 个「结构性改变/供给冲击」更新里，只有 1 个（2025-10-22 五合一）造成全池级急跌（反应日 2025-10-23 全池中位 -29.4%）。",
+ "itemCaveat": "这是【类比】不是预测；历史 27 个「结构性改变/供给冲击」更新里，只有 1 个造成全池急跌。",
+ "checked": {
+  "feedItems": 100,
+  "officialItems": 86,
+  "newItems": 0,
+  "recentItems": 1,
+  "rssItems": 10
+ },
+ "sourceStatus": [
+  {
+   "name": "Steam ISteamNews API",
+   "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=730&maxlength=0&count=100",
+   "ok": true,
+   "status": 200,
+   "bytes": 182252,
+   "ms": 2151,
+   "attempts": 1,
+   "error": null
+  },
+  {
+   "name": "Steam 中文 RSS",
+   "url": "https://store.steampowered.com/feeds/news/app/730/?cc=CN&l=schinese",
+   "ok": true,
+   "status": 200,
+   "bytes": 28047,
+   "ms": 752,
+   "attempts": 1,
+   "error": null
+  }
+ ],
+ "crossCheck": {
+  "apiNewestDate": "2026-12-08",
+  "rssNewestDate": "2026-12-08",
+  "agree": true,
+  "note": "两个源的最新公告日期一致"
+ },
+ "items": [],
+ "recent": [
+  {
+   "gid": "1851095567592272",
+   "title": "Playoffs at the PGL Singapore Major",
+   "titleZh": null,
+   "date": "2026-12-08",
+   "dateLocal": "2026-12-09",
+   "at": 1796750502000,
+   "atText": "2026-12-09 01:21:42",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
+   "summary": "https://clan.fastly.steamstatic.com/images/3381077/337a1000a0f1527221309a0505207d3b464f07de.png The Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship. In Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team Spirit were the last three teams in with 3-2 records.…",
+   "level": "供给级",
+   "confidence": "low",
+   "matchedKeywords": [
+    "Sticker",
+    "Major",
+    "Pick'Em",
+    "Tournament"
+   ],
+   "levelBasis": "强机制 0 个（无）· 机制词 0 个 · 供给 1 个 · 赛事 3 个 · 噪声 0 个",
+   "mechanismHits": [],
+   "strongMechanismHits": [],
+   "supplyHits": [
+    "Sticker"
+   ],
+   "eventHits": [
+    "Major",
+    "Pick'Em",
+    "Tournament"
+   ],
+   "noiseHits": [],
+   "alreadyKnown": true,
+   "similarEvents": [
+    {
+     "date": "2025-11-12",
+     "title": "Budapest 2025 Major",
+     "similarity": 0.677,
+     "eventDate": null,
+     "eventClass": null,
+     "eventTitle": null,
+     "reactionDay": null,
+     "medPct": null,
+     "note": "该事件不在事件分类表里（没有全池价格效应记录）"
+    },
+    {
+     "date": "2024-12-14",
+     "title": "在上海加冕冠军",
+     "similarity": 0.675,
+     "eventDate": null,
+     "eventClass": null,
+     "eventTitle": null,
+     "reactionDay": null,
+     "medPct": null,
+     "note": "该事件不在事件分类表里（没有全池价格效应记录）"
+    },
+    {
+     "date": "2025-05-22",
+     "title": "Austin 2025 Major",
+     "similarity": 0.674,
+     "eventDate": null,
+     "eventClass": null,
+     "eventTitle": null,
+     "reactionDay": null,
+     "medPct": null,
+     "note": "该事件不在事件分类表里（没有全池价格效应记录）"
+    }
+   ],
+   "caveat": "这是【类比】不是预测；历史 27 个「结构性改变/供给冲击」更新里，只有 1 个造成全池急跌。"
+  }
+ ]
+}

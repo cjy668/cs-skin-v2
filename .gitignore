@@ -1,0 +1,11 @@
+# 个人数据 / 凭证：永不进仓库（2026-12-12 重建）
+portfolio.json
+exit-board.json
+my-portfolio*.json
+holdings-analysis.json
+portfolio-risk.json
+inspect-portfolio.json
+_private/
+*_token.txt
+github_token.txt
+.env
