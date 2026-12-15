@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": 1797327360987,
- "atText": "2026-12-15 17:36:00",
+ "at": 1797338562123,
+ "atText": "2026-12-15 20:42:42",
  "refDate": "2026-12-13",
  "script": "cs-quant/building_list.cjs",
  "purpose": "「正在建的」统一列表：只收通过历史验证的类型（|DiD| ≥ 5pp 且 p ≤ 0.05 且方向为正）；没通过的如实排除并写明原因。",
@@ -109,12 +109,12 @@
    "dN7": 0.6599,
    "dP7": -0.1357,
    "listedNow": 493,
-   "buyNow": 93,
+   "buyNow": 89,
    "listedSurge": -0.1721,
    "priceChg60": 1.1732,
    "listedDropFromHigh": -0.2782,
    "concDecline": 0,
-   "buy7Chg": -0.07,
+   "buy7Chg": -0.13,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "alive",
@@ -170,7 +170,7 @@
     "在售距 60 日高 -27.8%",
     "在售 7 日 +66.0%",
     "价格 7 日 -13.6%，60 日 +117.3%",
-    "求购 7 日 -7.0%（93.0 单）",
+    "求购 7 日 -13.0%（87.0 单）",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
@@ -193,12 +193,12 @@
    "dN7": -0.0641,
    "dP7": -0.0388,
    "listedNow": 1169,
-   "buyNow": 88.5,
+   "buyNow": 86,
    "listedSurge": 0.4725,
    "priceChg60": 0.1136,
    "listedDropFromHigh": -0.1117,
    "concDecline": 0,
-   "buy7Chg": 0.3378,
+   "buy7Chg": 0.2162,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -254,7 +254,7 @@
     "在售距 60 日高 -11.2%",
     "在售 7 日 -6.4%",
     "价格 7 日 -3.9%，60 日 +11.4%",
-    "求购 7 日 +33.8%（99.0 单）",
+    "求购 7 日 +21.6%（90.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -277,12 +277,12 @@
    "dN7": 0.472,
    "dP7": -0.0823,
    "listedNow": 1185,
-   "buyNow": 90.5,
+   "buyNow": 88.5,
    "listedSurge": 0.2222,
    "priceChg60": -0.3783,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.2386,
+   "buy7Chg": 0.0114,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -338,7 +338,7 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +47.2%",
     "价格 7 日 -8.2%，60 日 -37.8%",
-    "求购 7 日 +23.9%（109.0 单）",
+    "求购 7 日 +1.1%（89.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -445,12 +445,12 @@
    "dN7": 0.6541,
    "dP7": 0.0186,
    "listedNow": 306,
-   "buyNow": 25,
+   "buyNow": 23.5,
    "listedSurge": -0.0316,
    "priceChg60": -0.0059,
    "listedDropFromHigh": -0.0642,
    "concDecline": 0,
-   "buy7Chg": 0.4,
+   "buy7Chg": 0.3,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "alive",
@@ -459,10 +459,10 @@
    "roomGainMed": 2.6812,
    "roomPairs": 2,
    "dying": false,
-   "score": 93.52,
+   "score": 93.28,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.7999,
+    "liquidity": 0.7931,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -506,7 +506,7 @@
     "在售距 60 日高 -6.4%",
     "在售 7 日 +65.4%",
     "价格 7 日 +1.9%，60 日 -0.6%",
-    "求购 7 日 +40.0%（28.0 单）",
+    "求购 7 日 +30.0%（26.0 单）",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
@@ -614,12 +614,12 @@
    "dN7": 0.5527,
    "dP7": 0.1667,
    "listedNow": 722,
-   "buyNow": 12,
+   "buyNow": 12.5,
    "listedSurge": 0.9561,
    "priceChg60": -0.3517,
    "listedDropFromHigh": -0.045,
    "concDecline": 2,
-   "buy7Chg": 0.2,
+   "buy7Chg": 0.4,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "alive",
@@ -628,10 +628,10 @@
    "roomGainMed": 1.4311,
    "roomPairs": 3,
    "dying": false,
-   "score": 85.53,
+   "score": 85.67,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.785,
+    "liquidity": 0.7893,
     "room": 0.7156,
     "dyingPenalty": 1
    },
@@ -675,7 +675,7 @@
     "在售距 60 日高 -4.5%",
     "在售 7 日 +55.3%（连续下降 2 天）",
     "价格 7 日 +16.7%，60 日 -35.2%",
-    "求购 7 日 +20.0%（12.0 单）",
+    "求购 7 日 +40.0%（14.0 单）",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
@@ -871,7 +871,7 @@
    "priceChg60": 0.4883,
    "listedDropFromHigh": -0.0033,
    "concDecline": 1,
-   "buy7Chg": 0.4483,
+   "buy7Chg": 0.1552,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "alive",
@@ -927,7 +927,7 @@
     "在售距 60 日高 -0.3%",
     "在售 7 日 +37.2%",
     "价格 7 日 -0.2%，60 日 +48.8%",
-    "求购 7 日 +44.8%（84.0 单）",
+    "求购 7 日 +15.5%（67.0 单）",
     "近10日 +77.9%",
     "近30日在售较峰后 −23.3%",
     "阶段：拉升末期"
@@ -952,12 +952,12 @@
    "dN7": 0.3427,
    "dP7": -0.073,
    "listedNow": 1152,
-   "buyNow": 33.5,
+   "buyNow": 33,
    "listedSurge": -0.1707,
    "priceChg60": -0.0452,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.4828,
+   "buy7Chg": 0.2414,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -966,10 +966,10 @@
    "roomGainMed": 9.616,
    "roomPairs": 1,
    "dying": false,
-   "score": 84.86,
+   "score": 84.81,
    "scoreParts": {
     "strength": 0.7427,
-    "liquidity": 0.904,
+    "liquidity": 0.9024,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -1013,7 +1013,7 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +34.3%",
     "价格 7 日 -7.3%，60 日 -4.5%",
-    "求购 7 日 +48.3%（43.0 单）",
+    "求购 7 日 +24.1%（36.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -1041,7 +1041,7 @@
    "priceChg60": 0.461,
    "listedDropFromHigh": -0.2083,
    "concDecline": 0,
-   "buy7Chg": 0.7222,
+   "buy7Chg": 0.3889,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -1097,7 +1097,7 @@
     "在售距 60 日高 -20.8%",
     "在售 7 日 +62.2%",
     "价格 7 日 +10.3%，60 日 +46.1%",
-    "求购 7 日 +72.2%（62.0 单）",
+    "求购 7 日 +38.9%（50.0 单）",
     "近10日 +31.9%",
     "阶段：平静"
    ],
@@ -1121,12 +1121,12 @@
    "dN7": 0.3213,
    "dP7": -0.2222,
    "listedNow": 1316,
-   "buyNow": 35.5,
+   "buyNow": 34,
    "listedSurge": -0.1487,
    "priceChg60": 0.4079,
    "listedDropFromHigh": -0.0223,
    "concDecline": 1,
-   "buy7Chg": 0.3448,
+   "buy7Chg": 0.3103,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -1135,10 +1135,10 @@
    "roomGainMed": 2.8258,
    "roomPairs": 1,
    "dying": false,
-   "score": 83.93,
+   "score": 83.8,
    "scoreParts": {
     "strength": 0.7213,
-    "liquidity": 0.9105,
+    "liquidity": 0.9057,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -1182,7 +1182,7 @@
     "在售距 60 日高 -2.2%",
     "在售 7 日 +32.1%",
     "价格 7 日 -22.2%，60 日 +40.8%",
-    "求购 7 日 +34.5%（39.0 单）",
+    "求购 7 日 +31.0%（38.0 单）",
     "阶段：回落"
    ],
    "asOf": "2026-12-13",
@@ -1210,7 +1210,7 @@
    "priceChg60": 0.3154,
    "listedDropFromHigh": -0.0433,
    "concDecline": 0,
-   "buy7Chg": 0.4583,
+   "buy7Chg": 0.5417,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "alive",
@@ -1266,7 +1266,7 @@
     "在售距 60 日高 -4.3%",
     "在售 7 日 +32.9%",
     "价格 7 日 +10.3%，60 日 +31.5%",
-    "求购 7 日 +45.8%（35.0 单）",
+    "求购 7 日 +54.2%（37.0 单）",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
@@ -1294,7 +1294,7 @@
    "priceChg60": -0.2245,
    "listedDropFromHigh": -0.1917,
    "concDecline": 0,
-   "buy7Chg": 0.4902,
+   "buy7Chg": 0.2745,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -1350,7 +1350,7 @@
     "在售距 60 日高 -19.2%",
     "在售 7 日 -6.5%",
     "价格 7 日 +1.1%，60 日 -22.5%",
-    "求购 7 日 +49.0%（76.0 单）",
+    "求购 7 日 +27.5%（65.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -1463,7 +1463,7 @@
    "priceChg60": 0.1557,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.2857,
+   "buy7Chg": 0.0357,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -1519,7 +1519,7 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +25.8%",
     "价格 7 日 -2.8%，60 日 +15.6%",
-    "求购 7 日 +28.6%（72.0 单）",
+    "求购 7 日 +3.6%（58.0 单）",
     "阶段：回落"
    ],
    "asOf": "2026-12-13",
@@ -1542,12 +1542,12 @@
    "dN7": 0.125,
    "dP7": -0.0813,
    "listedNow": 702,
-   "buyNow": 78,
+   "buyNow": 72.5,
    "listedSurge": 0.2265,
    "priceChg60": -0.3464,
    "listedDropFromHigh": -0.0539,
    "concDecline": 1,
-   "buy7Chg": 0.1571,
+   "buy7Chg": -0.0429,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -1556,10 +1556,10 @@
    "roomGainMed": 2.2787,
    "roomPairs": 4,
    "dying": false,
-   "score": 80.75,
+   "score": 80.55,
    "scoreParts": {
     "strength": 0.6265,
-    "liquidity": 0.9888,
+    "liquidity": 0.9806,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -1603,7 +1603,7 @@
     "在售距 60 日高 -5.4%",
     "在售 7 日 +12.5%",
     "价格 7 日 -8.1%，60 日 -34.6%",
-    "求购 7 日 +15.7%（81.0 单）",
+    "求购 7 日 -4.3%（67.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -1709,12 +1709,12 @@
    "dN7": 0.2161,
    "dP7": -0.1616,
    "listedNow": 816,
-   "buyNow": 65.5,
+   "buyNow": 63.5,
    "listedSurge": -0.1288,
    "priceChg60": -0.3346,
    "listedDropFromHigh": -0.0696,
    "concDecline": 0,
-   "buy7Chg": 0.2581,
+   "buy7Chg": 0.0484,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -1723,10 +1723,10 @@
    "roomGainMed": 9.8838,
    "roomPairs": 2,
    "dying": false,
-   "score": 79.9,
+   "score": 79.82,
    "scoreParts": {
     "strength": 0.6161,
-    "liquidity": 0.9789,
+    "liquidity": 0.9754,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -1770,7 +1770,7 @@
     "在售距 60 日高 -7.0%",
     "在售 7 日 +21.6%",
     "价格 7 日 -16.2%，60 日 -33.5%",
-    "求购 7 日 +25.8%（78.0 单）",
+    "求购 7 日 +4.8%（65.0 单）",
     "阶段：回落"
    ],
    "asOf": "2026-12-13",
@@ -1798,7 +1798,7 @@
    "priceChg60": 0.4248,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.1053,
+   "buy7Chg": 0.1579,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "alive",
@@ -1854,97 +1854,13 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +62.3%",
     "价格 7 日 -4.2%，60 日 +42.5%",
-    "求购 7 日 +10.5%（21.0 单）",
+    "求购 7 日 +15.8%（22.0 单）",
     "近10日 +65.9%",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
    "rank": 21
-  },
-  {
-   "gid": 1826,
-   "name": "P250 | 日式薄荷涂装 (崭新出厂)",
-   "caseName": "旭日收藏品",
-   "tier": "mid",
-   "price": 81.4,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2804,
-   "dP7": -0.0955,
-   "listedNow": 242,
-   "buyNow": 19,
-   "listedSurge": 0.1917,
-   "priceChg60": 0.2721,
-   "listedDropFromHigh": -0.0397,
-   "concDecline": 1,
-   "buy7Chg": 0.0476,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "控盘型",
-   "distribute": "low",
-   "roomGainMed": 2.0042,
-   "roomPairs": 3,
-   "dying": false,
-   "score": 77.21,
-   "scoreParts": {
-    "strength": 0.6804,
-    "liquidity": 0.7524,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +28.0%（价格 7 日 -9.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.4pp，p=0.005；DiD120 +6.2pp，p=0.0149）",
-   "history": {
-    "n": 47,
-    "events": [
-     {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": -0.3641,
-      "max120": 0.1039,
-      "dN7": 0.1333,
-      "listedSurge": 0.3487
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.33,
-      "max120": 0.163,
-      "dN7": 0.011,
-      "listedSurge": 0.3672
-     },
-     {
-      "date": "2026-08-19",
-      "variant": "A60",
-      "ret120": -0.3382,
-      "max120": 0.1488,
-      "dN7": -0.099,
-      "listedSurge": 0.4344
-     }
-    ],
-    "ret120Med": -0.0202,
-    "max120Med": 0.2904,
-    "doubleRate": 0.3191,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +19.2%",
-    "在售距 60 日高 -4.0%",
-    "在售 7 日 +28.0%",
-    "价格 7 日 -9.5%，60 日 +27.2%",
-    "求购 7 日 +4.8%（22.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-13",
-   "staleDays": 0,
-   "rank": 22
   },
   {
    "gid": 13452,
@@ -1967,7 +1883,7 @@
    "priceChg60": -0.001,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.4615,
+   "buy7Chg": 0.6154,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "alive",
@@ -2023,13 +1939,13 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +26.9%",
     "价格 7 日 +16.4%，60 日 -0.1%",
-    "求购 7 日 +46.2%（19.0 单）",
+    "求购 7 日 +61.5%（21.0 单）",
     "近10日 +24.0%",
     "阶段：拉升末期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 23
+   "rank": 22
   },
   {
    "gid": 582,
@@ -2047,12 +1963,12 @@
    "dN7": 0.2779,
    "dP7": -0.1605,
    "listedNow": 768,
-   "buyNow": 87.5,
+   "buyNow": 86,
    "listedSurge": -0.0072,
    "priceChg60": 0.0753,
    "listedDropFromHigh": -0.1332,
    "concDecline": 0,
-   "buy7Chg": 0.1959,
+   "buy7Chg": -0.0309,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -2108,12 +2024,12 @@
     "在售距 60 日高 -13.3%",
     "在售 7 日 +27.8%",
     "价格 7 日 -16.1%，60 日 +7.5%",
-    "求购 7 日 +19.6%（116.0 单）",
+    "求购 7 日 -3.1%（94.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 24
+   "rank": 23
   },
   {
    "gid": 13198,
@@ -2131,12 +2047,12 @@
    "dN7": 0.243,
    "dP7": -0.051,
    "listedNow": 1018,
-   "buyNow": 49.5,
+   "buyNow": 48,
    "listedSurge": 0.0325,
    "priceChg60": 0.0991,
    "listedDropFromHigh": -0.2217,
    "concDecline": 0,
-   "buy7Chg": 0.2857,
+   "buy7Chg": 0.1429,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -2145,10 +2061,10 @@
    "roomGainMed": 1.6752,
    "roomPairs": 2,
    "dying": false,
-   "score": 77.17,
+   "score": 77.08,
    "scoreParts": {
     "strength": 0.643,
-    "liquidity": 0.9475,
+    "liquidity": 0.9441,
     "room": 0.8376,
     "dyingPenalty": 1
    },
@@ -2192,8 +2108,92 @@
     "在售距 60 日高 -22.2%",
     "在售 7 日 +24.3%",
     "价格 7 日 -5.1%，60 日 +9.9%",
-    "求购 7 日 +28.6%（54.0 单）",
+    "求购 7 日 +14.3%（48.0 单）",
     "阶段：回落"
+   ],
+   "asOf": "2026-12-13",
+   "staleDays": 0,
+   "rank": 24
+  },
+  {
+   "gid": 1826,
+   "name": "P250 | 日式薄荷涂装 (崭新出厂)",
+   "caseName": "旭日收藏品",
+   "tier": "mid",
+   "price": 81.4,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2804,
+   "dP7": -0.0955,
+   "listedNow": 242,
+   "buyNow": 18,
+   "listedSurge": 0.1917,
+   "priceChg60": 0.2721,
+   "listedDropFromHigh": -0.0397,
+   "concDecline": 1,
+   "buy7Chg": -0.2381,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "控盘型",
+   "distribute": "low",
+   "roomGainMed": 2.0042,
+   "roomPairs": 3,
+   "dying": false,
+   "score": 77.03,
+   "scoreParts": {
+    "strength": 0.6804,
+    "liquidity": 0.7465,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +28.0%（价格 7 日 -9.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.4pp，p=0.005；DiD120 +6.2pp，p=0.0149）",
+   "history": {
+    "n": 47,
+    "events": [
+     {
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": -0.3641,
+      "max120": 0.1039,
+      "dN7": 0.1333,
+      "listedSurge": 0.3487
+     },
+     {
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": -0.33,
+      "max120": 0.163,
+      "dN7": 0.011,
+      "listedSurge": 0.3672
+     },
+     {
+      "date": "2026-08-19",
+      "variant": "A60",
+      "ret120": -0.3382,
+      "max120": 0.1488,
+      "dN7": -0.099,
+      "listedSurge": 0.4344
+     }
+    ],
+    "ret120Med": -0.0202,
+    "max120Med": 0.2904,
+    "doubleRate": 0.3191,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +19.2%",
+    "在售距 60 日高 -4.0%",
+    "在售 7 日 +28.0%",
+    "价格 7 日 -9.5%，60 日 +27.2%",
+    "求购 7 日 -23.8%（16.0 单）",
+    "阶段：平静"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
@@ -2220,7 +2220,7 @@
    "priceChg60": 0.3437,
    "listedDropFromHigh": -0.0036,
    "concDecline": 1,
-   "buy7Chg": 0.25,
+   "buy7Chg": 0.125,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -2276,7 +2276,7 @@
     "在售距 60 日高 -0.4%",
     "在售 7 日 +31.6%",
     "价格 7 日 -17.4%，60 日 +34.4%",
-    "求购 7 日 +25.0%（10.0 单）",
+    "求购 7 日 +12.5%（9.0 单）",
     "近10日 +80.9%",
     "阶段：平静"
    ],
@@ -2300,12 +2300,12 @@
    "dN7": 0.2451,
    "dP7": -0.0645,
    "listedNow": 254,
-   "buyNow": 28,
+   "buyNow": 26,
    "listedSurge": -0.0612,
    "priceChg60": 1.4163,
    "listedDropFromHigh": -0.8073,
    "concDecline": 0,
-   "buy7Chg": 0.1935,
+   "buy7Chg": -0.2258,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -2314,10 +2314,10 @@
    "roomGainMed": 3.6794,
    "roomPairs": 3,
    "dying": false,
-   "score": 76.74,
+   "score": 76.5,
    "scoreParts": {
     "strength": 0.6451,
-    "liquidity": 0.7984,
+    "liquidity": 0.7902,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -2361,7 +2361,7 @@
     "在售距 60 日高 -80.7%",
     "在售 7 日 +24.5%",
     "价格 7 日 -6.5%，60 日 +141.6%",
-    "求购 7 日 +19.4%（37.0 单）",
+    "求购 7 日 -22.6%（24.0 单）",
     "阶段：平静"
    ],
    "asOf": "2026-12-13",
@@ -2384,12 +2384,12 @@
    "dN7": 0.2074,
    "dP7": -0.0526,
    "listedNow": 262,
-   "buyNow": 46.5,
+   "buyNow": 46,
    "listedSurge": -0.0877,
    "priceChg60": 0.0274,
    "listedDropFromHigh": -0.0542,
    "concDecline": 0,
-   "buy7Chg": 0.3519,
+   "buy7Chg": 0.037,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "alive",
@@ -2398,10 +2398,10 @@
    "roomGainMed": 2.6612,
    "roomPairs": 0,
    "dying": false,
-   "score": 76.29,
+   "score": 76.26,
    "scoreParts": {
     "strength": 0.6074,
-    "liquidity": 0.857,
+    "liquidity": 0.8558,
     "room": 1,
     "dyingPenalty": 1
    },
@@ -2445,7 +2445,7 @@
     "在售距 60 日高 -5.4%",
     "在售 7 日 +20.7%",
     "价格 7 日 -5.3%，60 日 +2.7%",
-    "求购 7 日 +35.2%（73.0 单）",
+    "求购 7 日 +3.7%（56.0 单）",
     "阶段：拉升末期"
    ],
    "asOf": "2026-12-13",
@@ -2623,6 +2623,91 @@
    "rank": 30
   },
   {
+   "gid": 13504,
+   "name": "MAC-10 | 策略 (崭新出厂)",
+   "caseName": "2021 殒命大厦收藏品",
+   "tier": "small",
+   "price": 14.5,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.3372,
+   "dP7": -0.1944,
+   "listedNow": 349,
+   "buyNow": 19,
+   "listedSurge": 0.056,
+   "priceChg60": 0.311,
+   "listedDropFromHigh": -0.0224,
+   "concDecline": 0,
+   "buy7Chg": 0.1875,
+   "stage": "rallyLate",
+   "stageName": "拉升末期",
+   "deadVerdict": "alive",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 1.4649,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 74.85,
+   "scoreParts": {
+    "strength": 0.7372,
+    "liquidity": 0.7798,
+    "room": 0.7325,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +33.7%（价格 7 日 -19.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.4pp，p=0.005；DiD120 +6.2pp，p=0.0149）",
+   "history": {
+    "n": 21,
+    "events": [
+     {
+      "date": "2026-07-20",
+      "variant": "A7",
+      "ret120": -0.6623,
+      "max120": 0.1807,
+      "dN7": 0.2247,
+      "listedSurge": 0.263
+     },
+     {
+      "date": "2026-07-05",
+      "variant": "A60",
+      "ret120": -0.7013,
+      "max120": 0.2712,
+      "dN7": -0.1486,
+      "listedSurge": 0.6242
+     },
+     {
+      "date": "2026-06-30",
+      "variant": "A60",
+      "ret120": -0.5367,
+      "max120": 0.7743,
+      "dN7": -0.0481,
+      "listedSurge": 0.6677
+     }
+    ],
+    "ret120Med": -0.522,
+    "max120Med": 0.4403,
+    "doubleRate": 0.2381,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +5.6%",
+    "在售距 60 日高 -2.2%",
+    "在售 7 日 +33.7%",
+    "价格 7 日 -19.4%，60 日 +31.1%",
+    "求购 7 日 +18.8%（19.0 单）",
+    "近10日 +54.5%",
+    "阶段：拉升末期"
+   ],
+   "asOf": "2026-12-13",
+   "staleDays": 0,
+   "rank": 31
+  },
+  {
    "gid": 204,
    "name": "AUG | 辐射危机 (崭新出厂)",
    "caseName": "死城之谜收藏品",
@@ -2705,7 +2790,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 31
+   "rank": 32
   },
   {
    "gid": 10381,
@@ -2789,7 +2874,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 32
+   "rank": 33
   },
   {
    "gid": 6602,
@@ -2874,7 +2959,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 33
+   "rank": 34
   },
   {
    "gid": 10365,
@@ -2892,12 +2977,12 @@
    "dN7": 0.3033,
    "dP7": -0.1514,
    "listedNow": 1736,
-   "buyNow": 32,
+   "buyNow": 31.5,
    "listedSurge": 0.0441,
    "priceChg60": 0.2598,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.3846,
+   "buy7Chg": 0.2308,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "alive",
@@ -2906,10 +2991,10 @@
    "roomGainMed": 1.0923,
    "roomPairs": 3,
    "dying": false,
-   "score": 71.07,
+   "score": 71.03,
    "scoreParts": {
     "strength": 0.7033,
-    "liquidity": 0.899,
+    "liquidity": 0.8972,
     "room": 0.5462,
     "dyingPenalty": 1
    },
@@ -2953,12 +3038,12 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +30.3%",
     "价格 7 日 -15.1%，60 日 +26.0%",
-    "求购 7 日 +38.5%（36.0 单）",
+    "求购 7 日 +23.1%（32.0 单）",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 34
+   "rank": 35
   },
   {
    "gid": 2086,
@@ -3043,7 +3128,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 35
+   "rank": 36
   },
   {
    "gid": 12733,
@@ -3128,7 +3213,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 36
+   "rank": 37
   },
   {
    "gid": 1159,
@@ -3212,7 +3297,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 37
+   "rank": 38
   },
   {
    "gid": 1349,
@@ -3297,7 +3382,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 38
+   "rank": 39
   },
   {
    "gid": 1251,
@@ -3315,12 +3400,12 @@
    "dN7": 0.2209,
    "dP7": -0.0409,
    "listedNow": 315,
-   "buyNow": 55.5,
+   "buyNow": 55,
    "listedSurge": -0.0696,
    "priceChg60": 0.0865,
    "listedDropFromHigh": -0.0922,
    "concDecline": 0,
-   "buy7Chg": 0.2373,
+   "buy7Chg": 0.0678,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "alive",
@@ -3329,10 +3414,10 @@
    "roomGainMed": 0.8174,
    "roomPairs": 3,
    "dying": false,
-   "score": 62.32,
+   "score": 62.3,
    "scoreParts": {
     "strength": 0.6209,
-    "liquidity": 0.8906,
+    "liquidity": 0.8896,
     "room": 0.4087,
     "dyingPenalty": 1
    },
@@ -3376,14 +3461,14 @@
     "在售距 60 日高 -9.2%",
     "在售 7 日 +22.1%",
     "价格 7 日 -4.1%，60 日 +8.7%",
-    "求购 7 日 +23.7%（73.0 单）",
+    "求购 7 日 +6.8%（63.0 单）",
     "近10日 +27.4%",
     "近30日在售较峰后 −33.0%",
     "阶段：拉升末期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 39
+   "rank": 40
   },
   {
    "gid": 12518,
@@ -3467,7 +3552,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 40
+   "rank": 41
   },
   {
    "gid": 13791,
@@ -3553,7 +3638,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 41
+   "rank": 42
   },
   {
    "gid": 17759,
@@ -3638,7 +3723,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 42
+   "rank": 43
   },
   {
    "gid": 11433,
@@ -3721,7 +3806,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 43
+   "rank": 44
   },
   {
    "gid": 12545,
@@ -3805,7 +3890,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 44
+   "rank": 45
   },
   {
    "gid": 8555,
@@ -3823,12 +3908,12 @@
    "dN7": 0.3792,
    "dP7": 0.0542,
    "listedNow": 611,
-   "buyNow": 37,
+   "buyNow": 39,
    "listedSurge": 0.0729,
    "priceChg60": 2.9968,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": -0.2308,
+   "buy7Chg": -0.0769,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "dying",
@@ -3837,10 +3922,10 @@
    "roomGainMed": 4.9881,
    "roomPairs": 4,
    "dying": true,
-   "score": 51.87,
+   "score": 51.97,
    "scoreParts": {
     "strength": 0.7792,
-    "liquidity": 0.8949,
+    "liquidity": 0.9008,
     "room": 1,
     "dyingPenalty": 0.6
    },
@@ -3884,12 +3969,12 @@
     "在售距 60 日高 0.0%",
     "在售 7 日 +37.9%",
     "价格 7 日 +5.4%，60 日 +299.7%",
-    "求购 7 日 -23.1%（30.0 单）",
+    "求购 7 日 -7.7%（36.0 单）",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 45
+   "rank": 46
   },
   {
    "gid": 6480,
@@ -3973,7 +4058,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 46
+   "rank": 47
   },
   {
    "gid": 9839,
@@ -4058,7 +4143,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 47
+   "rank": 48
   },
   {
    "gid": 11543,
@@ -4081,7 +4166,7 @@
    "priceChg60": 0.3107,
    "listedDropFromHigh": -0.2154,
    "concDecline": 0,
-   "buy7Chg": 0.5238,
+   "buy7Chg": 0.2619,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "dying",
@@ -4137,13 +4222,13 @@
     "在售距 60 日高 -21.5%",
     "在售 7 日 +26.7%",
     "价格 7 日 -5.6%，60 日 +31.1%",
-    "求购 7 日 +52.4%（64.0 单）",
+    "求购 7 日 +26.2%（53.0 单）",
     "近10日 +34.6%",
     "阶段：拉升末期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 48
+   "rank": 49
   },
   {
    "gid": 12577,
@@ -4161,12 +4246,12 @@
    "dN7": 0.2848,
    "dP7": -0.0554,
    "listedNow": 582,
-   "buyNow": 20,
+   "buyNow": 19.5,
    "listedSurge": -0.2807,
    "priceChg60": 0.6335,
    "listedDropFromHigh": -0.1883,
    "concDecline": 1,
-   "buy7Chg": 0.2105,
+   "buy7Chg": 0.1579,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
@@ -4175,10 +4260,10 @@
    "roomGainMed": 5.6641,
    "roomPairs": 1,
    "dying": true,
-   "score": 47.74,
+   "score": 47.69,
    "scoreParts": {
     "strength": 0.6848,
-    "liquidity": 0.8236,
+    "liquidity": 0.8208,
     "room": 1,
     "dyingPenalty": 0.6
    },
@@ -4222,13 +4307,13 @@
     "在售距 60 日高 -18.8%",
     "在售 7 日 +28.5%",
     "价格 7 日 -5.5%，60 日 +63.3%",
-    "求购 7 日 +21.1%（23.0 单）",
+    "求购 7 日 +15.8%（22.0 单）",
     "近10日 +27.0%",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 49
+   "rank": 50
   },
   {
    "gid": 6441,
@@ -4251,7 +4336,7 @@
    "priceChg60": 2.9136,
    "listedDropFromHigh": -0.3437,
    "concDecline": 0,
-   "buy7Chg": 0.0588,
+   "buy7Chg": 0,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
@@ -4299,14 +4384,14 @@
     "在售距 60 日高 -34.4%",
     "在售 7 日 +28.2%",
     "价格 7 日 +16.5%，60 日 +291.4%",
-    "求购 7 日 +5.9%（18.0 单）",
+    "求购 7 日 0.0%（17.0 单）",
     "近10日 +93.3%",
     "近30日在售较峰后 −44.3%",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 50
+   "rank": 51
   },
   {
    "gid": 18292,
@@ -4390,7 +4475,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 51
+   "rank": 52
   },
   {
    "gid": 13493,
@@ -4408,12 +4493,12 @@
    "dN7": 0.3965,
    "dP7": -0.0708,
    "listedNow": 553,
-   "buyNow": 77,
+   "buyNow": 75.5,
    "listedSurge": -0.0839,
    "priceChg60": -0.0596,
    "listedDropFromHigh": -0.0399,
    "concDecline": 0,
-   "buy7Chg": 0.0632,
+   "buy7Chg": -0.1684,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "dying",
@@ -4422,10 +4507,10 @@
    "roomGainMed": 1.1612,
    "roomPairs": 3,
    "dying": true,
-   "score": 46.84,
+   "score": 46.81,
    "scoreParts": {
     "strength": 0.7965,
-    "liquidity": 0.9695,
+    "liquidity": 0.9673,
     "room": 0.5806,
     "dyingPenalty": 0.6
    },
@@ -4469,13 +4554,13 @@
     "在售距 60 日高 -4.0%",
     "在售 7 日 +39.6%",
     "价格 7 日 -7.1%，60 日 -6.0%",
-    "求购 7 日 +6.3%（101.0 单）",
+    "求购 7 日 -16.8%（79.0 单）",
     "近10日 +23.9%",
     "阶段：派发"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 52
+   "rank": 53
   },
   {
    "gid": 6355,
@@ -4493,12 +4578,12 @@
    "dN7": 0.3016,
    "dP7": -0.1374,
    "listedNow": 1204,
-   "buyNow": 115.5,
+   "buyNow": 108.5,
    "listedSurge": -0.1218,
    "priceChg60": 0.5698,
    "listedDropFromHigh": -0.1714,
    "concDecline": 2,
-   "buy7Chg": 0.15,
+   "buy7Chg": -0.05,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
@@ -4554,12 +4639,97 @@
     "在售距 60 日高 -17.1%",
     "在售 7 日 +30.2%（连续下降 2 天）",
     "价格 7 日 -13.7%，60 日 +57.0%",
-    "求购 7 日 +15.0%（138.0 单）",
+    "求购 7 日 -5.0%（114.0 单）",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 53
+   "rank": 54
+  },
+  {
+   "gid": 1540,
+   "name": "MP7 | 帝国 (崭新出厂)",
+   "caseName": "“野火大行动”武器箱",
+   "tier": "mid",
+   "price": 54.4,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2426,
+   "dP7": 0.1574,
+   "listedNow": 292,
+   "buyNow": 25.5,
+   "listedSurge": -0.0034,
+   "priceChg60": 0.4751,
+   "listedDropFromHigh": -0.1152,
+   "concDecline": 1,
+   "buy7Chg": -0.12,
+   "stage": "rallyLate",
+   "stageName": "拉升末期",
+   "deadVerdict": "dying",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 2.7113,
+   "roomPairs": 2,
+   "dying": true,
+   "score": 45.96,
+   "scoreParts": {
+    "strength": 0.6426,
+    "liquidity": 0.7985,
+    "room": 1,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +24.3%（价格 7 日 +15.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.4pp，p=0.005；DiD120 +6.2pp，p=0.0149）",
+   "history": {
+    "n": 55,
+    "events": [
+     {
+      "date": "2026-08-14",
+      "variant": "A7",
+      "ret120": -0.3261,
+      "max120": 0.0659,
+      "dN7": 0.2305,
+      "listedSurge": 0.2298
+     },
+     {
+      "date": "2026-08-04",
+      "variant": "A60",
+      "ret120": -0.669,
+      "max120": 0.1075,
+      "dN7": 0.0407,
+      "listedSurge": 0.568
+     },
+     {
+      "date": "2026-07-30",
+      "variant": "A60",
+      "ret120": -0.6518,
+      "max120": 0.0447,
+      "dN7": 0.1193,
+      "listedSurge": 0.6728
+     }
+    ],
+    "ret120Med": 0.0299,
+    "max120Med": 0.2598,
+    "doubleRate": 0.2545,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -0.3%",
+    "在售距 60 日高 -11.5%",
+    "在售 7 日 +24.3%",
+    "价格 7 日 +15.7%，60 日 +47.5%",
+    "求购 7 日 -12.0%（22.0 单）",
+    "近10日 +51.1%",
+    "阶段：拉升末期"
+   ],
+   "asOf": "2026-12-13",
+   "staleDays": 0,
+   "rank": 55
   },
   {
    "gid": 12590,
@@ -4643,7 +4813,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 54
+   "rank": 56
   },
   {
    "gid": 490,
@@ -4727,7 +4897,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 55
+   "rank": 57
   },
   {
    "gid": 13373,
@@ -4745,12 +4915,12 @@
    "dN7": 0.4,
    "dP7": -0.0233,
    "listedNow": 315,
-   "buyNow": 70.5,
+   "buyNow": 69.5,
    "listedSurge": -0.1146,
    "priceChg60": 0.3378,
    "listedDropFromHigh": -0.087,
    "concDecline": 0,
-   "buy7Chg": 0.0602,
+   "buy7Chg": -0.1084,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
@@ -4759,10 +4929,10 @@
    "roomGainMed": 0.9955,
    "roomPairs": 2,
    "dying": true,
-   "score": 44.42,
+   "score": 44.4,
    "scoreParts": {
     "strength": 0.8,
-    "liquidity": 0.9175,
+    "liquidity": 0.9159,
     "room": 0.4978,
     "dyingPenalty": 0.6
    },
@@ -4806,12 +4976,12 @@
     "在售距 60 日高 -8.7%",
     "在售 7 日 +40.0%",
     "价格 7 日 -2.3%，60 日 +33.8%",
-    "求购 7 日 +6.0%（88.0 单）",
+    "求购 7 日 -10.8%（74.0 单）",
     "阶段：拉升早期"
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 56
+   "rank": 58
   },
   {
    "gid": 1957,
@@ -4896,7 +5066,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 57
+   "rank": 59
   },
   {
    "gid": 18150,
@@ -4955,7 +5125,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 58
+   "rank": 60
   },
   {
    "gid": 2001,
@@ -5039,7 +5209,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 59
+   "rank": 61
   },
   {
    "gid": 6394,
@@ -5124,7 +5294,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 60
+   "rank": 62
   },
   {
    "gid": 1300,
@@ -5208,7 +5378,7 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 61
+   "rank": 63
   },
   {
    "gid": 13606,
@@ -5291,29 +5461,29 @@
    ],
    "asOf": "2026-12-13",
    "staleDays": 0,
-   "rank": 62
+   "rank": 64
   }
  ],
  "counts": {
-  "total": 62,
+  "total": 64,
   "byKind": {
-   "A": 62
+   "A": 64
   },
   "byTier": {
    "large": 11,
    "huge": 12,
-   "mid": 18,
-   "small": 15,
+   "mid": 19,
+   "small": 16,
    "micro": 6
   },
   "byVariant": {
    "A60": 8,
-   "A7": 53,
+   "A7": 55,
    "A60+A7": 1
   },
   "pool": 1073,
   "series": 1073,
-  "dyingKept": 19,
+  "dyingKept": 20,
   "firedButExcluded": {
    "B": 0,
    "C": 53
@@ -5321,7 +5491,7 @@
   "filtered": {
    "dead": 2,
    "distributeHigh": 0,
-   "distributeMid": 7,
+   "distributeMid": 5,
    "illiquid": 390,
    "noSignal": 612,
    "noFeature": 0
