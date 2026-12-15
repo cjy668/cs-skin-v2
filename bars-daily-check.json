@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1797244674011,
- "atText": "2026/12/14 18:37:54",
+ "at": 1797296852089,
+ "atText": "2026/12/15 09:07:32",
  "script": "verify_bars_daily.cjs",
  "purpose": "任务④：每天和 csqaq 官方核对一次自建日线，差异 >5% 记入 conflict 并报警（只报不改）；★ 2026-11-17 起 intraday_agg / rt_snapshot 两口径分开统计，主指标只算可比点",
  "caliber": {
@@ -19,10 +19,10 @@
   "latestTrueDay": "2026-12-13"
  },
  "rt": {
-  "days": 63,
-  "latestTrueDay": "2026-12-14",
-  "snapshotDays": 53,
-  "snapshotLatest": "2026-12-14"
+  "days": 64,
+  "latestTrueDay": "2026-12-15",
+  "snapshotDays": 54,
+  "snapshotLatest": "2026-12-15"
  },
  "window": {
   "recentDays": [
