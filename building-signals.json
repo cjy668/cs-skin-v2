@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": 1797316572222,
- "atText": "2026-12-15 14:36:12",
+ "at": 1797327351176,
+ "atText": "2026-12-15 17:35:51",
  "script": "cs-quant/building_signals.cjs",
  "purpose": "「正在建的」三个子形态（B 真吸筹 / C 挂货未成交 / A 挂单接货）的历史验证 + D 负面对照。全参数扫参表照报，不挑最优。",
  "discipline": [
@@ -137,7 +137,7 @@
  "sample": {
   "pool": 1073,
   "series": 1073,
-  "obs": 243237,
+  "obs": 243285,
   "liquidObs": 126887,
   "cells": 8006,
   "currentLiquid": 683,
