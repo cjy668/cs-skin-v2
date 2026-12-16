@@ -1,10 +1,10 @@
 {
  "v": 1,
- "at": 1797423651506,
- "atText": "2026-12-16 20:20:51",
+ "at": 1797430851464,
+ "atText": "2026-12-16 22:20:51",
  "src": "Steam ISteamNews API + RSS",
  "usedSources": [
-  "ISteamNews"
+  "RSS(主源)"
  ],
  "cadenceMin": 30,
  "staleAfterMin": 90,
@@ -12,14 +12,14 @@
  "task": {
   "name": "CSQuant_UpdateWatch",
   "registered": true,
-  "checkedAt": 1797423671392,
+  "checkedAt": 1797430898466,
   "note": "计划任务已注册（每 30 分钟巡检）"
  },
- "lastSeen": "1851729137123967",
+ "lastSeen": "687524885344290194",
  "lastSeenTitle": "The PGL Singapore Major Grand Finals",
  "lastSeenDate": "2026-12-12",
  "lastSeenAtText": "2026-12-13 03:02:20",
- "lastSeenUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
+ "lastSeenUrl": "https://store.steampowered.com/news/app/730/view/687524885344290194",
  "newCount": 0,
  "firstRun": false,
  "lastKnownDate": "2026-12-12",
@@ -35,52 +35,52 @@
  "caveat": "本机只能检测到【有更新】（标题/时间/链接/关键词），无法预测这次更新会让哪些品涨跌。历史 27 个「结构性改变/供给冲击」更新里，只有 1 个（2025-10-22 五合一）造成全池级急跌（反应日 2025-10-23 全池中位 -29.4%）。",
  "itemCaveat": "这是【类比】不是预测；历史 27 个「结构性改变/供给冲击」更新里，只有 1 个造成全池急跌。",
  "checked": {
-  "feedItems": 100,
-  "officialItems": 85,
+  "feedItems": 10,
+  "officialItems": 10,
   "newItems": 0,
   "recentItems": 1,
-  "rssItems": 0
+  "rssItems": 10
  },
  "sourceStatus": [
   {
    "name": "Steam ISteamNews API",
    "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=730&maxlength=0&count=100",
-   "ok": true,
-   "status": 200,
-   "bytes": 187856,
-   "ms": 2843,
-   "attempts": 1,
-   "error": null
+   "ok": false,
+   "status": 0,
+   "bytes": 0,
+   "ms": 46946,
+   "attempts": 3,
+   "error": "read ECONNRESET"
   },
   {
    "name": "Steam 中文 RSS",
    "url": "https://store.steampowered.com/feeds/news/app/730/?cc=CN&l=schinese",
-   "ok": false,
-   "status": 0,
-   "bytes": 0,
-   "ms": 19805,
-   "attempts": 2,
-   "error": "timeout"
+   "ok": true,
+   "status": 200,
+   "bytes": 28643,
+   "ms": 2152,
+   "attempts": 1,
+   "error": null
   }
  ],
  "crossCheck": {
   "apiNewestDate": "2026-12-12",
-  "rssNewestDate": null,
-  "agree": false,
-  "note": "RSS 本轮不可用（只用 API 的结果；不影响判断）"
+  "rssNewestDate": "2026-12-12",
+  "agree": true,
+  "note": "两个源的最新公告日期一致"
  },
  "items": [],
  "recent": [
   {
-   "gid": "1851729137123967",
+   "gid": "687524885344290194",
    "title": "The PGL Singapore Major Grand Finals",
-   "titleZh": null,
+   "titleZh": "The PGL Singapore Major Grand Finals",
    "date": "2026-12-12",
    "dateLocal": "2026-12-13",
    "at": 1797102140000,
    "atText": "2026-12-13 03:02:20",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
-   "summary": "{STEAM_CLAN_LOC_IMAGE}/3381077/fc872e428a2ea89432ed86e31b273e76dc645048.png Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket to Championship Sunday by finishing off the series 13:9 on Dust II.…",
+   "url": "https://store.steampowered.com/news/app/730/view/687524885344290194",
+   "summary": "Two teams remain and the Grand Finals of the PGL Singapore Major are set! FURIA have advanced to their second consecutive Major Grand Finals by defeating Team Spirit 2-1 in the Quarterfinals and The One 2-0 in the Semifinals. In the Semifinals, FURIA were dominant on Cache, winning 13:2, and booked their ticket to Championship Sunday by finishing off the series 13:9 on Dust II.…",
    "level": "供给级",
    "confidence": "low",
    "matchedKeywords": [
