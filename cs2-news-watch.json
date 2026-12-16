@@ -1,11 +1,10 @@
 {
  "v": 1,
- "at": 1797421851461,
- "atText": "2026-12-16 19:50:51",
+ "at": 1797422058891,
+ "atText": "2026-12-16 19:54:18",
  "src": "Steam ISteamNews API + RSS",
  "usedSources": [
-  "ISteamNews",
-  "RSS(对账)"
+  "ISteamNews"
  ],
  "cadenceMin": 30,
  "staleAfterMin": 90,
@@ -13,7 +12,7 @@
  "task": {
   "name": "CSQuant_UpdateWatch",
   "registered": true,
-  "checkedAt": 1797421855714,
+  "checkedAt": 1797422082442,
   "note": "计划任务已注册（每 30 分钟巡检）"
  },
  "lastSeen": "1851729137123967",
@@ -40,7 +39,7 @@
   "officialItems": 85,
   "newItems": 0,
   "recentItems": 1,
-  "rssItems": 10
+  "rssItems": 0
  },
  "sourceStatus": [
   {
@@ -49,33 +48,33 @@
    "ok": true,
    "status": 200,
    "bytes": 187856,
-   "ms": 4195,
+   "ms": 5087,
    "attempts": 1,
    "error": null
   },
   {
    "name": "Steam 中文 RSS",
    "url": "https://store.steampowered.com/feeds/news/app/730/?cc=CN&l=schinese",
-   "ok": true,
-   "status": 200,
-   "bytes": 28643,
-   "ms": 965,
-   "attempts": 1,
-   "error": null
+   "ok": false,
+   "status": 0,
+   "bytes": 0,
+   "ms": 23485,
+   "attempts": 2,
+   "error": "read ECONNRESET"
   }
  ],
  "crossCheck": {
   "apiNewestDate": "2026-12-12",
-  "rssNewestDate": "2026-12-12",
-  "agree": true,
-  "note": "两个源的最新公告日期一致"
+  "rssNewestDate": null,
+  "agree": false,
+  "note": "RSS 本轮不可用（只用 API 的结果；不影响判断）"
  },
  "items": [],
  "recent": [
   {
    "gid": "1851729137123967",
    "title": "The PGL Singapore Major Grand Finals",
-   "titleZh": "The PGL Singapore Major Grand Finals",
+   "titleZh": null,
    "date": "2026-12-12",
    "dateLocal": "2026-12-13",
    "at": 1797102140000,
