@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-16T11:40:42.169Z",
- "atText": "2026-12-16",
+ "at": "2026-12-17T03:54:41.421Z",
+ "atText": "2026-12-17",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
  "discipline": [
@@ -87,22 +87,22 @@
  "counts": {
   "pool": 1073,
   "series": 1073,
-  "obs": 243304,
-  "liquidObs": 126902,
-  "currentItems": 10,
-  "currentLiquid": 681,
+  "obs": 243335,
+  "liquidObs": 126910,
+  "currentItems": 9,
+  "currentLiquid": 680,
   "excludedFired": 68,
-  "A": 10,
+  "A": 9,
   "B": 0,
   "C": 0
  },
  "baseline": {
-  "nObs": 112225,
-  "doubleRate": 0.2128,
+  "nObs": 112287,
+  "doubleRate": 0.2127,
   "fwd120Gain": {
-   "p25": 0.0917,
-   "p50": 0.2821,
-   "p75": 0.8116
+   "p25": 0.0916,
+   "p50": 0.2818,
+   "p75": 0.811
   },
   "note": "全池所有抽样观察点（不含匹配、不看信号）= 「随便挑一天」的对照"
  },
@@ -113,23 +113,23 @@
    "passNegative": false,
    "direction": "positive",
    "did": 0.0932,
-   "didMed": 0.0802,
+   "didMed": 0.0798,
    "didRate": 0.0373,
    "p": 0.005,
-   "nTreatedCells": 3283,
-   "nControlCells": 4206,
+   "nTreatedCells": 3284,
+   "nControlCells": 4205,
    "nStrata": 224,
-   "treatedDoubleRate": 0.226,
-   "controlDoubleRate": 0.2158,
+   "treatedDoubleRate": 0.2259,
+   "controlDoubleRate": 0.2159,
    "treatedRet120": {
-    "p25": -0.3286,
-    "p50": 0.018,
-    "p75": 0.3439
+    "p25": -0.3295,
+    "p50": 0.0172,
+    "p75": 0.3431
    },
    "fwd120Gain": {
-    "p25": 0.1054,
-    "p50": 0.3001,
-    "p75": 0.8673
+    "p25": 0.1053,
+    "p50": 0.2994,
+    "p75": 0.8664
    }
   },
   "A2": {
@@ -138,23 +138,23 @@
    "passNegative": false,
    "direction": "positive",
    "did": 0.0467,
-   "didMed": 0.0287,
+   "didMed": 0.029,
    "didRate": 0.0148,
-   "p": 0.0199,
-   "nTreatedCells": 5046,
-   "nControlCells": 2689,
+   "p": 0.0149,
+   "nTreatedCells": 5048,
+   "nControlCells": 2687,
    "nStrata": 240,
-   "treatedDoubleRate": 0.2115,
-   "controlDoubleRate": 0.2289,
+   "treatedDoubleRate": 0.2114,
+   "controlDoubleRate": 0.229,
    "treatedRet120": {
-    "p25": -0.2548,
-    "p50": 0.0283,
-    "p75": 0.325
+    "p25": -0.255,
+    "p50": 0.028,
+    "p75": 0.3247
    },
    "fwd120Gain": {
-    "p25": 0.0951,
-    "p50": 0.2922,
-    "p75": 0.815
+    "p25": 0.0948,
+    "p50": 0.2919,
+    "p75": 0.8137
    }
   },
   "A3": {
@@ -162,24 +162,24 @@
    "pass": false,
    "passNegative": false,
    "direction": "positive",
-   "did": 0.0149,
-   "didMed": 0.0181,
+   "did": 0.015,
+   "didMed": 0.018,
    "didRate": 0.0044,
-   "p": 0.3682,
-   "nTreatedCells": 4254,
-   "nControlCells": 3592,
+   "p": 0.4478,
+   "nTreatedCells": 4256,
+   "nControlCells": 3590,
    "nStrata": 241,
-   "treatedDoubleRate": 0.2072,
-   "controlDoubleRate": 0.2201,
+   "treatedDoubleRate": 0.2071,
+   "controlDoubleRate": 0.2202,
    "treatedRet120": {
-    "p25": -0.2592,
+    "p25": -0.2584,
     "p50": 0.0193,
-    "p75": 0.3016
+    "p75": 0.3015
    },
    "fwd120Gain": {
-    "p25": 0.0898,
-    "p50": 0.2824,
-    "p75": 0.7888
+    "p25": 0.0891,
+    "p50": 0.2821,
+    "p75": 0.7884
    }
   },
   "B": {
@@ -187,10 +187,10 @@
    "pass": false,
    "passNegative": false,
    "direction": "negative",
-   "did": -0.031,
-   "didMed": -0.0591,
+   "did": -0.0309,
+   "didMed": -0.059,
    "didRate": 0.0014,
-   "p": 0.0995,
+   "p": 0.1045,
    "nTreatedCells": 2895,
    "nControlCells": 4617,
    "nStrata": 233,
@@ -212,9 +212,9 @@
    "pass": false,
    "passNegative": true,
    "direction": "negative",
-   "did": -0.0816,
-   "didMed": -0.0861,
-   "didRate": -0.0204,
+   "did": -0.0815,
+   "didMed": -0.086,
+   "didRate": -0.0205,
    "p": 0.005,
    "nTreatedCells": 1549,
    "nControlCells": 4676,
@@ -237,10 +237,10 @@
    "pass": false,
    "passNegative": false,
    "direction": "positive",
-   "did": 0.0085,
-   "didMed": 0.0104,
+   "did": 0.0086,
+   "didMed": 0.0103,
    "didRate": 0.012,
-   "p": 0.7612,
+   "p": 0.7512,
    "nTreatedCells": 536,
    "nControlCells": 4659,
    "nStrata": 128,
@@ -262,8 +262,8 @@
    "pass": false,
    "passNegative": false,
    "direction": "negative",
-   "did": -0.0368,
-   "didMed": -0.0565,
+   "did": -0.0367,
+   "didMed": -0.0564,
    "didRate": 0.0015,
    "p": 0.0796,
    "nTreatedCells": 1052,
@@ -287,8 +287,8 @@
    "pass": false,
    "passNegative": true,
    "direction": "negative",
-   "did": -0.0868,
-   "didMed": -0.0649,
+   "did": -0.0866,
+   "didMed": -0.0648,
    "didRate": -0.0177,
    "p": 0.005,
    "nTreatedCells": 368,
@@ -313,12 +313,12 @@
    "param": "A.listedSurgeMin",
    "value": 0.1,
    "kind": "A",
-   "nTreatedCells": 4318,
-   "did": 0.0799,
+   "nTreatedCells": 4319,
+   "did": 0.0798,
    "p": 0.005,
    "didRate": 0.0255,
    "treatedDoubleRate": 0.2082,
-   "controlDoubleRate": 0.2378,
+   "controlDoubleRate": 0.2379,
    "pass": true,
    "passNegative": false
   },
@@ -326,11 +326,11 @@
    "param": "A.listedSurgeMin",
    "value": 0.15,
    "kind": "A",
-   "nTreatedCells": 3765,
+   "nTreatedCells": 3766,
    "did": 0.0854,
    "p": 0.005,
-   "didRate": 0.0284,
-   "treatedDoubleRate": 0.2154,
+   "didRate": 0.0285,
+   "treatedDoubleRate": 0.2155,
    "controlDoubleRate": 0.224,
    "pass": true,
    "passNegative": false
@@ -339,12 +339,12 @@
    "param": "A.listedSurgeMin",
    "value": 0.2,
    "kind": "A",
-   "nTreatedCells": 3283,
+   "nTreatedCells": 3284,
    "did": 0.0932,
    "p": 0.005,
    "didRate": 0.0373,
-   "treatedDoubleRate": 0.226,
-   "controlDoubleRate": 0.2158,
+   "treatedDoubleRate": 0.2259,
+   "controlDoubleRate": 0.2159,
    "pass": true,
    "passNegative": false
   },
@@ -353,7 +353,7 @@
    "value": 0.3,
    "kind": "A",
    "nTreatedCells": 2509,
-   "did": 0.1082,
+   "did": 0.1079,
    "p": 0.005,
    "didRate": 0.0456,
    "treatedDoubleRate": 0.2419,
@@ -365,12 +365,12 @@
    "param": "A.dropFromHighLo",
    "value": -0.4,
    "kind": "A",
-   "nTreatedCells": 3659,
-   "did": 0.1128,
+   "nTreatedCells": 3660,
+   "did": 0.1126,
    "p": 0.005,
    "didRate": 0.0396,
    "treatedDoubleRate": 0.24,
-   "controlDoubleRate": 0.2074,
+   "controlDoubleRate": 0.2075,
    "pass": true,
    "passNegative": false
   },
@@ -378,12 +378,12 @@
    "param": "A.dropFromHighLo",
    "value": -0.3,
    "kind": "A",
-   "nTreatedCells": 3447,
-   "did": 0.0951,
+   "nTreatedCells": 3448,
+   "did": 0.095,
    "p": 0.005,
    "didRate": 0.0379,
-   "treatedDoubleRate": 0.2304,
-   "controlDoubleRate": 0.2127,
+   "treatedDoubleRate": 0.2303,
+   "controlDoubleRate": 0.2128,
    "pass": true,
    "passNegative": false
   },
@@ -391,12 +391,12 @@
    "param": "A.dropFromHighLo",
    "value": -0.25,
    "kind": "A",
-   "nTreatedCells": 3283,
+   "nTreatedCells": 3284,
    "did": 0.0932,
    "p": 0.005,
    "didRate": 0.0373,
-   "treatedDoubleRate": 0.226,
-   "controlDoubleRate": 0.2158,
+   "treatedDoubleRate": 0.2259,
+   "controlDoubleRate": 0.2159,
    "pass": true,
    "passNegative": false
   },
@@ -404,12 +404,12 @@
    "param": "A2.listedSlopeMin",
    "value": 0.1,
    "kind": "A2",
-   "nTreatedCells": 5417,
-   "did": 0.0604,
-   "p": 0.01,
-   "didRate": 0.0085,
+   "nTreatedCells": 5418,
+   "did": 0.0605,
+   "p": 0.005,
+   "didRate": 0.0084,
    "treatedDoubleRate": 0.2058,
-   "controlDoubleRate": 0.2686,
+   "controlDoubleRate": 0.2687,
    "pass": true,
    "passNegative": false
   },
@@ -417,12 +417,12 @@
    "param": "A2.listedSlopeMin",
    "value": 0.2,
    "kind": "A2",
-   "nTreatedCells": 5046,
+   "nTreatedCells": 5048,
    "did": 0.0467,
-   "p": 0.0199,
+   "p": 0.0149,
    "didRate": 0.0148,
-   "treatedDoubleRate": 0.2115,
-   "controlDoubleRate": 0.2289,
+   "treatedDoubleRate": 0.2114,
+   "controlDoubleRate": 0.229,
    "pass": false,
    "passNegative": false
   },
@@ -430,12 +430,12 @@
    "param": "A2.listedSlopeMin",
    "value": 0.3,
    "kind": "A2",
-   "nTreatedCells": 4441,
-   "did": 0.0473,
-   "p": 0.0199,
+   "nTreatedCells": 4442,
+   "did": 0.0475,
+   "p": 0.005,
    "didRate": 0.0176,
-   "treatedDoubleRate": 0.2167,
-   "controlDoubleRate": 0.2126,
+   "treatedDoubleRate": 0.2166,
+   "controlDoubleRate": 0.2127,
    "pass": false,
    "passNegative": false
   },
@@ -444,9 +444,9 @@
    "value": 0.2,
    "kind": "B",
    "nTreatedCells": 5088,
-   "did": -0.0044,
-   "p": 0.8458,
-   "didRate": 0.0046,
+   "did": -0.0045,
+   "p": 0.8308,
+   "didRate": 0.0045,
    "treatedDoubleRate": 0.209,
    "controlDoubleRate": 0.2218,
    "pass": false,
@@ -457,8 +457,8 @@
    "value": 0.3,
    "kind": "B",
    "nTreatedCells": 4321,
-   "did": -0.0139,
-   "p": 0.4478,
+   "did": -0.014,
+   "p": 0.4428,
    "didRate": 0.0039,
    "treatedDoubleRate": 0.1898,
    "controlDoubleRate": 0.239,
@@ -470,8 +470,8 @@
    "value": 0.5,
    "kind": "B",
    "nTreatedCells": 2895,
-   "did": -0.031,
-   "p": 0.0995,
+   "did": -0.0309,
+   "p": 0.1045,
    "didRate": 0.0014,
    "treatedDoubleRate": 0.1507,
    "controlDoubleRate": 0.2425,
@@ -483,7 +483,7 @@
    "value": 1,
    "kind": "B",
    "nTreatedCells": 1425,
-   "did": -0.0625,
+   "did": -0.0624,
    "p": 0.005,
    "didRate": -0.0201,
    "treatedDoubleRate": 0.0484,
@@ -496,7 +496,7 @@
    "value": 0.2,
    "kind": "B3",
    "nTreatedCells": 2407,
-   "did": -0.1123,
+   "did": -0.1124,
    "p": 0.005,
    "didRate": -0.048,
    "treatedDoubleRate": 0.0893,
@@ -509,9 +509,9 @@
    "value": 0.5,
    "kind": "B3",
    "nTreatedCells": 1549,
-   "did": -0.0816,
+   "did": -0.0815,
    "p": 0.005,
-   "didRate": -0.0204,
+   "didRate": -0.0205,
    "treatedDoubleRate": 0.0806,
    "controlDoubleRate": 0.2347,
    "pass": false,
@@ -522,7 +522,7 @@
    "value": 1,
    "kind": "B3",
    "nTreatedCells": 815,
-   "did": -0.1033,
+   "did": -0.1032,
    "p": 0.005,
    "didRate": -0.0233,
    "treatedDoubleRate": 0.0217,
@@ -957,6 +957,13 @@
    ]
   },
   {
+   "gid": "13667",
+   "name": "AUG | 瘟疫 (崭新出厂)",
+   "fired": [
+    "A2"
+   ]
+  },
+  {
    "gid": "2297",
    "name": "SSG 08 | 巨铁 (崭新出厂)",
    "fired": [
@@ -1002,13 +1009,6 @@
    ]
   },
   {
-   "gid": "11267",
-   "name": "UMP-45 | 塑胶炸弹 (崭新出厂)",
-   "fired": [
-    "A2"
-   ]
-  },
-  {
    "gid": "11217",
    "name": "Tec-9 | 闪光舞步 (崭新出厂)",
    "fired": [
@@ -1028,6 +1028,13 @@
    "name": "UMP-45 | 野孩子 (崭新出厂)",
    "fired": [
     "B"
+   ]
+  },
+  {
+   "gid": "20391",
+   "name": "AUG | 豪华装饰 (崭新出厂)",
+   "fired": [
+    "A2"
    ]
   },
   {
@@ -1054,6 +1061,13 @@
    ]
   },
   {
+   "gid": "12426",
+   "name": "Tec-9 | 兄弟连 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
    "gid": "50",
    "name": "AK-47 | 蓝色层压板 (崭新出厂)",
    "fired": [
@@ -1065,13 +1079,6 @@
    "name": "FN57 | 夜影 (崭新出厂)",
    "fired": [
     "B"
-   ]
-  },
-  {
-   "gid": "2096",
-   "name": "PP-野牛 | 水纹之印 (崭新出厂)",
-   "fired": [
-    "A2"
    ]
   },
   {
@@ -1095,14 +1102,6 @@
     "A2",
     "B",
     "C2"
-   ]
-  },
-  {
-   "gid": "17994",
-   "name": "新星 | 流沙 (崭新出厂)",
-   "fired": [
-    "A2",
-    "A3"
    ]
   },
   {
@@ -1154,6 +1153,13 @@
    "fired": [
     "B",
     "B3"
+   ]
+  },
+  {
+   "gid": "12589",
+   "name": "R8 左轮手枪 | 凤凰手迹 (崭新出厂)",
+   "fired": [
+    "B"
    ]
   },
   {
@@ -1248,14 +1254,6 @@
    "name": "法玛斯 | 暗夜锁链 (崭新出厂)",
    "fired": [
     "B"
-   ]
-  },
-  {
-   "gid": "11602",
-   "name": "M4A4 | 暗之绽放 (崭新出厂)",
-   "fired": [
-    "B",
-    "B3"
    ]
   },
   {
@@ -1365,27 +1363,27 @@
     "A"
    ],
    "listedSurge": 0.2909,
-   "listedSlope60": 0.3336,
-   "priceChg60": -0.1914,
-   "priceChg30": -0.0978,
+   "listedSlope60": 0.3308,
+   "priceChg60": -0.1724,
+   "priceChg30": -0.1345,
    "listedDropFromHigh": -0.1196,
    "buySurge": 0,
    "buyLevel": 6,
-   "buyPctile": 0.0331,
-   "price": 62.53,
+   "buyPctile": 0.0332,
+   "price": 59.99,
    "listed": 81,
    "inTierBuyP90": false,
    "score": 3.73,
    "verdict": "在售激增·挂单接货",
    "evidence": [
-    "在售 60 日中位比前 60 日 +29.1%（对数斜率 +33.4%）",
-    "同期价格 -19.1%（没涨）",
+    "在售 60 日中位比前 60 日 +29.1%（对数斜率 +33.1%）",
+    "同期价格 -17.2%（没涨）",
     "在售距 60 日高 -12.0%",
     "求购 30 日中位比前段 0.0%（6.0 单 vs 前段 6.0 单）",
-    "同 tier 求购 p90 = 163.0 单"
+    "同 tier 求购 p90 = 162.9 单"
    ],
-   "staleDays": 1,
-   "asOf": "2026-12-13"
+   "staleDays": 0,
+   "asOf": "2026-12-14"
   },
   {
    "gid": "12545",
@@ -1424,28 +1422,28 @@
    "kinds": [
     "A"
    ],
-   "listedSurge": 0.4682,
-   "listedSlope60": 0.509,
-   "priceChg60": -0.2245,
-   "priceChg30": -0.2132,
-   "listedDropFromHigh": -0.1917,
-   "buySurge": -0.0417,
-   "buyLevel": 57.5,
-   "buyPctile": 0.4748,
-   "price": 620,
-   "listed": 274,
+   "listedSurge": 0.4626,
+   "listedSlope60": 0.5124,
+   "priceChg60": -0.2801,
+   "priceChg30": -0.2265,
+   "listedDropFromHigh": -0.0973,
+   "buySurge": -0.025,
+   "buyLevel": 58.5,
+   "buyPctile": 0.483,
+   "price": 572,
+   "listed": 306,
    "inTierBuyP90": false,
    "score": 3.73,
    "verdict": "在售激增·挂单接货",
    "evidence": [
-    "在售 60 日中位比前 60 日 +46.8%（对数斜率 +50.9%）",
-    "同期价格 -22.5%（没涨）",
-    "在售距 60 日高 -19.2%",
-    "求购 30 日中位比前段 -4.2%（57.5 单 vs 前段 60.0 单）",
+    "在售 60 日中位比前 60 日 +46.3%（对数斜率 +51.2%）",
+    "同期价格 -28.0%（没涨）",
+    "在售距 60 日高 -9.7%",
+    "求购 30 日中位比前段 -2.5%（58.5 单 vs 前段 60.0 单）",
     "同 tier 求购 p90 = 109.0 单"
    ],
-   "staleDays": 1,
-   "asOf": "2026-12-13"
+   "staleDays": 0,
+   "asOf": "2026-12-14"
   },
   {
    "gid": "1619",
@@ -1502,7 +1500,7 @@
     "同期价格 +4.8%（没涨）",
     "在售距 60 日高 -20.2%",
     "求购 30 日中位比前段 -18.8%（6.5 单 vs 前段 8.0 单）",
-    "同 tier 求购 p90 = 163.0 单"
+    "同 tier 求购 p90 = 162.9 单"
    ],
    "staleDays": 0,
    "asOf": "2026-12-14"
@@ -1514,58 +1512,28 @@
    "kinds": [
     "A"
    ],
-   "listedSurge": 0.561,
-   "listedSlope60": -0.0382,
-   "priceChg60": -0.3904,
-   "priceChg30": -0.1998,
+   "listedSurge": 0.5238,
+   "listedSlope60": -0.0531,
+   "priceChg60": -0.3823,
+   "priceChg30": -0.1652,
    "listedDropFromHigh": -0.1857,
-   "buySurge": 0,
-   "buyLevel": 6,
-   "buyPctile": 0.0331,
+   "buySurge": 0.0833,
+   "buyLevel": 6.5,
+   "buyPctile": 0.0359,
    "price": 30.72,
    "listed": 57,
    "inTierBuyP90": false,
    "score": 3.73,
    "verdict": "在售激增·挂单接货",
    "evidence": [
-    "在售 60 日中位比前 60 日 +56.1%（对数斜率 -3.8%）",
-    "同期价格 -39.0%（没涨）",
+    "在售 60 日中位比前 60 日 +52.4%（对数斜率 -5.3%）",
+    "同期价格 -38.2%（没涨）",
     "在售距 60 日高 -18.6%",
-    "求购 30 日中位比前段 0.0%（6.0 单 vs 前段 6.0 单）",
-    "同 tier 求购 p90 = 163.0 单"
+    "求购 30 日中位比前段 +8.3%（6.5 单 vs 前段 6.0 单）",
+    "同 tier 求购 p90 = 162.9 单"
    ],
-   "staleDays": 1,
-   "asOf": "2026-12-13"
-  },
-  {
-   "gid": "18150",
-   "name": "新星 | 幽灵迷彩 (崭新出厂)",
-   "tier": "micro",
-   "kinds": [
-    "A"
-   ],
-   "listedSurge": 0.2766,
-   "listedSlope60": -0.0743,
-   "priceChg60": -0.4528,
-   "priceChg30": -0.2777,
-   "listedDropFromHigh": -0.1111,
-   "buySurge": 0.4,
-   "buyLevel": 7,
-   "buyPctile": 0.0196,
-   "price": 13.11,
-   "listed": 64,
-   "inTierBuyP90": false,
-   "score": 3.73,
-   "verdict": "在售激增·挂单接货",
-   "evidence": [
-    "在售 60 日中位比前 60 日 +27.7%（对数斜率 -7.4%）",
-    "同期价格 -45.3%（没涨）",
-    "在售距 60 日高 -11.1%",
-    "求购 30 日中位比前段 +40.0%（7.0 单 vs 前段 5.0 单）",
-    "同 tier 求购 p90 = 321.1 单"
-   ],
-   "staleDays": 1,
-   "asOf": "2026-12-13"
+   "staleDays": 0,
+   "asOf": "2026-12-14"
   },
   {
    "gid": "6480",
@@ -1574,28 +1542,28 @@
    "kinds": [
     "A"
    ],
-   "listedSurge": 1.3,
-   "listedSlope60": 2.4005,
+   "listedSurge": 1.3143,
+   "listedSlope60": 2.2958,
    "priceChg60": -0.1138,
    "priceChg30": -0.0732,
    "listedDropFromHigh": -0.1099,
    "buySurge": 1.25,
    "buyLevel": 9,
-   "buyPctile": 0.0252,
+   "buyPctile": 0.0253,
    "price": 7.09,
    "listed": 81,
    "inTierBuyP90": false,
    "score": 3.73,
    "verdict": "在售激增·挂单接货",
    "evidence": [
-    "在售 60 日中位比前 60 日 +130.0%（对数斜率 +240.1%）",
+    "在售 60 日中位比前 60 日 +131.4%（对数斜率 +229.6%）",
     "同期价格 -11.4%（没涨）",
     "在售距 60 日高 -11.0%",
     "求购 30 日中位比前段 +125.0%（9.0 单 vs 前段 4.0 单）",
-    "同 tier 求购 p90 = 321.1 单"
+    "同 tier 求购 p90 = 320.0 单"
    ],
-   "staleDays": 1,
-   "asOf": "2026-12-13"
+   "staleDays": 0,
+   "asOf": "2026-12-14"
   }
  ]
 }
