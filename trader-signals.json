@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-17T12:29:21.307Z",
+ "at": "2026-12-17T15:31:21.784Z",
  "atText": "2026-12-17",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -87,7 +87,7 @@
  "counts": {
   "pool": 1073,
   "series": 1073,
-  "obs": 243492,
+  "obs": 243500,
   "liquidObs": 126973,
   "currentItems": 7,
   "currentLiquid": 680,
