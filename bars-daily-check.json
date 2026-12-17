@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1797521057495,
- "atText": "2026/12/17 23:24:17",
+ "at": 1797551570992,
+ "atText": "2026/12/18 07:52:50",
  "script": "verify_bars_daily.cjs",
  "purpose": "任务④：每天和 csqaq 官方核对一次自建日线，差异 >5% 记入 conflict 并报警（只报不改）；★ 2026-11-17 起 intraday_agg / rt_snapshot 两口径分开统计，主指标只算可比点",
  "caliber": {
@@ -19,10 +19,10 @@
   "latestTrueDay": "2026-12-16"
  },
  "rt": {
-  "days": 66,
-  "latestTrueDay": "2026-12-17",
-  "snapshotDays": 56,
-  "snapshotLatest": "2026-12-17"
+  "days": 67,
+  "latestTrueDay": "2026-12-18",
+  "snapshotDays": 57,
+  "snapshotLatest": "2026-12-18"
  },
  "window": {
   "recentDays": [
@@ -103,16 +103,16 @@
   "p": {
    "n": 4922,
    "gids": 1658,
-   "exact": 2004,
-   "exactPct": 40.7152,
-   "medianPct": 0.1529,
-   "p75Pct": 1.0359,
-   "p90Pct": 2.9704,
+   "exact": 2013,
+   "exactPct": 40.898,
+   "medianPct": 0.1493,
+   "p75Pct": 1.0309,
+   "p90Pct": 2.9601,
    "p99Pct": 12.069,
    "maxPct": 62.814,
-   "over5Pct": 4.9573,
-   "conflictGidCount": 218,
-   "conflictShare": 13.1484,
+   "over5Pct": 4.937,
+   "conflictGidCount": 217,
+   "conflictShare": 13.0881,
    "conflictGids": [
     13,
     26,
@@ -196,7 +196,6 @@
     6545,
     6548,
     6550,
-    6554,
     6563,
     6593,
     6719,
@@ -345,32 +344,32 @@
     {
      "day": "2026-12-15",
      "n": 1632,
-     "exact": 1046,
-     "conflict": 19,
+     "exact": 1050,
+     "conflict": 18,
      "medianPct": 0,
      "maxPct": 50
     },
     {
      "day": "2026-12-16",
      "n": 1632,
-     "exact": 477,
+     "exact": 482,
      "conflict": 112,
-     "medianPct": 0.3654,
+     "medianPct": 0.3597,
      "maxPct": 41.8605
     }
    ]
   },
   "n": {
-   "n": 384,
+   "n": 390,
    "gids": 135,
-   "exact": 223,
-   "exactPct": 58.0729,
+   "exact": 230,
+   "exactPct": 58.9744,
    "medianPct": 0,
-   "p75Pct": 0.1314,
-   "p90Pct": 0.6843,
+   "p75Pct": 0.1179,
+   "p90Pct": 0.57,
    "p99Pct": 4.9598,
    "maxPct": 8.1473,
-   "over5Pct": 0.7813,
+   "over5Pct": 0.7692,
    "conflictGidCount": 3,
    "conflictShare": 2.2222,
    "conflictGids": [
@@ -389,19 +388,19 @@
     },
     {
      "day": "2026-12-15",
-     "n": 130,
-     "exact": 83,
+     "n": 131,
+     "exact": 86,
      "conflict": 2,
      "medianPct": 0,
      "maxPct": 8.1473
     },
     {
      "day": "2026-12-16",
-     "n": 119,
-     "exact": 55,
+     "n": 124,
+     "exact": 59,
      "conflict": 0,
-     "medianPct": 0.0584,
-     "maxPct": 3.1863
+     "medianPct": 0.057,
+     "maxPct": 2.4449
     }
    ]
   },
@@ -478,21 +477,20 @@
   "p": {
    "intraday_agg": {
     "raw": {
-     "n": 384,
+     "n": 390,
      "gids": 135,
-     "exact": 306,
-     "exactPct": 79.6875,
+     "exact": 315,
+     "exactPct": 80.7692,
      "medianPct": 0,
      "p75Pct": 0,
-     "p90Pct": 0.5117,
-     "p99Pct": 5.5556,
+     "p90Pct": 0.375,
+     "p99Pct": 4.7,
      "maxPct": 14.2857,
-     "over5Pct": 1.0417,
-     "conflictGidCount": 4,
-     "conflictShare": 2.963,
+     "over5Pct": 0.7692,
+     "conflictGidCount": 3,
+     "conflictShare": 2.2222,
      "conflictGids": [
       1012,
-      6554,
       9512,
       20530
      ],
@@ -507,16 +505,16 @@
       },
       {
        "day": "2026-12-15",
-       "n": 130,
-       "exact": 105,
-       "conflict": 3,
+       "n": 131,
+       "exact": 109,
+       "conflict": 2,
        "medianPct": 0,
        "maxPct": 13.9344
       },
       {
        "day": "2026-12-16",
-       "n": 119,
-       "exact": 95,
+       "n": 124,
+       "exact": 100,
        "conflict": 1,
        "medianPct": 0,
        "maxPct": 14.2857
@@ -524,42 +522,42 @@
      ]
     },
     "comparable": {
-     "n": 366,
-     "gids": 130,
-     "exact": 302,
-     "exactPct": 82.5137,
+     "n": 379,
+     "gids": 131,
+     "exact": 313,
+     "exactPct": 82.5858,
      "medianPct": 0,
      "p75Pct": 0,
      "p90Pct": 0.2801,
      "p99Pct": 2.8302,
      "maxPct": 14.2857,
-     "over5Pct": 0.2732,
+     "over5Pct": 0.2639,
      "conflictGidCount": 1,
-     "conflictShare": 0.7692,
+     "conflictShare": 0.7634,
      "conflictGids": [
       9512
      ],
      "byDay": [
       {
        "day": "2026-12-14",
-       "n": 130,
-       "exact": 105,
+       "n": 131,
+       "exact": 106,
        "conflict": 0,
        "medianPct": 0,
        "maxPct": 3.0675
       },
       {
        "day": "2026-12-15",
-       "n": 119,
-       "exact": 103,
+       "n": 124,
+       "exact": 107,
        "conflict": 0,
        "medianPct": 0,
        "maxPct": 4.7
       },
       {
        "day": "2026-12-16",
-       "n": 117,
-       "exact": 94,
+       "n": 124,
+       "exact": 100,
        "conflict": 1,
        "medianPct": 0,
        "maxPct": 14.2857
@@ -569,18 +567,18 @@
    },
    "rt_snapshot": {
     "raw": {
-     "n": 4538,
-     "gids": 1539,
+     "n": 4532,
+     "gids": 1534,
      "exact": 1698,
-     "exactPct": 37.4174,
-     "medianPct": 0.2093,
+     "exactPct": 37.4669,
+     "medianPct": 0.2088,
      "p75Pct": 1.1461,
      "p90Pct": 3.1487,
      "p99Pct": 12.3824,
      "maxPct": 62.814,
-     "over5Pct": 5.2887,
+     "over5Pct": 5.2957,
      "conflictGidCount": 214,
-     "conflictShare": 13.9051,
+     "conflictShare": 13.9505,
      "conflictGids": [
       13,
       26,
@@ -808,7 +806,7 @@
       },
       {
        "day": "2026-12-15",
-       "n": 1502,
+       "n": 1501,
        "exact": 941,
        "conflict": 16,
        "medianPct": 0,
@@ -816,27 +814,27 @@
       },
       {
        "day": "2026-12-16",
-       "n": 1513,
+       "n": 1508,
        "exact": 382,
        "conflict": 111,
-       "medianPct": 0.4578,
+       "medianPct": 0.4525,
        "maxPct": 41.8605
       }
      ]
     },
     "comparable": {
-     "n": 1502,
-     "gids": 1502,
+     "n": 1501,
+     "gids": 1501,
      "exact": 941,
-     "exactPct": 62.6498,
+     "exactPct": 62.6915,
      "medianPct": 0,
-     "p75Pct": 0.2165,
+     "p75Pct": 0.2132,
      "p90Pct": 0.9672,
      "p99Pct": 5.3465,
      "maxPct": 50,
-     "over5Pct": 1.0652,
+     "over5Pct": 1.066,
      "conflictGidCount": 16,
-     "conflictShare": 1.0652,
+     "conflictShare": 1.066,
      "conflictGids": [
       28,
       447,
@@ -858,7 +856,7 @@
      "byDay": [
       {
        "day": "2026-12-15",
-       "n": 1502,
+       "n": 1501,
        "exact": 941,
        "conflict": 16,
        "medianPct": 0,
@@ -871,16 +869,16 @@
   "n": {
    "intraday_agg": {
     "raw": {
-     "n": 384,
+     "n": 390,
      "gids": 135,
-     "exact": 223,
-     "exactPct": 58.0729,
+     "exact": 230,
+     "exactPct": 58.9744,
      "medianPct": 0,
-     "p75Pct": 0.1314,
-     "p90Pct": 0.6843,
+     "p75Pct": 0.1179,
+     "p90Pct": 0.57,
      "p99Pct": 4.9598,
      "maxPct": 8.1473,
-     "over5Pct": 0.7813,
+     "over5Pct": 0.7692,
      "conflictGidCount": 3,
      "conflictShare": 2.2222,
      "conflictGids": [
@@ -899,35 +897,35 @@
       },
       {
        "day": "2026-12-15",
-       "n": 130,
-       "exact": 83,
+       "n": 131,
+       "exact": 86,
        "conflict": 2,
        "medianPct": 0,
        "maxPct": 8.1473
       },
       {
        "day": "2026-12-16",
-       "n": 119,
-       "exact": 55,
+       "n": 124,
+       "exact": 59,
        "conflict": 0,
-       "medianPct": 0.0584,
-       "maxPct": 3.1863
+       "medianPct": 0.057,
+       "maxPct": 2.4449
       }
      ]
     },
     "comparable": {
-     "n": 366,
-     "gids": 130,
-     "exact": 221,
-     "exactPct": 60.3825,
+     "n": 379,
+     "gids": 131,
+     "exact": 228,
+     "exactPct": 60.1583,
      "medianPct": 0,
-     "p75Pct": 0.1093,
-     "p90Pct": 0.4643,
+     "p75Pct": 0.1125,
+     "p90Pct": 0.4932,
      "p99Pct": 2.0127,
      "maxPct": 8.1473,
-     "over5Pct": 0.5464,
+     "over5Pct": 0.5277,
      "conflictGidCount": 2,
-     "conflictShare": 1.5385,
+     "conflictShare": 1.5267,
      "conflictGids": [
       1127,
       10365
@@ -935,7 +933,7 @@
      "byDay": [
       {
        "day": "2026-12-14",
-       "n": 130,
+       "n": 131,
        "exact": 84,
        "conflict": 1,
        "medianPct": 0,
@@ -943,16 +941,16 @@
       },
       {
        "day": "2026-12-15",
-       "n": 119,
-       "exact": 82,
+       "n": 124,
+       "exact": 85,
        "conflict": 1,
        "medianPct": 0,
        "maxPct": 8.1473
       },
       {
        "day": "2026-12-16",
-       "n": 117,
-       "exact": 55,
+       "n": 124,
+       "exact": 59,
        "conflict": 0,
        "medianPct": 0.057,
        "maxPct": 2.4449
@@ -1176,42 +1174,42 @@
   "key": "p",
   "src": "intraday_agg",
   "stat": {
-   "n": 366,
-   "gids": 130,
-   "exact": 302,
-   "exactPct": 82.5137,
+   "n": 379,
+   "gids": 131,
+   "exact": 313,
+   "exactPct": 82.5858,
    "medianPct": 0,
    "p75Pct": 0,
    "p90Pct": 0.2801,
    "p99Pct": 2.8302,
    "maxPct": 14.2857,
-   "over5Pct": 0.2732,
+   "over5Pct": 0.2639,
    "conflictGidCount": 1,
-   "conflictShare": 0.7692,
+   "conflictShare": 0.7634,
    "conflictGids": [
     9512
    ],
    "byDay": [
     {
      "day": "2026-12-14",
-     "n": 130,
-     "exact": 105,
+     "n": 131,
+     "exact": 106,
      "conflict": 0,
      "medianPct": 0,
      "maxPct": 3.0675
     },
     {
      "day": "2026-12-15",
-     "n": 119,
-     "exact": 103,
+     "n": 124,
+     "exact": 107,
      "conflict": 0,
      "medianPct": 0,
      "maxPct": 4.7
     },
     {
      "day": "2026-12-16",
-     "n": 117,
-     "exact": 94,
+     "n": 124,
+     "exact": 100,
      "conflict": 1,
      "medianPct": 0,
      "maxPct": 14.2857
@@ -1224,18 +1222,18 @@
   "key": "p",
   "src": "rt_snapshot",
   "stat": {
-   "n": 4538,
-   "gids": 1539,
+   "n": 4532,
+   "gids": 1534,
    "exact": 1698,
-   "exactPct": 37.4174,
-   "medianPct": 0.2093,
+   "exactPct": 37.4669,
+   "medianPct": 0.2088,
    "p75Pct": 1.1461,
    "p90Pct": 3.1487,
    "p99Pct": 12.3824,
    "maxPct": 62.814,
-   "over5Pct": 5.2887,
+   "over5Pct": 5.2957,
    "conflictGidCount": 214,
-   "conflictShare": 13.9051,
+   "conflictShare": 13.9505,
    "conflictGids": [
     13,
     26,
@@ -1463,7 +1461,7 @@
     },
     {
      "day": "2026-12-15",
-     "n": 1502,
+     "n": 1501,
      "exact": 941,
      "conflict": 16,
      "medianPct": 0,
@@ -1471,27 +1469,27 @@
     },
     {
      "day": "2026-12-16",
-     "n": 1513,
+     "n": 1508,
      "exact": 382,
      "conflict": 111,
-     "medianPct": 0.4578,
+     "medianPct": 0.4525,
      "maxPct": 41.8605
     }
    ]
   },
   "comparableStat": {
-   "n": 1502,
-   "gids": 1502,
+   "n": 1501,
+   "gids": 1501,
    "exact": 941,
-   "exactPct": 62.6498,
+   "exactPct": 62.6915,
    "medianPct": 0,
-   "p75Pct": 0.2165,
+   "p75Pct": 0.2132,
    "p90Pct": 0.9672,
    "p99Pct": 5.3465,
    "maxPct": 50,
-   "over5Pct": 1.0652,
+   "over5Pct": 1.066,
    "conflictGidCount": 16,
-   "conflictShare": 1.0652,
+   "conflictShare": 1.066,
    "conflictGids": [
     28,
     447,
@@ -1513,7 +1511,7 @@
    "byDay": [
     {
      "day": "2026-12-15",
-     "n": 1502,
+     "n": 1501,
      "exact": 941,
      "conflict": 16,
      "medianPct": 0,
@@ -1526,12 +1524,12 @@
  "level": "ok",
  "levelBasis": "p × intraday_agg × 可比点（≥20:00）",
  "conflictGidCount": 1,
- "conflictShare": 0.7692,
+ "conflictShare": 0.7634,
  "conflictGids": [
   9512
  ],
  "snapshotConflictGidCount": 214,
- "snapshotConflictShare": 13.9051,
+ "snapshotConflictShare": 13.9505,
  "snapshotConflictGids": [
   13,
   26,
@@ -1983,17 +1981,17 @@
   }
  ],
  "excluded": {
-  "total": 3102,
+  "total": 3083,
   "byReason": {
-   "sample_before_20h": 2764,
-   "sample_not_same_day": 338
+   "sample_before_20h": 2746,
+   "sample_not_same_day": 337
   },
   "gidsByReason": {
-   "sample_before_20h": 1565,
-   "sample_not_same_day": 338
+   "sample_before_20h": 1558,
+   "sample_not_same_day": 337
   },
   "note": "不可比点（采样时刻/采样日期不满足主口径规则），不计入主指标，但数量全部如实报出"
  },
  "selfTest": null,
- "message": "主口径（p × intraday_agg × 可比点）：366 个 (gid×日)、130 个 gid 可比，完全相等 82.5137%，中位 0%，>5% 的品 1/130 个（0.7692%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：4538 个 (gid×日)、1539 个 gid，中位 0.2093%，>5% 的品 214/1539 个（13.9051%）；其中同日 ≥20:00 的可比子集 1502 个、>5% 的品 16；不可比点 3102 个（sample_before_20h=2764、sample_not_same_day=338）已单列"
+ "message": "主口径（p × intraday_agg × 可比点）：379 个 (gid×日)、131 个 gid 可比，完全相等 82.5858%，中位 0%，>5% 的品 1/131 个（0.7634%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：4532 个 (gid×日)、1534 个 gid，中位 0.2088%，>5% 的品 214/1534 个（13.9505%）；其中同日 ≥20:00 的可比子集 1501 个、>5% 的品 16；不可比点 3083 个（sample_before_20h=2746、sample_not_same_day=337）已单列"
 }
