@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-18T12:27:52.554Z",
+ "at": "2026-12-18T15:21:18.407Z",
  "atText": "2026-12-18",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -90,8 +90,8 @@
   "obs": 243526,
   "liquidObs": 126992,
   "currentItems": 11,
-  "currentLiquid": 682,
-  "excludedFired": 60,
+  "currentLiquid": 681,
+  "excludedFired": 59,
   "A": 11,
   "B": 0,
   "C": 0
@@ -1208,13 +1208,6 @@
    ]
   },
   {
-   "gid": "682",
-   "name": "双持贝瑞塔 | 天秤之月 (崭新出厂)",
-   "fired": [
-    "B"
-   ]
-  },
-  {
    "gid": "175",
    "name": "AUG | 变色龙 (崭新出厂)",
    "fired": [
@@ -1340,9 +1333,9 @@
    "priceChg60": -0.0616,
    "priceChg30": -0.0739,
    "listedDropFromHigh": -0.2295,
-   "buySurge": 0.25,
-   "buyLevel": 10,
-   "buyPctile": 0.0559,
+   "buySurge": 0.4375,
+   "buyLevel": 11.5,
+   "buyPctile": 0.0643,
    "price": 35.19,
    "listed": 141,
    "inTierBuyP90": false,
@@ -1352,7 +1345,7 @@
     "在售 60 日中位比前 60 日 +25.9%（对数斜率 +34.7%）",
     "同期价格 -6.2%（没涨）",
     "在售距 60 日高 -23.0%",
-    "求购 30 日中位比前段 +25.0%（10.0 单 vs 前段 8.0 单）",
+    "求购 30 日中位比前段 +43.8%（11.5 单 vs 前段 8.0 单）",
     "同 tier 求购 p90 = 161.0 单"
    ],
    "staleDays": 0,
