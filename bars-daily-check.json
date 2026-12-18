@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1797585577804,
- "atText": "2026/12/18 17:19:37",
+ "at": 1797596460633,
+ "atText": "2026/12/18 20:21:00",
  "script": "verify_bars_daily.cjs",
  "purpose": "任务④：每天和 csqaq 官方核对一次自建日线，差异 >5% 记入 conflict 并报警（只报不改）；★ 2026-11-17 起 intraday_agg / rt_snapshot 两口径分开统计，主指标只算可比点",
  "caliber": {
@@ -327,54 +327,73 @@
    ]
   },
   "b": {
-   "n": 33,
-   "gids": 11,
-   "exact": 2,
-   "exactPct": 6.0606,
-   "medianPct": 27.2727,
-   "p75Pct": 38.2716,
-   "p90Pct": 52.6012,
+   "n": 90,
+   "gids": 30,
+   "exact": 7,
+   "exactPct": 7.7778,
+   "medianPct": 25.4237,
+   "p75Pct": 42.5,
+   "p90Pct": 65,
    "p99Pct": 107.4074,
    "maxPct": 107.4074,
-   "over5Pct": 78.7879,
-   "conflictGidCount": 10,
-   "conflictShare": 90.9091,
+   "over5Pct": 86.6667,
+   "conflictGidCount": 29,
+   "conflictShare": 96.6667,
    "conflictGids": [
     578,
+    769,
+    807,
+    896,
+    1068,
+    1295,
     1319,
+    1376,
+    1430,
     1500,
     1516,
+    2011,
     2103,
     2295,
+    6441,
     6543,
+    9556,
     9563,
+    9607,
     9618,
-    13449
+    9736,
+    13449,
+    13463,
+    13660,
+    15537,
+    16476,
+    16518,
+    19553,
+    19558
    ],
    "byDay": [
     {
      "day": "2026-12-15",
-     "n": 11,
-     "exact": 0,
-     "conflict": 8,
+     "n": 30,
+     "exact": 1,
+     "conflict": 26,
      "medianPct": 33.3333,
      "maxPct": 107.4074
     },
     {
      "day": "2026-12-16",
-     "n": 11,
-     "exact": 1,
-     "conflict": 9,
-     "medianPct": 10.6667,
-     "maxPct": 52.6012
+     "n": 30,
+     "exact": 3,
+     "conflict": 26,
+     "medianPct": 22.2222,
+     "maxPct": 65
     },
     {
      "day": "2026-12-17",
-     "n": 11,
-     "exact": 1,
-     "conflict": 9,
-     "medianPct": 27.2727,
-     "maxPct": 78.3784
+     "n": 30,
+     "exact": 3,
+     "conflict": 26,
+     "medianPct": 26.3158,
+     "maxPct": 81.3187
     }
    ]
   },
@@ -895,97 +914,135 @@
    },
    "rt_snapshot": {
     "raw": {
-     "n": 33,
-     "gids": 11,
-     "exact": 2,
-     "exactPct": 6.0606,
-     "medianPct": 27.2727,
-     "p75Pct": 38.2716,
-     "p90Pct": 52.6012,
+     "n": 90,
+     "gids": 30,
+     "exact": 7,
+     "exactPct": 7.7778,
+     "medianPct": 25.4237,
+     "p75Pct": 42.5,
+     "p90Pct": 65,
      "p99Pct": 107.4074,
      "maxPct": 107.4074,
-     "over5Pct": 78.7879,
-     "conflictGidCount": 10,
-     "conflictShare": 90.9091,
+     "over5Pct": 86.6667,
+     "conflictGidCount": 29,
+     "conflictShare": 96.6667,
      "conflictGids": [
       578,
+      769,
+      807,
+      896,
+      1068,
+      1295,
       1319,
+      1376,
+      1430,
       1500,
       1516,
+      2011,
       2103,
       2295,
+      6441,
       6543,
+      9556,
       9563,
+      9607,
       9618,
-      13449
+      9736,
+      13449,
+      13463,
+      13660,
+      15537,
+      16476,
+      16518,
+      19553,
+      19558
      ],
      "byDay": [
       {
        "day": "2026-12-15",
-       "n": 11,
-       "exact": 0,
-       "conflict": 8,
+       "n": 30,
+       "exact": 1,
+       "conflict": 26,
        "medianPct": 33.3333,
        "maxPct": 107.4074
       },
       {
        "day": "2026-12-16",
-       "n": 11,
-       "exact": 1,
-       "conflict": 9,
-       "medianPct": 10.6667,
-       "maxPct": 52.6012
+       "n": 30,
+       "exact": 3,
+       "conflict": 26,
+       "medianPct": 22.2222,
+       "maxPct": 65
       },
       {
        "day": "2026-12-17",
-       "n": 11,
-       "exact": 1,
-       "conflict": 9,
-       "medianPct": 27.2727,
-       "maxPct": 78.3784
+       "n": 30,
+       "exact": 3,
+       "conflict": 26,
+       "medianPct": 26.3158,
+       "maxPct": 81.3187
       }
      ]
     },
     "comparable": {
-     "n": 22,
-     "gids": 11,
-     "exact": 1,
-     "exactPct": 4.5455,
-     "medianPct": 33.3333,
-     "p75Pct": 45.098,
-     "p90Pct": 76,
+     "n": 60,
+     "gids": 30,
+     "exact": 4,
+     "exactPct": 6.6667,
+     "medianPct": 28.5714,
+     "p75Pct": 50.3759,
+     "p90Pct": 78.3784,
      "p99Pct": 107.4074,
      "maxPct": 107.4074,
-     "over5Pct": 77.2727,
-     "conflictGidCount": 9,
-     "conflictShare": 81.8182,
+     "over5Pct": 86.6667,
+     "conflictGidCount": 28,
+     "conflictShare": 93.3333,
      "conflictGids": [
       578,
+      769,
+      807,
+      896,
+      1068,
+      1295,
       1319,
+      1376,
+      1430,
       1500,
       1516,
+      2011,
       2103,
       2295,
+      6441,
       6543,
+      9556,
       9563,
-      9618
+      9607,
+      9618,
+      9736,
+      13463,
+      13660,
+      15537,
+      16476,
+      16518,
+      19553,
+      19558
      ],
      "byDay": [
       {
        "day": "2026-12-15",
-       "n": 11,
-       "exact": 0,
-       "conflict": 8,
+       "n": 30,
+       "exact": 1,
+       "conflict": 26,
        "medianPct": 33.3333,
        "maxPct": 107.4074
       },
       {
        "day": "2026-12-17",
-       "n": 11,
-       "exact": 1,
-       "conflict": 9,
-       "medianPct": 27.2727,
-       "maxPct": 78.3784
+       "n": 30,
+       "exact": 3,
+       "conflict": 26,
+       "medianPct": 26.3158,
+       "maxPct": 81.3187
       }
      ]
     }
@@ -1734,17 +1791,17 @@
   }
  ],
  "excluded": {
-  "total": 1556,
+  "total": 1575,
   "byReason": {
-   "sample_before_20h": 1215,
-   "sample_not_same_day": 341
+   "sample_before_20h": 1232,
+   "sample_not_same_day": 343
   },
   "gidsByReason": {
-   "sample_before_20h": 1203,
-   "sample_not_same_day": 341
+   "sample_before_20h": 1215,
+   "sample_not_same_day": 343
   },
   "note": "不可比点（采样时刻/采样日期不满足主口径规则），不计入主指标，但数量全部如实报出"
  },
  "selfTest": null,
- "message": "主口径（p × intraday_agg × 可比点）：381 个 (gid×日)、127 个 gid 可比，完全相等 80.5774%，中位 0%，>5% 的品 1/127 个（0.7874%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：4586 个 (gid×日)、1531 个 gid，中位 0%，>5% 的品 134/1531 个（8.7524%）；其中同日 ≥20:00 的可比子集 3055 个、>5% 的品 29；不可比点 1556 个（sample_before_20h=1215、sample_not_same_day=341）已单列"
+ "message": "主口径（p × intraday_agg × 可比点）：381 个 (gid×日)、127 个 gid 可比，完全相等 80.5774%，中位 0%，>5% 的品 1/127 个（0.7874%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：4586 个 (gid×日)、1531 个 gid，中位 0%，>5% 的品 134/1531 个（8.7524%）；其中同日 ≥20:00 的可比子集 3055 个、>5% 的品 29；不可比点 1575 个（sample_before_20h=1232、sample_not_same_day=343）已单列"
 }
