@@ -3,8 +3,8 @@
  "thresholdPct": 5,
  "sections": {
   "daily_verify": {
-   "at": 1797640489534,
-   "atText": "2026/12/19 08:34:49",
+   "at": 1797652210275,
+   "atText": "2026/12/19 11:50:10",
    "level": "ok",
    "caliber": "p × intraday_agg × 可比点（≥20:00）",
    "eveningHour": 20,
@@ -22,10 +22,10 @@
     9512
    ],
    "snapshotLevel": "warn",
-   "snapshotCompared": 3329,
-   "snapshotMedianPct": 0.0544,
-   "snapshotConflictGidCount": 124,
-   "snapshotConflictShare": 8.1152,
+   "snapshotCompared": 3698,
+   "snapshotMedianPct": 0.0212,
+   "snapshotConflictGidCount": 129,
+   "snapshotConflictShare": 8.4424,
    "snapshotConflictGids": [
     28,
     107,
@@ -42,10 +42,12 @@
     870,
     878,
     887,
+    990,
     1091,
     1099,
     1127,
     1149,
+    1196,
     1226,
     1333,
     1400,
@@ -59,6 +61,7 @@
     1783,
     1810,
     1814,
+    1887,
     2001,
     2022,
     2042,
@@ -116,6 +119,7 @@
     13672,
     13773,
     13849,
+    14724,
     14761,
     15536,
     16484,
@@ -142,6 +146,7 @@
     18272,
     18335,
     18395,
+    18691,
     19491,
     19509,
     19620,
@@ -463,11 +468,11 @@
     "2026-12-17",
     "2026-12-18"
    ],
-   "note": "主口径（p × intraday_agg × 可比点）：378 个 (gid×日)、130 个 gid 可比，完全相等 76.7196%，中位 0%，>5% 的品 3/130 个（2.3077%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：3329 个 (gid×日)、1528 个 gid，中位 0.0544%，>5% 的品 124/1528 个（8.1152%）；其中同日 ≥20:00 的可比子集 1801 个、>5% 的品 16；不可比点 1586 个（sample_before_20h=1242、sample_not_same_day=344）已单列"
+   "note": "主口径（p × intraday_agg × 可比点）：378 个 (gid×日)、130 个 gid 可比，完全相等 76.7196%，中位 0%，>5% 的品 3/130 个（2.3077%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：3698 个 (gid×日)、1528 个 gid，中位 0.0212%，>5% 的品 129/1528 个（8.4424%）；其中同日 ≥20:00 的可比子集 2170 个、>5% 的品 22；不可比点 1586 个（sample_before_20h=1242、sample_not_same_day=344）已单列"
   },
   "merge_junction": {
-   "at": 1797640484280,
-   "atText": "2026/12/19 08:34:44",
+   "at": 1797652205760,
+   "atText": "2026/12/19 11:50:05",
    "level": "bad",
    "officialLatestLabel": "2026-12-17",
    "officialLatestTrueDay": "2026-12-18",
@@ -713,8 +718,8 @@
    "note": "⚠️ 交界处差异超过 5%（p 中位 0%，>5% 占 0.6126%），请确认口径"
   },
   "intraday_calibration": {
-   "at": 1797640470365,
-   "atText": "2026/12/19 08:34:30",
+   "at": 1797652192749,
+   "atText": "2026/12/19 11:49:52",
    "level": "bad",
    "compared": 9794,
    "gids": 228,
@@ -885,13 +890,13 @@
    "note": "⚠️ 分时聚合与官方日线中位差异 0%，超过 5% 门槛，请人工确认口径后再用"
   },
   "rt_snapshot_vs_intraday": {
-   "at": 1797640484503,
-   "atText": "2026/12/19 08:34:44",
+   "at": 1797652205953,
+   "atText": "2026/12/19 11:50:05",
    "level": "ok",
    "compared": 91,
    "medianPct": 0,
-   "p90Pct": 0.8021,
-   "maxPct": 6.1766,
+   "p90Pct": 2.0492,
+   "maxPct": 5.0332,
    "over5PctShare": 1.0989,
    "conflictGidCount": 1,
    "conflictGids": [],
@@ -899,8 +904,8 @@
   }
  },
  "level": "bad",
- "at": 1797640489534,
- "atText": "2026/12/19 08:34:49",
+ "at": 1797652210275,
+ "atText": "2026/12/19 11:50:10",
  "conflictGids": [
   {
    "gid": 11,
