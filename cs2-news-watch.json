@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": 1797765651587,
- "atText": "2026-12-20 19:20:51",
+ "at": 1797835246138,
+ "atText": "2026-12-21 14:40:46",
  "src": "Steam ISteamNews API + RSS",
  "usedSources": [
   "RSS(主源)"
@@ -12,7 +12,7 @@
  "task": {
   "name": "CSQuant_UpdateWatch",
   "registered": true,
-  "checkedAt": 1797765687270,
+  "checkedAt": 1797835334789,
   "note": "计划任务已注册（每 30 分钟巡检）"
  },
  "lastSeen": "697658505892463122",
@@ -48,7 +48,7 @@
    "ok": false,
    "status": 0,
    "bytes": 0,
-   "ms": 35619,
+   "ms": 88546,
    "attempts": 3,
    "error": "read ECONNRESET"
   },
@@ -58,7 +58,7 @@
    "ok": true,
    "status": 200,
    "bytes": 24949,
-   "ms": 809,
+   "ms": 710,
    "attempts": 1,
    "error": null
   }
