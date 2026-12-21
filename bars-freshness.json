@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1797841958607,
- "atText": "2026/12/21 16:32:38",
+ "at": 1797845675338,
+ "atText": "2026/12/21 17:34:35",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -635,12 +635,12 @@
    "2026-12-21"
   ],
   "snapshotByKey": {
-   "p": 128129,
+   "p": 128133,
    "n": 0,
    "b": 2006,
    "bp": 2006
   },
-  "snapshotPoints": 128129,
+  "snapshotPoints": 128133,
   "buyLive": {
    "atText": "2026/10/21 00:09:26",
    "b": 34,
@@ -1225,8 +1225,8 @@
  },
  "live": {
   "date": "2026-12-21",
-  "atText": "2026/12/21 16:29:42",
-  "n": 2109
+  "atText": "2026/12/21 17:32:48",
+  "n": 2113
  },
  "lagDays": 1,
  "extraLagDays": 0,
@@ -1236,7 +1236,7 @@
  "timeLevel": "ok",
  "conflictLevel": "bad",
  "levelBasis": "extraLagDays",
- "levelNote": "自建日线与官方差异台账 level=bad（46 个品 >5%，这是口径/数据质量维度，不影响时效判定）",
+ "levelNote": "自建日线与官方差异台账 level=bad（47 个品 >5%，这是口径/数据质量维度，不影响时效判定）",
  "expectedBarsLatest": "2026-12-19",
  "expectedBarsTrueDay": "2026-12-20",
  "downstreamStale": true,
@@ -1244,7 +1244,7 @@
   {
    "file": "crash-buy.json",
    "label": "事件急跌抄底点",
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-19"
   }
  ],
  "conclusions": [
@@ -1254,7 +1254,7 @@
    "asOf": "2026-12-20",
    "via": "asOf",
    "asOfDate": "2026-12-20",
-   "generatedAt": "2026/12/21 14:37:34",
+   "generatedAt": "2026/12/21 17:31:56",
    "basedOnBars": "2026-12-20",
    "staleVsBars": false
   },
@@ -1264,7 +1264,7 @@
    "asOf": "2026-12-20",
    "via": "asOfSeries",
    "asOfDate": "2026-12-20",
-   "generatedAt": "2026/12/21 16:32:20",
+   "generatedAt": "2026/12/21 17:32:18",
    "basedOnBars": "2026-12-20",
    "staleVsBars": false
   },
@@ -1274,7 +1274,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:37:35",
+   "generatedAt": "2026/12/21 17:31:56",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
@@ -1284,27 +1284,27 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:37:05",
+   "generatedAt": "2026/12/21 17:31:28",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
   {
    "file": "unified-stage.json",
    "label": "统一阶段层",
-   "asOf": "2026/12/21 14:33:49",
+   "asOf": "2026/12/21 17:28:34",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:33:49",
+   "generatedAt": "2026/12/21 17:28:34",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
   {
    "file": "dealer-stage-board.json",
    "label": "做盘阶段看板",
-   "asOf": "2026/12/21 14:28:31",
+   "asOf": "2026/12/21 17:24:00",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:28:31",
+   "generatedAt": "2026/12/21 17:24:00",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
@@ -1314,18 +1314,18 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:23:54",
+   "generatedAt": "2026/12/21 17:19:53",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
   {
    "file": "crash-buy.json",
    "label": "事件急跌抄底点",
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-19",
    "via": "asOf",
-   "asOfDate": "2026-12-18",
+   "asOfDate": "2026-12-19",
    "generatedAt": null,
-   "basedOnBars": "2026-12-18",
+   "basedOnBars": "2026-12-19",
    "staleVsBars": true
   },
   {
@@ -1344,7 +1344,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:25:54",
+   "generatedAt": "2026/12/21 17:21:44",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   },
@@ -1354,7 +1354,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/21 14:36:37",
+   "generatedAt": "2026/12/21 17:31:02",
    "basedOnBars": "2026-12-19",
    "staleVsBars": null
   }
@@ -1362,50 +1362,50 @@
  "conflict": {
   "level": "bad",
   "thresholdPct": 5,
-  "conflictGidCount": 46,
-  "message": "⚠️ 自建日线与 csqaq 官方有 46 个品差异 >5%，请确认口径",
+  "conflictGidCount": 47,
+  "message": "⚠️ 自建日线与 csqaq 官方有 47 个品差异 >5%，请确认口径",
   "sections": [
    {
     "section": "daily_verify",
     "level": "ok",
-    "compared": 381,
+    "compared": 367,
     "medianPct": 0,
     "conflictGidCount": 2,
-    "atText": "2026/12/21 14:23:18"
+    "atText": "2026/12/21 17:19:18"
    },
    {
     "section": "merge_junction",
     "level": "bad",
-    "compared": 9926,
+    "compared": 10044,
     "medianPct": 0,
-    "conflictGidCount": 46,
-    "atText": "2026/12/21 14:23:13"
+    "conflictGidCount": 47,
+    "atText": "2026/12/21 17:19:13"
    },
    {
     "section": "intraday_calibration",
     "level": "bad",
-    "compared": 9926,
+    "compared": 10044,
     "medianPct": 0,
-    "conflictGidCount": 46,
-    "atText": "2026/12/21 14:22:59"
+    "conflictGidCount": 47,
+    "atText": "2026/12/21 17:18:59"
    },
    {
     "section": "rt_snapshot_vs_intraday",
-    "level": "warn",
+    "level": "ok",
     "compared": 118,
     "medianPct": 0,
-    "conflictGidCount": 8,
-    "atText": "2026/12/21 14:23:13"
+    "conflictGidCount": 1,
+    "atText": "2026/12/21 17:19:13"
    }
   ],
-  "atText": "2026/12/21 14:23:18"
+  "atText": "2026/12/21 17:19:18"
  },
- "message": "官方日线标签 2026-12-19（= UTC+8 交易日 2026-12-20） → 生效最新 2026-12-20 = UTC+8 交易日 2026-12-21；自建日线覆盖 70 天（已补到 2026-12-21，追加 1 天）；⚠️ 自建日线与官方差异台账 level=bad（46 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
- "conflictText": "⚠️ 自建日线与 csqaq 官方有 46 个品差异 >5%，请确认口径",
+ "message": "官方日线标签 2026-12-19（= UTC+8 交易日 2026-12-20） → 生效最新 2026-12-20 = UTC+8 交易日 2026-12-21；自建日线覆盖 70 天（已补到 2026-12-21，追加 1 天）；⚠️ 自建日线与官方差异台账 level=bad（47 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
+ "conflictText": "⚠️ 自建日线与 csqaq 官方有 47 个品差异 >5%，请确认口径",
  "alarm": {
   "level": "bad",
-  "text": "⚠️ 自建日线与 csqaq 官方有 46 个品差异 >5%，请确认口径",
-  "detail": "⚠️ 自建日线与 csqaq 官方有 46 个品差异 >5%，请确认口径",
-  "since": "2026/12/21 14:23:18"
+  "text": "⚠️ 自建日线与 csqaq 官方有 47 个品差异 >5%，请确认口径",
+  "detail": "⚠️ 自建日线与 csqaq 官方有 47 个品差异 >5%，请确认口径",
+  "since": "2026/12/21 17:19:18"
  }
 }
