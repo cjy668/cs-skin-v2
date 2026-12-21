@@ -1,8 +1,8 @@
 {
  "v": 1,
- "at": 1797740505110,
- "atText": "2026-12-20 12:21:45",
- "refDate": "2026-12-17",
+ "at": 1797835092572,
+ "atText": "2026-12-21 14:38:12",
+ "refDate": "2026-12-18",
  "script": "cs-quant/building_list.cjs",
  "purpose": "「正在建的」统一列表：只收通过历史验证的类型（|DiD| ≥ 5pp 且 p ≤ 0.05 且方向为正）；没通过的如实排除并写明原因。",
  "disclaimer": "★ 这是统计信号，不是预测。每条只说明「历史上出现同类形态之后怎么走」，不保证这次也这样走；在售量减少无法区分「成交」与「撤单」。不构成买卖建议，仓位与是否下单由您决定。",
@@ -17,7 +17,7 @@
    "definition": "A60：在售 60 日中位比前 60 日 ≥ +20%，价格 60 日 < +20%，且已从 60 日高回落 5~25%；A7：在售 7 日 ≥ +20% 且价格 7 日 < +20%",
    "did60": 0.0557,
    "p60": 0.005,
-   "did120": 0.1065,
+   "did120": 0.1063,
    "p120": 0.005,
    "treatedRate120": 0.2257,
    "controlRate120": 0.2161,
@@ -26,17 +26,17 @@
    "nTreatedCells": 3312,
    "nCombos": 5,
    "nCombosPass": 4,
-   "reason": "中心组合 ret60 DiD +5.6pp（p=0.005），5 组里 4 组同向显著（80%），ret120 DiD +10.7pp 同号 → 通过"
+   "reason": "中心组合 ret60 DiD +5.6pp（p=0.005），5 组里 4 组同向显著（80%），ret120 DiD +10.6pp 同号 → 通过"
   }
  ],
  "excludedTypes": [
   {
    "type": "B",
    "label": "B 型 · 真吸筹（在售下降 + 价格不动）",
-   "reason": "中心组合 ret60 DiD +2.0pp（p=0.1144）未过门槛 |DiD| ≥ 5pp 且 p ≤ 0.05：不显著",
-   "did60": 0.0199,
-   "did120": 0.0256,
-   "p60": 0.1144,
+   "reason": "中心组合 ret60 DiD +1.9pp（p=0.1343）未过门槛 |DiD| ≥ 5pp 且 p ≤ 0.05：不显著",
+   "did60": 0.0191,
+   "did120": 0.0258,
+   "p60": 0.1343,
    "direction": "positive",
    "primaryParams": {
     "X": 0.1,
@@ -46,14 +46,14 @@
    },
    "nCombos": 48,
    "nCombosPass": 22,
-   "currentFired": 3
+   "currentFired": 2
   },
   {
    "type": "C",
    "label": "C 型 · 挂货未成交（在售上升 + 价格不动）",
    "reason": "中心组合 ret60 DiD -0.1pp（p=0.8806）未过门槛 |DiD| ≥ 5pp 且 p ≤ 0.05：不显著",
    "did60": -0.0015,
-   "did120": 0.0084,
+   "did120": 0.0083,
    "p60": 0.8806,
    "direction": "negative",
    "primaryParams": {
@@ -63,7 +63,7 @@
    },
    "nCombos": 12,
    "nCombosPass": 1,
-   "currentFired": 37
+   "currentFired": 42
   }
  ],
  "validationSource": "data/building-signals.json",
@@ -98,23 +98,23 @@
    "name": "沙漠之鹰 | 古铜密码 (崭新出厂)",
    "caseName": "控制收藏品",
    "tier": "large",
-   "price": 121.5,
+   "price": 117.9,
    "kinds": [
     "A"
    ],
    "variants": [
-    "A60"
+    "A7"
    ],
-   "variant": "A60",
-   "dN7": -0.0071,
-   "dP7": -0.0581,
-   "listedNow": 1251,
+   "variant": "A7",
+   "dN7": 0.322,
+   "dP7": -0.1363,
+   "listedNow": 1519,
    "buyNow": 85.5,
-   "listedSurge": 0.542,
-   "priceChg60": -0.0418,
-   "listedDropFromHigh": -0.0685,
-   "concDecline": 1,
-   "buy7Chg": -0.0899,
+   "listedSurge": 0.5622,
+   "priceChg60": -0.214,
+   "listedDropFromHigh": 0,
+   "concDecline": 0,
+   "buy7Chg": -0.2418,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -123,15 +123,15 @@
    "roomGainMed": 7.8443,
    "roomPairs": 1,
    "dying": false,
-   "score": 97.35,
+   "score": 98.28,
    "scoreParts": {
-    "strength": 0.942,
+    "strength": 0.9622,
     "liquidity": 1,
     "room": 1,
     "dyingPenalty": 1
    },
-   "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +54.2%（价格 60 日 -4.2%，在售距 60 日高 -6.9%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +32.2%（价格 7 日 -13.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 69,
     "events": [
@@ -166,23 +166,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +54.2%",
-    "在售距 60 日高 -6.9%",
-    "在售 7 日 -0.7%",
-    "价格 7 日 -5.8%，60 日 -4.2%",
-    "求购 7 日 -9.0%（81.0 单）",
+    "在售 60 日中位比前段 +56.2%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +32.2%",
+    "价格 7 日 -13.6%，60 日 -21.4%",
+    "求购 7 日 -24.2%（69.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 1
   },
   {
-   "gid": 12602,
-   "name": "双持贝瑞塔 | 街头抢匪 (崭新出厂)",
-   "caseName": "浩劫收藏品",
-   "tier": "small",
-   "price": 103.7,
+   "gid": 12196,
+   "name": "沙漠之鹰 | 蓝色层压板 (崭新出厂)",
+   "caseName": "棱彩2号武器箱",
+   "tier": "mid",
+   "price": 23.8,
    "kinds": [
     "A"
    ],
@@ -190,336 +190,167 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 1.4265,
-   "dP7": -0.1358,
-   "listedNow": 1024,
-   "buyNow": 30,
-   "listedSurge": -0.0754,
-   "priceChg60": 6.7043,
-   "listedDropFromHigh": -0.0536,
+   "dN7": 0.4886,
+   "dP7": 0.0008,
+   "listedNow": 1112,
+   "buyNow": 63,
+   "listedSurge": -0.014,
+   "priceChg60": 0.0149,
+   "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": -0.3182,
-   "stage": "rallyEarly",
-   "stageName": "拉升早期",
-   "deadVerdict": "alive",
-   "stockType": "倒货型",
-   "distribute": "low",
-   "roomGainMed": 3.4224,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 96.62,
-   "scoreParts": {
-    "strength": 1,
-    "liquidity": 0.8918,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +142.7%（价格 7 日 -13.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 26,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A60",
-      "ret120": 2.0154,
-      "max120": 2.5185,
-      "dN7": -0.0755,
-      "listedSurge": 0.4147
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": 1.9629,
-      "max120": 2.4571,
-      "dN7": -0.1139,
-      "listedSurge": 0.353
-     },
-     {
-      "date": "2026-08-14",
-      "variant": "A60",
-      "ret120": 2.0258,
-      "max120": 2.1842,
-      "dN7": 0.1875,
-      "listedSurge": 0.3469
-     }
-    ],
-    "ret120Med": 0.2391,
-    "max120Med": 1.0338,
-    "doubleRate": 0.5,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -7.5%",
-    "在售距 60 日高 -5.4%",
-    "在售 7 日 +142.7%",
-    "价格 7 日 -13.6%，60 日 +670.4%",
-    "求购 7 日 -31.8%（30.0 单）",
-    "阶段：拉升早期"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 2
-  },
-  {
-   "gid": 6359,
-   "name": "Tec-9 | 蓝钛 (崭新出厂)",
-   "caseName": "反恐精英 2 号武器箱",
-   "tier": "large",
-   "price": 116.4,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.5075,
-   "dP7": -0.1242,
-   "listedNow": 603,
-   "buyNow": 41,
-   "listedSurge": -0.2629,
-   "priceChg60": -0.2108,
-   "listedDropFromHigh": -0.0836,
-   "concDecline": 0,
-   "buy7Chg": -0.1714,
+   "buy7Chg": -0.0794,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
    "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 14.3254,
-   "roomPairs": 1,
+   "roomGainMed": 3.224,
+   "roomPairs": 2,
    "dying": false,
-   "score": 92.91,
+   "score": 94.09,
    "scoreParts": {
-    "strength": 0.9075,
-    "liquidity": 0.9053,
+    "strength": 0.8886,
+    "liquidity": 0.9745,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +50.8%（价格 7 日 -12.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +48.9%（价格 7 日 +0.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 47,
+    "n": 57,
     "events": [
      {
-      "date": "2026-09-03",
+      "date": "2026-08-09",
       "variant": "A60",
-      "ret120": -0.5523,
-      "max120": -0.0077,
-      "dN7": 0.0484,
-      "listedSurge": 1.9268
+      "ret120": -0.345,
+      "max120": 2.8906,
+      "dN7": -0.117,
+      "listedSurge": 0.2126
      },
      {
-      "date": "2026-08-29",
-      "variant": "A60+A7",
-      "ret120": -0.602,
-      "max120": 0.0121,
-      "dN7": 0.3154,
-      "listedSurge": 1.9842
+      "date": "2026-08-04",
+      "variant": "A60",
+      "ret120": -0.1348,
+      "max120": 2.9348,
+      "dN7": -0.0216,
+      "listedSurge": 0.2138
      },
      {
       "date": "2026-07-30",
-      "variant": "A7",
-      "ret120": -0.6092,
-      "max120": 0.0263,
-      "dN7": 0.7635,
-      "listedSurge": 0.9073
+      "variant": "A60",
+      "ret120": -0.0831,
+      "max120": 2.4682,
+      "dN7": 0.0361,
+      "listedSurge": 0.22
      }
     ],
-    "ret120Med": -0.128,
-    "max120Med": 0.0896,
-    "doubleRate": 0.1277,
+    "ret120Med": 0.1135,
+    "max120Med": 0.9078,
+    "doubleRate": 0.4561,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -26.3%",
-    "在售距 60 日高 -8.4%",
-    "在售 7 日 +50.8%",
-    "价格 7 日 -12.4%，60 日 -21.1%",
-    "求购 7 日 -17.1%（29.0 单）",
-    "近30日在售较峰后 −20.9%",
+    "在售 60 日中位比前段 -1.4%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +48.9%",
+    "价格 7 日 +0.1%，60 日 +1.5%",
+    "求购 7 日 -7.9%（58.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 3
+   "rank": 2
   },
   {
-   "gid": 17478,
-   "name": "XM1014 | 西装革履 (崭新出厂)",
-   "caseName": "幻彩 3 号武器箱",
-   "tier": "small",
-   "price": 15.46,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.6537,
-   "dP7": -0.1906,
-   "listedNow": 382,
-   "buyNow": 15,
-   "listedSurge": -0.0512,
-   "priceChg60": -0.0726,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
-   "buy7Chg": 0.2,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.0829,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 92.14,
-   "scoreParts": {
-    "strength": 1,
-    "liquidity": 0.7611,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +65.4%（价格 7 日 -19.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 56,
-    "events": [
-     {
-      "date": "2026-08-16",
-      "variant": "A60",
-      "ret120": -0.3628,
-      "max120": 0.0073,
-      "dN7": -0.0328,
-      "listedSurge": 0.2214
-     },
-     {
-      "date": "2026-08-01",
-      "variant": "A60",
-      "ret120": -0.5435,
-      "max120": -0.0049,
-      "dN7": 0.0689,
-      "listedSurge": 0.2131
-     },
-     {
-      "date": "2026-07-07",
-      "variant": "A7",
-      "ret120": -0.5824,
-      "max120": 0.3233,
-      "dN7": 0.2771,
-      "listedSurge": 1.0069
-     }
-    ],
-    "ret120Med": -0.0217,
-    "max120Med": 0.1726,
-    "doubleRate": 0.125,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -5.1%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +65.4%",
-    "价格 7 日 -19.1%，60 日 -7.3%",
-    "求购 7 日 +20.0%（18.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 4
-  },
-  {
-   "gid": 901,
-   "name": "FN57 | 三位一体 (崭新出厂)",
-   "caseName": "“野火大行动”武器箱",
+   "gid": 1619,
+   "name": "MP9 | 橘皮涂装 (崭新出厂)",
+   "caseName": "安全处所收藏品",
    "tier": "mid",
-   "price": 86.6,
+   "price": 16.9,
    "kinds": [
     "A"
    ],
    "variants": [
-    "A7"
+    "A60"
    ],
-   "variant": "A7",
-   "dN7": 0.5194,
-   "dP7": -0.1163,
-   "listedNow": 196,
-   "buyNow": 37,
-   "listedSurge": -0.1144,
-   "priceChg60": 0.2737,
-   "listedDropFromHigh": -0.1404,
+   "variant": "A60",
+   "dN7": -0.0079,
+   "dP7": -0.0332,
+   "listedNow": 753,
+   "buyNow": 15,
+   "listedSurge": 1.0151,
+   "priceChg60": -0.4367,
+   "listedDropFromHigh": -0.1345,
    "concDecline": 0,
-   "buy7Chg": -0.1163,
+   "buy7Chg": -0.0625,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
    "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 3.0268,
-   "roomPairs": 2,
+   "roomGainMed": 3.9717,
+   "roomPairs": 3,
    "dying": false,
-   "score": 90.38,
+   "score": 93.94,
    "scoreParts": {
-    "strength": 0.9194,
-    "liquidity": 0.8099,
+    "strength": 1,
+    "liquidity": 0.8118,
     "room": 1,
     "dyingPenalty": 1
    },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +51.9%（价格 7 日 -11.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "verdict": "在售 60 日建仓 · 价格未涨",
+   "why": "在售 60 日中位比前 60 日 +101.5%（价格 60 日 -43.7%，在售距 60 日高 -13.4%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
-    "n": 31,
+    "n": 23,
     "events": [
      {
-      "date": "2026-08-04",
-      "variant": "A7",
-      "ret120": -0.4161,
-      "max120": 0.3584,
-      "dN7": 0.9832,
-      "listedSurge": -0.2022
+      "date": "2026-08-14",
+      "variant": "A60+A7",
+      "ret120": -0.3083,
+      "max120": 0.1518,
+      "dN7": 0.3734,
+      "listedSurge": 0.3615
      },
      {
-      "date": "2026-07-30",
+      "date": "2026-07-25",
       "variant": "A7",
-      "ret120": -0.504,
-      "max120": 0.0253,
-      "dN7": 0.8598,
-      "listedSurge": -0.1548
+      "ret120": -0.6615,
+      "max120": 0.0846,
+      "dN7": 0.6233,
+      "listedSurge": 0.2
      },
      {
-      "date": "2026-06-30",
+      "date": "2026-07-15",
       "variant": "A7",
-      "ret120": -0.7106,
-      "max120": 1.6873,
-      "dN7": 0.5238,
-      "listedSurge": 0.4635
+      "ret120": -0.6268,
+      "max120": -0.0129,
+      "dN7": 0.325,
+      "listedSurge": 0.2788
      }
     ],
-    "ret120Med": 0.3974,
-    "max120Med": 1.8263,
-    "doubleRate": 0.8387,
+    "ret120Med": -0.1418,
+    "max120Med": 1.5133,
+    "doubleRate": 0.6522,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -11.4%",
-    "在售距 60 日高 -14.0%",
-    "在售 7 日 +51.9%",
-    "价格 7 日 -11.6%，60 日 +27.4%",
-    "求购 7 日 -11.6%（38.0 单）",
+    "在售 60 日中位比前段 +101.5%",
+    "在售距 60 日高 -13.4%",
+    "在售 7 日 -0.8%",
+    "价格 7 日 -3.3%，60 日 -43.7%",
+    "求购 7 日 -6.3%（15.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 5
+   "rank": 3
   },
   {
-   "gid": 20459,
-   "name": "AWP | CMYK (崭新出厂)",
-   "caseName": "平面设计收藏品",
-   "tier": "huge",
-   "price": 4920,
+   "gid": 1757,
+   "name": "P2000 | 致命红蝎 (崭新出厂)",
+   "caseName": "炙热沙城收藏品",
+   "tier": "large",
+   "price": 340,
    "kinds": [
     "A"
    ],
@@ -527,75 +358,243 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.4338,
-   "dP7": -0.0889,
-   "listedNow": 314,
-   "buyNow": 53.5,
-   "listedSurge": -0.1167,
-   "priceChg60": 0.4157,
-   "listedDropFromHigh": -0.0279,
+   "dN7": 0.4933,
+   "dP7": -0.1905,
+   "listedNow": 448,
+   "buyNow": 45.5,
+   "listedSurge": 0.0302,
+   "priceChg60": 0.2364,
+   "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.0133,
-   "stage": "rallyEarly",
-   "stageName": "拉升早期",
+   "buy7Chg": -0.2615,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "alive",
-   "stockType": "控盘型",
+   "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 3.5846,
-   "roomPairs": 1,
+   "roomGainMed": 2.2542,
+   "roomPairs": 2,
    "dying": false,
-   "score": 88.87,
+   "score": 91.93,
    "scoreParts": {
-    "strength": 0.8338,
-    "liquidity": 0.8863,
+    "strength": 0.8933,
+    "liquidity": 0.8947,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +43.4%（价格 7 日 -8.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +49.3%（价格 7 日 -19.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 43,
+    "n": 54,
     "events": [
      {
-      "date": "2026-02-18",
-      "variant": "A60",
-      "ret120": -0.4166,
-      "max120": 0.224,
-      "dN7": 0.0609,
-      "listedSurge": 0.2074
+      "date": "2026-08-14",
+      "variant": "A7",
+      "ret120": -0.2837,
+      "max120": -0.0358,
+      "dN7": 0.2061,
+      "listedSurge": 0.1904
      },
      {
-      "date": "2026-01-29",
-      "variant": "A60",
-      "ret120": -0.3476,
-      "max120": 0.2634,
-      "dN7": 0.0683,
-      "listedSurge": 0.3802
+      "date": "2026-06-20",
+      "variant": "A7",
+      "ret120": -0.7224,
+      "max120": 0.1246,
+      "dN7": 0.253,
+      "listedSurge": 0.038
      },
      {
-      "date": "2026-01-24",
-      "variant": "A60",
-      "ret120": -0.5089,
-      "max120": 0.2073,
-      "dN7": -0.0536,
-      "listedSurge": 0.4163
+      "date": "2026-06-15",
+      "variant": "A7",
+      "ret120": -0.7516,
+      "max120": -0.0042,
+      "dN7": 0.5569,
+      "listedSurge": -0.0151
      }
     ],
-    "ret120Med": -0.0791,
-    "max120Med": 0.2444,
-    "doubleRate": 0.2093,
+    "ret120Med": 0.09,
+    "max120Med": 0.4588,
+    "doubleRate": 0.2963,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -11.7%",
-    "在售距 60 日高 -2.8%",
-    "在售 7 日 +43.4%",
-    "价格 7 日 -8.9%，60 日 +41.6%",
-    "求购 7 日 +1.3%（76.0 单）",
-    "近30日在售较峰后 −23.3%",
-    "阶段：拉升早期"
+    "在售 60 日中位比前段 +3.0%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +49.3%",
+    "价格 7 日 -19.0%，60 日 +23.6%",
+    "求购 7 日 -26.2%（48.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 4
+  },
+  {
+   "gid": 19367,
+   "name": "AUG | 三角战术 (崭新出厂)",
+   "caseName": "光谱 2 号武器箱",
+   "tier": "micro",
+   "price": 6.72,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.5622,
+   "dP7": -0.0015,
+   "listedNow": 289,
+   "buyNow": 15.5,
+   "listedSurge": -0.1139,
+   "priceChg60": 0.0945,
+   "listedDropFromHigh": -0.2354,
+   "concDecline": 0,
+   "buy7Chg": 0.4167,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 2.1754,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 89.93,
+   "scoreParts": {
+    "strength": 0.9622,
+    "liquidity": 0.7437,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +56.2%（价格 7 日 -0.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 25,
+    "events": [
+     {
+      "date": "2026-08-20",
+      "variant": "A60",
+      "ret120": -0.334,
+      "max120": 0.3568,
+      "dN7": -0.0677,
+      "listedSurge": 0.6303
+     },
+     {
+      "date": "2026-08-15",
+      "variant": "A60+A7",
+      "ret120": -0.3465,
+      "max120": 0.1977,
+      "dN7": 0.4061,
+      "listedSurge": 0.7357
+     },
+     {
+      "date": "2026-07-21",
+      "variant": "A7",
+      "ret120": -0.5598,
+      "max120": 0.2458,
+      "dN7": 0.3166,
+      "listedSurge": 0.9265
+     }
+    ],
+    "ret120Med": -0.4977,
+    "max120Med": 0.7926,
+    "doubleRate": 0.4,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -11.4%",
+    "在售距 60 日高 -23.5%",
+    "在售 7 日 +56.2%",
+    "价格 7 日 -0.1%，60 日 +9.4%",
+    "求购 7 日 +41.7%（17.0 单）",
+    "近30日在售较峰后 −17.2%",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 5
+  },
+  {
+   "gid": 1508,
+   "name": "MP7 | 陆军斥候 (崭新出厂)",
+   "caseName": "安全处所收藏品",
+   "tier": "micro",
+   "price": 5.96,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.5208,
+   "dP7": -0.2021,
+   "listedNow": 365,
+   "buyNow": 14.5,
+   "listedSurge": -0.0021,
+   "priceChg60": 0.3393,
+   "listedDropFromHigh": 0,
+   "concDecline": 0,
+   "buy7Chg": -0.381,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 5.1394,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 88.53,
+   "scoreParts": {
+    "strength": 0.9208,
+    "liquidity": 0.754,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +52.1%（价格 7 日 -20.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 12,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A7",
+      "ret120": -0.3149,
+      "max120": 0.4414,
+      "dN7": 0.2789,
+      "listedSurge": 0.3441
+     },
+     {
+      "date": "2026-08-14",
+      "variant": "A7",
+      "ret120": -0.0689,
+      "max120": 0.5714,
+      "dN7": 0.2328,
+      "listedSurge": 0.4974
+     },
+     {
+      "date": "2026-07-15",
+      "variant": "A60+A7",
+      "ret120": -0.628,
+      "max120": -0.0083,
+      "dN7": 0.3613,
+      "listedSurge": 0.6453
+     }
+    ],
+    "ret120Med": -0.6077,
+    "max120Med": 0.3772,
+    "doubleRate": 0,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -0.2%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +52.1%",
+    "价格 7 日 -20.2%，60 日 +33.9%",
+    "求购 7 日 -38.1%（13.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 6
   },
@@ -604,7 +603,7 @@
    "name": "AK-47 | 幻影破坏者 (崭新出厂)",
    "caseName": "棱彩2号武器箱",
    "tier": "large",
-   "price": 233.5,
+   "price": 222.4,
    "kinds": [
     "A"
    ],
@@ -612,15 +611,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3589,
-   "dP7": 0.1119,
-   "listedNow": 1772,
-   "buyNow": 117.5,
+   "dN7": 0.3395,
+   "dP7": -0.0372,
+   "listedNow": 1669,
+   "buyNow": 116.5,
    "listedSurge": -0.1682,
-   "priceChg60": 1.0904,
-   "listedDropFromHigh": -0.0483,
-   "concDecline": 0,
-   "buy7Chg": -0.0566,
+   "priceChg60": 0.8673,
+   "listedDropFromHigh": -0.1037,
+   "concDecline": 1,
+   "buy7Chg": -0.1226,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -629,22 +628,22 @@
    "roomGainMed": 4.0391,
    "roomPairs": 1,
    "dying": false,
-   "score": 88.32,
+   "score": 87.3,
    "scoreParts": {
-    "strength": 0.7589,
+    "strength": 0.7395,
     "liquidity": 1,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +35.9%（价格 7 日 +11.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +33.9%（价格 7 日 -3.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 40,
     "events": [
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": 0.2936,
+      "ret120": 0.2321,
       "max120": 1.138,
       "dN7": -0.0142,
       "listedSurge": 0.235
@@ -652,7 +651,7 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": 0.4548,
+      "ret120": 0.3857,
       "max120": 1.4044,
       "dN7": 0.0874,
       "listedSurge": 0.2442
@@ -666,29 +665,29 @@
       "listedSurge": 0.2583
      }
     ],
-    "ret120Med": 0.2668,
+    "ret120Med": 0.2419,
     "max120Med": 0.6244,
     "doubleRate": 0.4,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
     "在售 60 日中位比前段 -16.8%",
-    "在售距 60 日高 -4.8%",
-    "在售 7 日 +35.9%",
-    "价格 7 日 +11.2%，60 日 +109.0%",
-    "求购 7 日 -5.7%（100.0 单）",
+    "在售距 60 日高 -10.4%",
+    "在售 7 日 +33.9%",
+    "价格 7 日 -3.7%，60 日 +86.7%",
+    "求购 7 日 -12.3%（93.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 7
   },
   {
-   "gid": 1753,
-   "name": "P2000 | 红色碎片迷彩 (崭新出厂)",
-   "caseName": "反恐精英 3 号武器箱",
-   "tier": "small",
-   "price": 105,
+   "gid": 2316,
+   "name": "SSG 08 | 迂回路线 (崭新出厂)",
+   "caseName": "死亡游乐园收藏品",
+   "tier": "mid",
+   "price": 378,
    "kinds": [
     "A"
    ],
@@ -696,75 +695,74 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.5849,
-   "dP7": 0.1811,
-   "listedNow": 168,
-   "buyNow": 8,
-   "listedSurge": 0.2432,
-   "priceChg60": 0.2522,
-   "listedDropFromHigh": -0.1642,
+   "dN7": 0.4906,
+   "dP7": 0.0648,
+   "listedNow": 316,
+   "buyNow": 11.5,
+   "listedSurge": -0.1708,
+   "priceChg60": 1.8528,
+   "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.625,
-   "stage": "calm",
-   "stageName": "平静",
+   "buy7Chg": 0.5417,
+   "stage": "rallyEarly",
+   "stageName": "拉升早期",
    "deadVerdict": "alive",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 4.8657,
+   "roomGainMed": 2.3858,
    "roomPairs": 1,
    "dying": false,
-   "score": 86.63,
+   "score": 85.96,
    "scoreParts": {
-    "strength": 0.9849,
-    "liquidity": 0.634,
+    "strength": 0.8906,
+    "liquidity": 0.7187,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +58.5%（价格 7 日 +18.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +49.1%（价格 7 日 +6.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 4,
+    "n": 41,
     "events": [
      {
-      "date": "2026-06-10",
-      "variant": "A7",
-      "ret120": -0.5257,
-      "max120": 0.019,
-      "dN7": 1.1613,
-      "listedSurge": 0.2738
+      "date": "2026-09-03",
+      "variant": "A60",
+      "ret120": 0.541,
+      "max120": 0.541,
+      "dN7": 0.0335,
+      "listedSurge": 1.1444
      },
      {
-      "date": "2026-05-21",
-      "variant": "A7",
-      "ret120": -0.2401,
-      "max120": 0.4913,
-      "dN7": 1.2917,
-      "listedSurge": 0.2289
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": 0.5429,
+      "max120": 0.5429,
+      "dN7": -0.063,
+      "listedSurge": 1.5844
      },
      {
-      "date": "2026-04-26",
-      "variant": "A7",
-      "ret120": -0.0044,
-      "max120": 0.3639,
-      "dN7": 0.2917,
-      "listedSurge": 0.175
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": 0.5317,
+      "max120": 0.5317,
+      "dN7": 0,
+      "listedSurge": 1.7136
      }
     ],
-    "ret120Med": -0.1222,
-    "max120Med": 0.26,
-    "doubleRate": 0,
+    "ret120Med": 0.24,
+    "max120Med": 0.298,
+    "doubleRate": 0.2683,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +24.3%",
-    "在售距 60 日高 -16.4%",
-    "在售 7 日 +58.5%",
-    "价格 7 日 +18.1%，60 日 +25.2%",
-    "求购 7 日 +62.5%（13.0 单）",
-    "近10日 +29.3%",
-    "阶段：平静"
+    "在售 60 日中位比前段 -17.1%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +49.1%",
+    "价格 7 日 +6.5%，60 日 +185.3%",
+    "求购 7 日 +54.2%（37.0 单）",
+    "阶段：拉升早期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 8
   },
@@ -773,22 +771,22 @@
    "name": "MP9 | 致命毒药 (崭新出厂)",
    "caseName": "幻彩武器箱",
    "tier": "mid",
-   "price": 31.98,
+   "price": 31.03,
    "kinds": [
     "A"
    ],
    "variants": [
-    "A7"
+    "A60"
    ],
-   "variant": "A7",
-   "dN7": 0.4867,
-   "dP7": 0.0152,
-   "listedNow": 892,
-   "buyNow": 12.5,
-   "listedSurge": 1.0229,
-   "priceChg60": -0.3452,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
+   "variant": "A60",
+   "dN7": -0.0688,
+   "dP7": -0.0086,
+   "listedNow": 704,
+   "buyNow": 11.5,
+   "listedSurge": 1.0905,
+   "priceChg60": -0.3585,
+   "listedDropFromHigh": -0.2108,
+   "concDecline": 1,
    "buy7Chg": 0,
    "stage": "calm",
    "stageName": "平静",
@@ -798,15 +796,15 @@
    "roomGainMed": 1.4311,
    "roomPairs": 3,
    "dying": false,
-   "score": 85.92,
+   "score": 85.32,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.797,
+    "liquidity": 0.7786,
     "room": 0.7156,
     "dyingPenalty": 1
    },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +48.7%（价格 7 日 +1.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "verdict": "在售 60 日建仓 · 价格未涨",
+   "why": "在售 60 日中位比前 60 日 +109.1%（价格 60 日 -35.8%，在售距 60 日高 -21.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 51,
     "events": [
@@ -841,108 +839,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +102.3%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +48.7%",
-    "价格 7 日 +1.5%，60 日 -34.5%",
+    "在售 60 日中位比前段 +109.1%",
+    "在售距 60 日高 -21.1%",
+    "在售 7 日 -6.9%",
+    "价格 7 日 -0.9%，60 日 -35.8%",
     "求购 7 日 0.0%（11.0 单）",
-    "近10日 +20.9%",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 9
-  },
-  {
-   "gid": 892,
-   "name": "FN57 | 斯康里娅 (崭新出厂)",
-   "caseName": "伽玛 2 号武器箱",
-   "tier": "mid",
-   "price": 56.8,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.4398,
-   "dP7": -0.2507,
-   "listedNow": 239,
-   "buyNow": 25,
-   "listedSurge": -0.1052,
-   "priceChg60": 1.417,
-   "listedDropFromHigh": -0.8187,
-   "concDecline": 0,
-   "buy7Chg": -0.3235,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 3.6794,
-   "roomPairs": 3,
-   "dying": false,
-   "score": 85.85,
-   "scoreParts": {
-    "strength": 0.8398,
-    "liquidity": 0.7814,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +44.0%（价格 7 日 -25.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 22,
-    "events": [
-     {
-      "date": "2026-06-25",
-      "variant": "A60",
-      "ret120": -0.4576,
-      "max120": 0.5926,
-      "dN7": -0.187,
-      "listedSurge": 0.8041
-     },
-     {
-      "date": "2026-06-20",
-      "variant": "A7",
-      "ret120": -0.3909,
-      "max120": 1.2291,
-      "dN7": 0.324,
-      "listedSurge": 0.8795
-     },
-     {
-      "date": "2026-06-15",
-      "variant": "A7",
-      "ret120": -0.4584,
-      "max120": 0.7992,
-      "dN7": 0.3916,
-      "listedSurge": 1.2308
-     }
-    ],
-    "ret120Med": -0.3236,
-    "max120Med": 0.539,
-    "doubleRate": 0.2727,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -10.5%",
-    "在售距 60 日高 -81.9%",
-    "在售 7 日 +44.0%",
-    "价格 7 日 -25.1%，60 日 +141.7%",
-    "求购 7 日 -32.4%（23.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 10
   },
   {
    "gid": 15537,
    "name": "格洛克 18 型 | 冬季战术 (崭新出厂)",
    "caseName": "反冲武器箱",
    "tier": "small",
-   "price": 5.96,
+   "price": 5.86,
    "kinds": [
     "A"
    ],
@@ -950,15 +863,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.5279,
-   "dP7": -0.051,
-   "listedNow": 1097,
+   "dN7": 0.5396,
+   "dP7": -0.0957,
+   "listedNow": 1050,
    "buyNow": 17,
    "listedSurge": -0.1388,
-   "priceChg60": 0.0643,
-   "listedDropFromHigh": -0.0036,
-   "concDecline": 0,
-   "buy7Chg": 0.3529,
+   "priceChg60": 0.0121,
+   "listedDropFromHigh": -0.0463,
+   "concDecline": 1,
+   "buy7Chg": 0,
    "stage": "accumulate",
    "stageName": "吸筹",
    "deadVerdict": "alive",
@@ -967,22 +880,22 @@
    "roomGainMed": 1.4807,
    "roomPairs": 3,
    "dying": false,
-   "score": 84.8,
+   "score": 85.29,
    "scoreParts": {
-    "strength": 0.9279,
+    "strength": 0.9396,
     "liquidity": 0.8298,
     "room": 0.7403,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +52.8%（价格 7 日 -5.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +54.0%（价格 7 日 -9.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 23,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A60",
-      "ret120": -0.398,
+      "ret120": -0.4081,
       "max120": -0.0172,
       "dN7": 0.0624,
       "listedSurge": 0.8319
@@ -990,7 +903,7 @@
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": -0.4655,
+      "ret120": -0.4744,
       "max120": -0.0314,
       "dN7": 0.0097,
       "listedSurge": 0.7755
@@ -998,26 +911,111 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": -0.4099,
+      "ret120": -0.4198,
       "max120": 0.1584,
       "dN7": 0.0109,
       "listedSurge": 0.7851
      }
     ],
-    "ret120Med": -0.4655,
+    "ret120Med": -0.4744,
     "max120Med": 0.2925,
     "doubleRate": 0.1304,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
     "在售 60 日中位比前段 -13.9%",
-    "在售距 60 日高 -0.4%",
-    "在售 7 日 +52.8%",
-    "价格 7 日 -5.1%，60 日 +6.4%",
-    "求购 7 日 +35.3%（23.0 单）",
+    "在售距 60 日高 -4.6%",
+    "在售 7 日 +54.0%",
+    "价格 7 日 -9.6%，60 日 +1.2%",
+    "求购 7 日 0.0%（18.0 单）",
     "阶段：吸筹"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 10
+  },
+  {
+   "gid": 20459,
+   "name": "AWP | CMYK (崭新出厂)",
+   "caseName": "平面设计收藏品",
+   "tier": "huge",
+   "price": 5099.5,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.3288,
+   "dP7": -0.0449,
+   "listedNow": 291,
+   "buyNow": 59,
+   "listedSurge": -0.115,
+   "priceChg60": 0.3827,
+   "listedDropFromHigh": -0.0991,
+   "concDecline": 1,
+   "buy7Chg": 0.0133,
+   "stage": "rallyEarly",
+   "stageName": "拉升早期",
+   "deadVerdict": "alive",
+   "stockType": "控盘型",
+   "distribute": "low",
+   "roomGainMed": 3.5846,
+   "roomPairs": 1,
+   "dying": false,
+   "score": 83.79,
+   "scoreParts": {
+    "strength": 0.7288,
+    "liquidity": 0.8915,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +32.9%（价格 7 日 -4.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 43,
+    "events": [
+     {
+      "date": "2026-02-18",
+      "variant": "A60",
+      "ret120": -0.4166,
+      "max120": 0.224,
+      "dN7": 0.0609,
+      "listedSurge": 0.2074
+     },
+     {
+      "date": "2026-01-29",
+      "variant": "A60",
+      "ret120": -0.3476,
+      "max120": 0.2634,
+      "dN7": 0.0683,
+      "listedSurge": 0.3802
+     },
+     {
+      "date": "2026-01-24",
+      "variant": "A60",
+      "ret120": -0.5089,
+      "max120": 0.2073,
+      "dN7": -0.0536,
+      "listedSurge": 0.4163
+     }
+    ],
+    "ret120Med": -0.0791,
+    "max120Med": 0.2444,
+    "doubleRate": 0.2093,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -11.5%",
+    "在售距 60 日高 -9.9%",
+    "在售 7 日 +32.9%",
+    "价格 7 日 -4.5%，60 日 +38.3%",
+    "求购 7 日 +1.3%（76.0 单）",
+    "近30日在售较峰后 −23.1%",
+    "阶段：拉升早期"
+   ],
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 11
   },
@@ -1026,23 +1024,23 @@
    "name": "M4A4 | 红色 DDPAT (崭新出厂)",
    "caseName": "2021 炙热沙城 II 收藏品",
    "tier": "large",
-   "price": 609,
+   "price": 603,
    "kinds": [
     "A"
    ],
    "variants": [
-    "A60"
+    "A7"
    ],
-   "variant": "A60",
-   "dN7": 0.0379,
-   "dP7": -0.0081,
-   "listedNow": 301,
-   "buyNow": 60.5,
-   "listedSurge": 0.4522,
-   "priceChg60": -0.2835,
-   "listedDropFromHigh": -0.1121,
-   "concDecline": 2,
-   "buy7Chg": 0.0484,
+   "variant": "A7",
+   "dN7": 0.2556,
+   "dP7": -0.0115,
+   "listedNow": 339,
+   "buyNow": 61.5,
+   "listedSurge": 0.4775,
+   "priceChg60": -0.3751,
+   "listedDropFromHigh": 0,
+   "concDecline": 0,
+   "buy7Chg": 0.0156,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -1051,22 +1049,22 @@
    "roomGainMed": 1.3957,
    "roomPairs": 2,
    "dying": false,
-   "score": 82.32,
+   "score": 83.71,
    "scoreParts": {
-    "strength": 0.8522,
-    "liquidity": 0.8969,
+    "strength": 0.8775,
+    "liquidity": 0.9076,
     "room": 0.6979,
     "dyingPenalty": 1
    },
-   "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +45.2%（价格 60 日 -28.4%，在售距 60 日高 -11.2%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +25.6%（价格 7 日 -1.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 27,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A7",
-      "ret120": -0.4244,
+      "ret120": -0.4301,
       "max120": -0.0085,
       "dN7": 0.6752,
       "listedSurge": 0.435
@@ -1094,23 +1092,184 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +45.2%",
-    "在售距 60 日高 -11.2%",
-    "在售 7 日 +3.8%（连续下降 2 天）",
-    "价格 7 日 -0.8%，60 日 -28.4%",
-    "求购 7 日 +4.8%（65.0 单）",
+    "在售 60 日中位比前段 +47.8%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +25.6%",
+    "价格 7 日 -1.1%，60 日 -37.5%",
+    "求购 7 日 +1.6%（65.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 12
+  },
+  {
+   "gid": 1882,
+   "name": "P250 | 银装素裹 (崭新出厂)",
+   "caseName": "解体厂收藏品",
+   "tier": "mid",
+   "price": 1774.28,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 4.5357,
+   "dP7": 0.0489,
+   "listedNow": 155,
+   "buyNow": 5,
+   "listedSurge": 0,
+   "priceChg60": 0.0533,
+   "listedDropFromHigh": -0.0064,
+   "concDecline": 0,
+   "buy7Chg": 0.6,
+   "stage": "distribute",
+   "stageName": "派发",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 1.7607,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 82.33,
+   "scoreParts": {
+    "strength": 1,
+    "liquidity": 0.5817,
+    "room": 0.8804,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +453.6%（价格 7 日 +4.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 2,
+    "events": [
+     {
+      "date": "2026-08-04",
+      "variant": "A7",
+      "ret120": -0.2851,
+      "max120": 0.3202,
+      "dN7": 2.6667,
+      "listedSurge": 2.0972
+     },
+     {
+      "date": "2026-05-06",
+      "variant": "A7",
+      "ret120": -0.3447,
+      "max120": 0.2097,
+      "dN7": 4,
+      "listedSurge": 0.0345
+     }
+    ],
+    "ret120Med": -0.3149,
+    "max120Med": 0.265,
+    "doubleRate": 0,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 0.0%",
+    "在售距 60 日高 -0.6%",
+    "在售 7 日 +453.6%",
+    "价格 7 日 +4.9%，60 日 +5.3%",
+    "求购 7 日 +60.0%（8.0 单）",
+    "近30日在售较峰后 −72.8%",
+    "阶段：派发"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 13
+  },
+  {
+   "gid": 6543,
+   "name": "USP 消音版 | 次时代 (崭新出厂)",
+   "caseName": "手套武器箱",
+   "tier": "huge",
+   "price": 158.88,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2288,
+   "dP7": -0.1149,
+   "listedNow": 3738,
+   "buyNow": 165,
+   "listedSurge": 0.0794,
+   "priceChg60": -0.3645,
+   "listedDropFromHigh": -0.0683,
+   "concDecline": 0,
+   "buy7Chg": -0.1437,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 7.1172,
+   "roomPairs": 1,
+   "dying": false,
+   "score": 81.16,
+   "scoreParts": {
+    "strength": 0.6288,
+    "liquidity": 1,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +22.9%（价格 7 日 -11.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 47,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A60+A7",
+      "ret120": -0.5177,
+      "max120": -0.0255,
+      "dN7": 0.3565,
+      "listedSurge": 1.0453
+     },
+     {
+      "date": "2026-08-04",
+      "variant": "A7",
+      "ret120": -0.5646,
+      "max120": 0.0437,
+      "dN7": 0.3557,
+      "listedSurge": 0.628
+     },
+     {
+      "date": "2026-07-30",
+      "variant": "A7",
+      "ret120": -0.5692,
+      "max120": 0.0146,
+      "dN7": 0.3936,
+      "listedSurge": 0.4353
+     }
+    ],
+    "ret120Med": 0.5494,
+    "max120Med": 1.0604,
+    "doubleRate": 0.5106,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +7.9%",
+    "在售距 60 日高 -6.8%",
+    "在售 7 日 +22.9%",
+    "价格 7 日 -11.5%，60 日 -36.4%",
+    "求购 7 日 -14.4%（149.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 14
   },
   {
    "gid": 1173,
    "name": "格洛克 18 型 | 鼬鼠 (崭新出厂)",
    "caseName": "伽玛 2 号武器箱",
    "tier": "large",
-   "price": 142,
+   "price": 138,
    "kinds": [
     "A"
    ],
@@ -1118,15 +1277,15 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.0152,
-   "dP7": -0.1012,
-   "listedNow": 669,
-   "buyNow": 71.5,
-   "listedSurge": 0.2296,
-   "priceChg60": -0.4156,
-   "listedDropFromHigh": -0.0984,
-   "concDecline": 2,
-   "buy7Chg": -0.2571,
+   "dN7": 0.0655,
+   "dP7": -0.1534,
+   "listedNow": 667,
+   "buyNow": 70.5,
+   "listedSurge": 0.2326,
+   "priceChg60": -0.4271,
+   "listedDropFromHigh": -0.1011,
+   "concDecline": 3,
+   "buy7Chg": -0.2778,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "alive",
@@ -1135,22 +1294,22 @@
    "roomGainMed": 2.2787,
    "roomPairs": 4,
    "dying": false,
-   "score": 80.6,
+   "score": 80.73,
    "scoreParts": {
-    "strength": 0.6296,
-    "liquidity": 0.9754,
+    "strength": 0.6326,
+    "liquidity": 0.9736,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +23.0%（价格 60 日 -41.6%，在售距 60 日高 -9.8%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +23.3%（价格 60 日 -42.7%，在售距 60 日高 -10.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 53,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A60",
-      "ret120": -0.3618,
+      "ret120": -0.3798,
       "max120": 0.2809,
       "dN7": 0.1079,
       "listedSurge": 0.3259
@@ -1158,7 +1317,7 @@
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": -0.3632,
+      "ret120": -0.3812,
       "max120": 0.278,
       "dN7": -0.0062,
       "listedSurge": 0.409
@@ -1166,7 +1325,7 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": -0.3005,
+      "ret120": -0.3202,
       "max120": 0.4039,
       "dN7": -0.0482,
       "listedSurge": 0.4418
@@ -1178,191 +1337,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +23.0%",
-    "在售距 60 日高 -9.8%",
-    "在售 7 日 +1.5%（连续下降 2 天）",
-    "价格 7 日 -10.1%，60 日 -41.6%",
-    "求购 7 日 -25.7%（52.0 单）",
+    "在售 60 日中位比前段 +23.3%",
+    "在售距 60 日高 -10.1%",
+    "在售 7 日 +6.5%（连续下降 3 天）",
+    "价格 7 日 -15.3%，60 日 -42.7%",
+    "求购 7 日 -27.8%（52.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 13
-  },
-  {
-   "gid": 1238,
-   "name": "M4A1消音版 | 闪回 (崭新出厂)",
-   "caseName": "手套武器箱",
-   "tier": "huge",
-   "price": 469.5,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A60"
-   ],
-   "variant": "A60",
-   "dN7": -0.035,
-   "dP7": 0.0433,
-   "listedNow": 937,
-   "buyNow": 89,
-   "listedSurge": 0.2188,
-   "priceChg60": -0.3757,
-   "listedDropFromHigh": -0.2113,
-   "concDecline": 2,
-   "buy7Chg": -0.0851,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.391,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 80.57,
-   "scoreParts": {
-    "strength": 0.6187,
-    "liquidity": 1,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +21.9%（价格 60 日 -37.6%，在售距 60 日高 -21.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
-   "history": {
-    "n": 52,
-    "events": [
-     {
-      "date": "2026-08-24",
-      "variant": "A7",
-      "ret120": -0.4569,
-      "max120": 0.2851,
-      "dN7": 0.4333,
-      "listedSurge": 1.3025
-     },
-     {
-      "date": "2026-08-19",
-      "variant": "A60",
-      "ret120": -0.4808,
-      "max120": 0.2286,
-      "dN7": 0.0295,
-      "listedSurge": 1.1062
-     },
-     {
-      "date": "2026-07-30",
-      "variant": "A60+A7",
-      "ret120": -0.4845,
-      "max120": 0.1489,
-      "dN7": 0.3822,
-      "listedSurge": 0.4204
-     }
-    ],
-    "ret120Med": 0.459,
-    "max120Med": 0.7894,
-    "doubleRate": 0.4615,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +21.9%",
-    "在售距 60 日高 -21.1%",
-    "在售 7 日 -3.5%（连续下降 2 天）",
-    "价格 7 日 +4.3%，60 日 -37.6%",
-    "求购 7 日 -8.5%（86.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 14
-  },
-  {
-   "gid": 667,
-   "name": "双持贝瑞塔 | 龙之双子 (崭新出厂)",
-   "caseName": "暗影武器箱",
-   "tier": "small",
-   "price": 21.5,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.3929,
-   "dP7": -0.1042,
-   "listedNow": 156,
-   "buyNow": 13,
-   "listedSurge": -0.0522,
-   "priceChg60": 0.303,
-   "listedDropFromHigh": -0.2607,
-   "concDecline": 0,
-   "buy7Chg": -0.1765,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "倒货型",
-   "distribute": "low",
-   "roomGainMed": 4.5814,
-   "roomPairs": 1,
-   "dying": false,
-   "score": 80.2,
-   "scoreParts": {
-    "strength": 0.7929,
-    "liquidity": 0.6788,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +39.3%（价格 7 日 -10.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 48,
-    "events": [
-     {
-      "date": "2026-07-20",
-      "variant": "A7",
-      "ret120": -0.5697,
-      "max120": -0.0373,
-      "dN7": 0.3558,
-      "listedSurge": 0.1523
-     },
-     {
-      "date": "2026-07-05",
-      "variant": "A7",
-      "ret120": -0.5666,
-      "max120": 0.3596,
-      "dN7": 0.2529,
-      "listedSurge": 0.4182
-     },
-     {
-      "date": "2026-06-15",
-      "variant": "A7",
-      "ret120": -0.5803,
-      "max120": 0.4129,
-      "dN7": 0.4419,
-      "listedSurge": 0.522
-     }
-    ],
-    "ret120Med": 0.0711,
-    "max120Med": 0.4225,
-    "doubleRate": 0.2708,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -5.2%",
-    "在售距 60 日高 -26.1%",
-    "在售 7 日 +39.3%",
-    "价格 7 日 -10.4%，60 日 +30.3%",
-    "求购 7 日 -17.6%（14.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 15
   },
   {
-   "gid": 18712,
-   "name": "内格夫 | 动力装载机 (崭新出厂)",
-   "caseName": "左轮武器箱",
+   "gid": 18286,
+   "name": "MAG-7 | 铋晶体 (崭新出厂)",
+   "caseName": "“激流大行动”武器箱",
    "tier": "mid",
-   "price": 42,
+   "price": 26.5,
    "kinds": [
     "A"
    ],
@@ -1370,83 +1361,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.318,
-   "dP7": 0.0458,
-   "listedNow": 286,
-   "buyNow": 22,
-   "listedSurge": -0.0423,
-   "priceChg60": 0.0244,
-   "listedDropFromHigh": -0.0684,
+   "dN7": 0.5926,
+   "dP7": -0.1167,
+   "listedNow": 344,
+   "buyNow": 14.5,
+   "listedSurge": -0.2477,
+   "priceChg60": -0.2838,
+   "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": -0.2222,
-   "stage": "distribute",
-   "stageName": "派发",
+   "buy7Chg": -0.2105,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "alive",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 2.6812,
-   "roomPairs": 2,
+   "roomGainMed": 1.215,
+   "roomPairs": 1,
    "dying": false,
-   "score": 79.99,
+   "score": 80.7,
    "scoreParts": {
-    "strength": 0.718,
-    "liquidity": 0.7808,
-    "room": 1,
+    "strength": 0.9926,
+    "liquidity": 0.7496,
+    "room": 0.6075,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +31.8%（价格 7 日 +4.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +59.3%（价格 7 日 -11.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 37,
+    "n": 17,
     "events": [
      {
-      "date": "2026-06-17",
-      "variant": "A60",
-      "ret120": -0.3745,
-      "max120": 0.0773,
-      "dN7": -0.0524,
-      "listedSurge": 0.2805
-     },
-     {
-      "date": "2026-06-12",
-      "variant": "A60",
-      "ret120": -0.3579,
-      "max120": 0.0787,
-      "dN7": 0.1157,
-      "listedSurge": 0.2494
-     },
-     {
-      "date": "2026-05-08",
+      "date": "2026-07-17",
       "variant": "A7",
-      "ret120": -0.4187,
-      "max120": -0.0362,
-      "dN7": 0.3401,
-      "listedSurge": -0.13
+      "ret120": -0.4769,
+      "max120": 0.223,
+      "dN7": 0.216,
+      "listedSurge": 0.1332
+     },
+     {
+      "date": "2026-01-18",
+      "variant": "A60",
+      "ret120": 0.0518,
+      "max120": 0.6528,
+      "dN7": -0.055,
+      "listedSurge": 0.7563
+     },
+     {
+      "date": "2026-01-13",
+      "variant": "A60",
+      "ret120": -0.0278,
+      "max120": 0.5542,
+      "dN7": -0.0198,
+      "listedSurge": 0.8119
      }
     ],
-    "ret120Med": 0.0552,
-    "max120Med": 0.2523,
-    "doubleRate": 0.1892,
+    "ret120Med": 0.2724,
+    "max120Med": 0.6528,
+    "doubleRate": 0.4118,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -4.2%",
-    "在售距 60 日高 -6.8%",
-    "在售 7 日 +31.8%",
-    "价格 7 日 +4.6%，60 日 +2.4%",
-    "求购 7 日 -22.2%（21.0 单）",
-    "阶段：派发"
+    "在售 60 日中位比前段 -24.8%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +59.3%",
+    "价格 7 日 -11.7%，60 日 -28.4%",
+    "求购 7 日 -21.1%（15.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 16
   },
   {
-   "gid": 1508,
-   "name": "MP7 | 陆军斥候 (崭新出厂)",
-   "caseName": "安全处所收藏品",
-   "tier": "micro",
-   "price": 6.07,
+   "gid": 1810,
+   "name": "P250 | 红巢 (崭新出厂)",
+   "caseName": "反恐精英 2 号武器箱",
+   "tier": "small",
+   "price": 46,
    "kinds": [
     "A"
    ],
@@ -1454,83 +1445,251 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3333,
-   "dP7": -0.1896,
-   "listedNow": 332,
-   "buyNow": 14.5,
-   "listedSurge": -0.0021,
-   "priceChg60": 0.7645,
-   "listedDropFromHigh": -0.0321,
-   "concDecline": 1,
-   "buy7Chg": -0.2857,
+   "dN7": 0.3675,
+   "dP7": -0.2923,
+   "listedNow": 160,
+   "buyNow": 20,
+   "listedSurge": 0.0155,
+   "priceChg60": 0.1998,
+   "listedDropFromHigh": -0.1795,
+   "concDecline": 0,
+   "buy7Chg": -0.087,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
    "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 5.1394,
-   "roomPairs": 2,
+   "roomGainMed": 13.0957,
+   "roomPairs": 0,
    "dying": false,
-   "score": 79.68,
+   "score": 80.68,
    "scoreParts": {
-    "strength": 0.7333,
-    "liquidity": 0.747,
+    "strength": 0.7675,
+    "liquidity": 0.727,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +33.3%（价格 7 日 -19.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +36.8%（价格 7 日 -29.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 12,
+    "n": 38,
     "events": [
      {
-      "date": "2026-09-03",
-      "variant": "A7",
-      "ret120": -0.3023,
-      "max120": 0.4414,
-      "dN7": 0.2789,
-      "listedSurge": 0.3441
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": -0.4869,
+      "max120": -0.0185,
+      "dN7": -0.0065,
+      "listedSurge": 0.2551
      },
      {
-      "date": "2026-08-14",
-      "variant": "A7",
-      "ret120": -0.0689,
-      "max120": 0.5714,
-      "dN7": 0.2328,
-      "listedSurge": 0.4974
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": -0.5158,
+      "max120": -0.0076,
+      "dN7": -0.172,
+      "listedSurge": 0.2181
      },
      {
-      "date": "2026-07-15",
-      "variant": "A60+A7",
-      "ret120": -0.628,
-      "max120": -0.0083,
-      "dN7": 0.3613,
-      "listedSurge": 0.6453
+      "date": "2026-08-09",
+      "variant": "A60",
+      "ret120": -0.6468,
+      "max120": -0.018,
+      "dN7": 0.0861,
+      "listedSurge": 0.25
      }
     ],
-    "ret120Med": -0.6077,
-    "max120Med": 0.3772,
-    "doubleRate": 0,
+    "ret120Med": -0.0952,
+    "max120Med": 0.6046,
+    "doubleRate": 0.4211,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -0.2%",
-    "在售距 60 日高 -3.2%",
-    "在售 7 日 +33.3%",
-    "价格 7 日 -19.0%，60 日 +76.5%",
-    "求购 7 日 -28.6%（15.0 单）",
+    "在售 60 日中位比前段 +1.6%",
+    "在售距 60 日高 -17.9%",
+    "在售 7 日 +36.8%",
+    "价格 7 日 -29.2%，60 日 +20.0%",
+    "求购 7 日 -8.7%（21.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 17
+  },
+  {
+   "gid": 13198,
+   "name": "沙漠之鹰 | 后发制人 (崭新出厂)",
+   "caseName": "蛇噬武器箱",
+   "tier": "mid",
+   "price": 32.58,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.3095,
+   "dP7": -0.0415,
+   "listedNow": 990,
+   "buyNow": 46,
+   "listedSurge": 0.0446,
+   "priceChg60": -0.0665,
+   "listedDropFromHigh": -0.2431,
+   "concDecline": 0,
+   "buy7Chg": -0.0588,
+   "stage": "decline",
+   "stageName": "回落",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 1.6752,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 80.45,
+   "scoreParts": {
+    "strength": 0.7095,
+    "liquidity": 0.9393,
+    "room": 0.8376,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +31.0%（价格 7 日 -4.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 30,
+    "events": [
+     {
+      "date": "2026-07-05",
+      "variant": "A7",
+      "ret120": -0.6667,
+      "max120": 0.2381,
+      "dN7": 0.9786,
+      "listedSurge": 0.2378
+     },
+     {
+      "date": "2026-06-25",
+      "variant": "A60",
+      "ret120": -0.3951,
+      "max120": 0.9048,
+      "dN7": -0.1459,
+      "listedSurge": 0.2532
+     },
+     {
+      "date": "2026-06-15",
+      "variant": "A60+A7",
+      "ret120": -0.4571,
+      "max120": 0.9286,
+      "dN7": 0.2118,
+      "listedSurge": 0.2023
+     }
+    ],
+    "ret120Med": 0.2772,
+    "max120Med": 0.6868,
+    "doubleRate": 0.2667,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +4.5%",
+    "在售距 60 日高 -24.3%",
+    "在售 7 日 +31.0%",
+    "价格 7 日 -4.1%，60 日 -6.6%",
+    "求购 7 日 -5.9%（48.0 单）",
+    "阶段：回落"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 18
+  },
+  {
+   "gid": 20464,
+   "name": "AUG | 小猪猪 (崭新出厂)",
+   "caseName": "平面设计收藏品",
+   "tier": "large",
+   "price": 565,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.6119,
+   "dP7": 0.0089,
+   "listedNow": 324,
+   "buyNow": 19.5,
+   "listedSurge": -0.0979,
+   "priceChg60": 0.3018,
+   "listedDropFromHigh": -0.0716,
+   "concDecline": 0,
+   "buy7Chg": 0.0417,
+   "stage": "rallyEarly",
+   "stageName": "拉升早期",
+   "deadVerdict": "alive",
+   "stockType": "控盘型",
+   "distribute": "low",
+   "roomGainMed": 1.0746,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 79.38,
+   "scoreParts": {
+    "strength": 1,
+    "liquidity": 0.777,
+    "room": 0.5373,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +61.2%（价格 7 日 +0.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 26,
+    "events": [
+     {
+      "date": "2026-01-29",
+      "variant": "A60",
+      "ret120": -0.2993,
+      "max120": 0.362,
+      "dN7": -0.1392,
+      "listedSurge": 0.2354
+     },
+     {
+      "date": "2026-01-24",
+      "variant": "A60",
+      "ret120": -0.4935,
+      "max120": 0.2529,
+      "dN7": 0.0647,
+      "listedSurge": 0.3187
+     },
+     {
+      "date": "2026-01-09",
+      "variant": "A60",
+      "ret120": -0.2754,
+      "max120": 0.1531,
+      "dN7": 0.1515,
+      "listedSurge": 0.6931
+     }
+    ],
+    "ret120Med": -0.099,
+    "max120Med": 0.1806,
+    "doubleRate": 0.0385,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -9.8%",
+    "在售距 60 日高 -7.2%",
+    "在售 7 日 +61.2%",
+    "价格 7 日 +0.9%，60 日 +30.2%",
+    "求购 7 日 +4.2%（25.0 单）",
+    "阶段：拉升早期"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 19
   },
   {
    "gid": 18061,
    "name": "新星 | 外表生锈 (崭新出厂)",
    "caseName": "浩劫收藏品",
    "tier": "small",
-   "price": 29.99,
+   "price": 29.59,
    "kinds": [
     "A"
    ],
@@ -1538,15 +1697,15 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.1837,
-   "dP7": -0.0238,
-   "listedNow": 58,
+   "dN7": 0.0962,
+   "dP7": -0.0368,
+   "listedNow": 57,
    "buyNow": 7,
    "listedSurge": 0.5238,
-   "priceChg60": -0.3616,
-   "listedDropFromHigh": -0.1714,
-   "concDecline": 0,
-   "buy7Chg": 0.6,
+   "priceChg60": -0.3635,
+   "listedDropFromHigh": -0.1857,
+   "concDecline": 1,
+   "buy7Chg": 0.4,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -1555,15 +1714,15 @@
    "roomGainMed": 1.9089,
    "roomPairs": 1,
    "dying": false,
-   "score": 79.32,
+   "score": 79.27,
    "scoreParts": {
     "strength": 0.9238,
-    "liquidity": 0.541,
+    "liquidity": 0.5397,
     "room": 0.9545,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +52.4%（价格 60 日 -36.2%，在售距 60 日高 -17.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +52.4%（价格 60 日 -36.4%，在售距 60 日高 -18.6%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 24,
     "events": [
@@ -1599,191 +1758,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 +52.4%",
-    "在售距 60 日高 -17.1%",
-    "在售 7 日 +18.4%",
-    "价格 7 日 -2.4%，60 日 -36.2%",
-    "求购 7 日 +60.0%（8.0 单）",
+    "在售距 60 日高 -18.6%",
+    "在售 7 日 +9.6%",
+    "价格 7 日 -3.7%，60 日 -36.4%",
+    "求购 7 日 +40.0%（7.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 18
-  },
-  {
-   "gid": 13198,
-   "name": "沙漠之鹰 | 后发制人 (崭新出厂)",
-   "caseName": "蛇噬武器箱",
-   "tier": "mid",
-   "price": 32,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2794,
-   "dP7": -0.0778,
-   "listedNow": 989,
-   "buyNow": 46,
-   "listedSurge": 0.0323,
-   "priceChg60": 0,
-   "listedDropFromHigh": -0.2439,
-   "concDecline": 0,
-   "buy7Chg": 0,
-   "stage": "decline",
-   "stageName": "回落",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 1.6752,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 78.9,
-   "scoreParts": {
-    "strength": 0.6794,
-    "liquidity": 0.9393,
-    "room": 0.8376,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +27.9%（价格 7 日 -7.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 30,
-    "events": [
-     {
-      "date": "2026-07-05",
-      "variant": "A7",
-      "ret120": -0.6667,
-      "max120": 0.2381,
-      "dN7": 0.9786,
-      "listedSurge": 0.2378
-     },
-     {
-      "date": "2026-06-25",
-      "variant": "A60",
-      "ret120": -0.3951,
-      "max120": 0.9048,
-      "dN7": -0.1459,
-      "listedSurge": 0.2532
-     },
-     {
-      "date": "2026-06-15",
-      "variant": "A60+A7",
-      "ret120": -0.4571,
-      "max120": 0.9286,
-      "dN7": 0.2118,
-      "listedSurge": 0.2023
-     }
-    ],
-    "ret120Med": 0.2772,
-    "max120Med": 0.6868,
-    "doubleRate": 0.2667,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +3.2%",
-    "在售距 60 日高 -24.4%",
-    "在售 7 日 +27.9%",
-    "价格 7 日 -7.8%，60 日 0.0%",
-    "求购 7 日 0.0%（48.0 单）",
-    "阶段：回落"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 19
-  },
-  {
-   "gid": 1810,
-   "name": "P250 | 红巢 (崭新出厂)",
-   "caseName": "反恐精英 2 号武器箱",
-   "tier": "small",
-   "price": 48.9,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.325,
-   "dP7": -0.1249,
-   "listedNow": 159,
-   "buyNow": 20,
-   "listedSurge": 0.0186,
-   "priceChg60": 0.2652,
-   "listedDropFromHigh": -0.1846,
-   "concDecline": 0,
-   "buy7Chg": 0.1053,
-   "stage": "rallyLate",
-   "stageName": "拉升末期",
-   "deadVerdict": "alive",
-   "stockType": "倒货型",
-   "distribute": "low",
-   "roomGainMed": 13.0957,
-   "roomPairs": 0,
-   "dying": false,
-   "score": 78.62,
-   "scoreParts": {
-    "strength": 0.725,
-    "liquidity": 0.7265,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +32.5%（价格 7 日 -12.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 38,
-    "events": [
-     {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": -0.4545,
-      "max120": -0.0185,
-      "dN7": -0.0065,
-      "listedSurge": 0.2551
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.4853,
-      "max120": -0.0076,
-      "dN7": -0.172,
-      "listedSurge": 0.2181
-     },
-     {
-      "date": "2026-08-09",
-      "variant": "A60",
-      "ret120": -0.6468,
-      "max120": -0.018,
-      "dN7": 0.0861,
-      "listedSurge": 0.25
-     }
-    ],
-    "ret120Med": -0.0952,
-    "max120Med": 0.6046,
-    "doubleRate": 0.4211,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +1.9%",
-    "在售距 60 日高 -18.5%",
-    "在售 7 日 +32.5%",
-    "价格 7 日 -12.5%，60 日 +26.5%",
-    "求购 7 日 +10.5%（21.0 单）",
-    "近10日 +29.8%",
-    "阶段：拉升末期"
-   ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 20
   },
   {
-   "gid": 686,
-   "name": "双持贝瑞塔 | 黑豹 (崭新出厂)",
-   "caseName": "反恐精英 3 号武器箱",
+   "gid": 17478,
+   "name": "XM1014 | 西装革履 (崭新出厂)",
+   "caseName": "幻彩 3 号武器箱",
    "tier": "small",
-   "price": 35.09,
+   "price": 15.47,
    "kinds": [
     "A"
    ],
@@ -1791,83 +1781,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3237,
-   "dP7": -0.2367,
-   "listedNow": 184,
-   "buyNow": 14,
-   "listedSurge": -0.1145,
-   "priceChg60": 0.0637,
-   "listedDropFromHigh": -0.0936,
+   "dN7": 0.304,
+   "dP7": -0.1802,
+   "listedNow": 356,
+   "buyNow": 15,
+   "listedSurge": -0.0512,
+   "priceChg60": -0.0636,
+   "listedDropFromHigh": -0.0681,
    "concDecline": 1,
-   "buy7Chg": 0,
+   "buy7Chg": 0.2,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 2.0737,
+   "roomGainMed": 2.0829,
    "roomPairs": 2,
    "dying": false,
-   "score": 77.65,
+   "score": 78.51,
    "scoreParts": {
-    "strength": 0.7237,
-    "liquidity": 0.6991,
+    "strength": 0.704,
+    "liquidity": 0.7558,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +32.4%（价格 7 日 -23.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +30.4%（价格 7 日 -18.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 44,
+    "n": 56,
     "events": [
      {
-      "date": "2026-07-25",
-      "variant": "A7",
-      "ret120": -0.5775,
-      "max120": 0,
-      "dN7": 0.3226,
-      "listedSurge": 0.3603
+      "date": "2026-08-16",
+      "variant": "A60",
+      "ret120": -0.3628,
+      "max120": 0.0073,
+      "dN7": -0.0328,
+      "listedSurge": 0.2214
      },
      {
-      "date": "2026-07-05",
-      "variant": "A7",
-      "ret120": -0.5419,
-      "max120": 0.3029,
-      "dN7": 0.6484,
-      "listedSurge": 1.1
+      "date": "2026-08-01",
+      "variant": "A60",
+      "ret120": -0.5435,
+      "max120": -0.0049,
+      "dN7": 0.0689,
+      "listedSurge": 0.2131
      },
      {
-      "date": "2026-06-30",
+      "date": "2026-07-07",
       "variant": "A7",
-      "ret120": -0.5587,
-      "max120": 0.2507,
-      "dN7": 0.6607,
-      "listedSurge": 1.2381
+      "ret120": -0.5824,
+      "max120": 0.3233,
+      "dN7": 0.2771,
+      "listedSurge": 1.0069
      }
     ],
-    "ret120Med": 0.0204,
-    "max120Med": 0.7867,
-    "doubleRate": 0.3182,
+    "ret120Med": -0.0217,
+    "max120Med": 0.1726,
+    "doubleRate": 0.125,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -11.4%",
-    "在售距 60 日高 -9.4%",
-    "在售 7 日 +32.4%",
-    "价格 7 日 -23.7%，60 日 +6.4%",
-    "求购 7 日 0.0%（16.0 单）",
+    "在售 60 日中位比前段 -5.1%",
+    "在售距 60 日高 -6.8%",
+    "在售 7 日 +30.4%",
+    "价格 7 日 -18.0%，60 日 -6.4%",
+    "求购 7 日 +20.0%（18.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 21
   },
   {
-   "gid": 682,
-   "name": "双持贝瑞塔 | 天秤之月 (崭新出厂)",
-   "caseName": "神魔收藏品",
-   "tier": "small",
-   "price": 34.7,
+   "gid": 901,
+   "name": "FN57 | 三位一体 (崭新出厂)",
+   "caseName": "“野火大行动”武器箱",
+   "tier": "mid",
+   "price": 89.9,
    "kinds": [
     "A"
    ],
@@ -1875,335 +1865,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.307,
-   "dP7": -0.1783,
-   "listedNow": 149,
-   "buyNow": 13,
-   "listedSurge": -0.1145,
-   "priceChg60": 0.1494,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
-   "buy7Chg": -0.381,
+   "dN7": 0.2671,
+   "dP7": -0.0956,
+   "listedNow": 185,
+   "buyNow": 37,
+   "listedSurge": -0.1144,
+   "priceChg60": 0.2488,
+   "listedDropFromHigh": -0.1886,
+   "concDecline": 1,
+   "buy7Chg": -0.1163,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
-   "stockType": "中间型",
+   "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 2.0826,
-   "roomPairs": 1,
+   "roomGainMed": 3.0268,
+   "roomPairs": 2,
    "dying": false,
-   "score": 76.05,
+   "score": 78.11,
    "scoreParts": {
-    "strength": 0.707,
-    "liquidity": 0.6754,
+    "strength": 0.6671,
+    "liquidity": 0.8055,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +30.7%（价格 7 日 -17.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 22,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A7",
-      "ret120": -0.4107,
-      "max120": -0.0506,
-      "dN7": 0.4514,
-      "listedSurge": 0.1288
-     },
-     {
-      "date": "2026-06-15",
-      "variant": "A7",
-      "ret120": -0.5185,
-      "max120": 0.2357,
-      "dN7": 1.2772,
-      "listedSurge": 0.0275
-     },
-     {
-      "date": "2026-06-05",
-      "variant": "A7",
-      "ret120": -0.5397,
-      "max120": 0.1225,
-      "dN7": 0.2469,
-      "listedSurge": -0.0565
-     }
-    ],
-    "ret120Med": -0.0841,
-    "max120Med": 0.4409,
-    "doubleRate": 0.4091,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -11.5%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +30.7%",
-    "价格 7 日 -17.8%，60 日 +14.9%",
-    "求购 7 日 -38.1%（13.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 22
-  },
-  {
-   "gid": 11164,
-   "name": "FN57 | 好兄弟 (崭新出厂)",
-   "caseName": "反恐精英20周年武器箱",
-   "tier": "mid",
-   "price": 25.59,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2036,
-   "dP7": -0.1325,
-   "listedNow": 473,
-   "buyNow": 30,
-   "listedSurge": -0.07,
-   "priceChg60": 0.5062,
-   "listedDropFromHigh": -0.1716,
-   "concDecline": 0,
-   "buy7Chg": 0,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.5981,
-   "roomPairs": 1,
-   "dying": false,
-   "score": 75.95,
-   "scoreParts": {
-    "strength": 0.6036,
-    "liquidity": 0.8525,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +20.4%（价格 7 日 -13.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 68,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A60",
-      "ret120": -0.3489,
-      "max120": -0.0262,
-      "dN7": 0.0711,
-      "listedSurge": 0.3397
-     },
-     {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": -0.368,
-      "max120": 0.062,
-      "dN7": 0.0138,
-      "listedSurge": 0.3506
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.3438,
-      "max120": 0.1026,
-      "dN7": -0.1224,
-      "listedSurge": 0.3875
-     }
-    ],
-    "ret120Med": 0.1151,
-    "max120Med": 0.3851,
-    "doubleRate": 0.2794,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -7.0%",
-    "在售距 60 日高 -17.2%",
-    "在售 7 日 +20.4%",
-    "价格 7 日 -13.3%，60 日 +50.6%",
-    "求购 7 日 0.0%（29.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 23
-  },
-  {
-   "gid": 17744,
-   "name": "截短霰弹枪 | 北海巨妖 (崭新出厂)",
-   "caseName": "冬季攻势武器箱",
-   "tier": "mid",
-   "price": 449.1,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.3621,
-   "dP7": -0.0042,
-   "listedNow": 79,
-   "buyNow": 10,
-   "listedSurge": 0.0725,
-   "priceChg60": -0.1441,
-   "listedDropFromHigh": -0.0595,
-   "concDecline": 0,
-   "buy7Chg": -0.1538,
-   "stage": "distribute",
-   "stageName": "派发",
-   "deadVerdict": "alive",
-   "stockType": "控盘型",
-   "distribute": "low",
-   "roomGainMed": 14.3927,
-   "roomPairs": 0,
-   "dying": false,
-   "score": 75.93,
-   "scoreParts": {
-    "strength": 0.7621,
-    "liquidity": 0.6004,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +36.2%（价格 7 日 -0.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +26.7%（价格 7 日 -9.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 31,
     "events": [
      {
-      "date": "2026-06-07",
+      "date": "2026-08-04",
       "variant": "A7",
-      "ret120": -0.0497,
-      "max120": 0.033,
-      "dN7": 0.2466,
-      "listedSurge": 0
+      "ret120": -0.4161,
+      "max120": 0.3584,
+      "dN7": 0.9832,
+      "listedSurge": -0.2022
      },
      {
-      "date": "2026-05-13",
+      "date": "2026-07-30",
       "variant": "A7",
-      "ret120": -0.1069,
-      "max120": -0.0036,
-      "dN7": 0.2083,
-      "listedSurge": -0.1203
-     },
-     {
-      "date": "2026-04-18",
-      "variant": "A7",
-      "ret120": -0.1982,
-      "max120": -0.0027,
-      "dN7": 0.2857,
-      "listedSurge": -0.0548
-     }
-    ],
-    "ret120Med": 0.0821,
-    "max120Med": 0.2907,
-    "doubleRate": 0.3226,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +7.2%",
-    "在售距 60 日高 -6.0%",
-    "在售 7 日 +36.2%",
-    "价格 7 日 -0.4%，60 日 -14.4%",
-    "求购 7 日 -15.4%（11.0 单）",
-    "阶段：派发"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 24
-  },
-  {
-   "gid": 9591,
-   "name": "P250 | 葡萄酒 (崭新出厂)",
-   "caseName": "2018 炼狱小镇收藏品",
-   "tier": "mid",
-   "price": 61.9,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.205,
-   "dP7": -0.0897,
-   "listedNow": 382,
-   "buyNow": 26,
-   "listedSurge": -0.0751,
-   "priceChg60": -0.1402,
-   "listedDropFromHigh": -0.0205,
-   "concDecline": 0,
-   "buy7Chg": 0.1667,
-   "stage": "rallyLate",
-   "stageName": "拉升末期",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 5.1587,
-   "roomPairs": 1,
-   "dying": false,
-   "score": 75.17,
-   "scoreParts": {
-    "strength": 0.605,
-    "liquidity": 0.8208,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +20.5%（价格 7 日 -9.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 65,
-    "events": [
-     {
-      "date": "2026-07-05",
-      "variant": "A60",
-      "ret120": -0.6767,
-      "max120": 0.1068,
-      "dN7": 0.0909,
-      "listedSurge": 0.243
+      "ret120": -0.504,
+      "max120": 0.0253,
+      "dN7": 0.8598,
+      "listedSurge": -0.1548
      },
      {
       "date": "2026-06-30",
       "variant": "A7",
-      "ret120": -0.6206,
-      "max120": 0.0837,
-      "dN7": 0.2373,
-      "listedSurge": 0.2707
-     },
-     {
-      "date": "2026-06-15",
-      "variant": "A60+A7",
-      "ret120": -0.713,
-      "max120": -0.0465,
-      "dN7": 0.3175,
-      "listedSurge": 0.2193
+      "ret120": -0.7106,
+      "max120": 1.6873,
+      "dN7": 0.5238,
+      "listedSurge": 0.4635
      }
     ],
-    "ret120Med": -0.0979,
-    "max120Med": 0.1343,
-    "doubleRate": 0.1846,
+    "ret120Med": 0.3974,
+    "max120Med": 1.8263,
+    "doubleRate": 0.8387,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -7.5%",
-    "在售距 60 日高 -2.1%",
-    "在售 7 日 +20.5%",
-    "价格 7 日 -9.0%，60 日 -14.0%",
-    "求购 7 日 +16.7%（42.0 单）",
-    "阶段：拉升末期"
+    "在售 60 日中位比前段 -11.4%",
+    "在售距 60 日高 -18.9%",
+    "在售 7 日 +26.7%",
+    "价格 7 日 -9.6%，60 日 +24.9%",
+    "求购 7 日 -11.6%（38.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 25
+   "rank": 22
   },
   {
-   "gid": 13812,
-   "name": "USP 消音版 | 银装素裹 (崭新出厂)",
-   "caseName": "2021 列车停放站收藏品",
-   "tier": "huge",
-   "price": 3052.03,
+   "gid": 1834,
+   "name": "P250 | 死亡轮回 (崭新出厂)",
+   "caseName": "幻彩武器箱",
+   "tier": "mid",
+   "price": 115,
    "kinds": [
     "A"
    ],
@@ -2211,84 +1949,420 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2376,
-   "dP7": -0.0551,
-   "listedNow": 125,
-   "buyNow": 26.5,
-   "listedSurge": -0.12,
-   "priceChg60": 0.4465,
-   "listedDropFromHigh": -0.1935,
+   "dN7": 0.2451,
+   "dP7": 0.0132,
+   "listedNow": 315,
+   "buyNow": 26,
+   "listedSurge": 0.0281,
+   "priceChg60": -0.0254,
+   "listedDropFromHigh": -0.1417,
    "concDecline": 0,
-   "buy7Chg": -0.1562,
-   "stage": "rallyEarly",
-   "stageName": "拉升早期",
+   "buy7Chg": 0.1071,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "alive",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 3.1436,
+   "roomGainMed": 2.6353,
    "roomPairs": 1,
    "dying": false,
-   "score": 74.59,
+   "score": 76.96,
    "scoreParts": {
-    "strength": 0.6376,
-    "liquidity": 0.7393,
+    "strength": 0.6451,
+    "liquidity": 0.8063,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +23.8%（价格 7 日 -5.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +24.5%（价格 7 日 +1.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 29,
+    "n": 46,
     "events": [
      {
-      "date": "2026-01-31",
-      "variant": "A60",
-      "ret120": -0.3257,
-      "max120": 0.2517,
-      "dN7": 0.0222,
-      "listedSurge": 0.4427
+      "date": "2026-08-14",
+      "variant": "A7",
+      "ret120": -0.2723,
+      "max120": 0.1055,
+      "dN7": 0.5165,
+      "listedSurge": 0.0899
      },
      {
-      "date": "2026-01-26",
-      "variant": "A60",
-      "ret120": -0.3087,
-      "max120": 0.2732,
-      "dN7": -0.0625,
-      "listedSurge": 0.4343
+      "date": "2026-06-05",
+      "variant": "A7",
+      "ret120": -0.3695,
+      "max120": 0.8094,
+      "dN7": 0.3714,
+      "listedSurge": 0.0907
      },
      {
-      "date": "2026-01-21",
-      "variant": "A60",
-      "ret120": -0.34,
-      "max120": 0.2556,
-      "dN7": -0.1366,
-      "listedSurge": 0.4127
+      "date": "2026-05-11",
+      "variant": "A7",
+      "ret120": -0.2551,
+      "max120": 0.6377,
+      "dN7": 0.2986,
+      "listedSurge": 0.0467
      }
     ],
-    "ret120Med": 0.0829,
-    "max120Med": 0.2556,
-    "doubleRate": 0.1724,
+    "ret120Med": 0.1754,
+    "max120Med": 0.5276,
+    "doubleRate": 0.413,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -12.0%",
-    "在售距 60 日高 -19.4%",
-    "在售 7 日 +23.8%",
-    "价格 7 日 -5.5%，60 日 +44.6%",
-    "求购 7 日 -15.6%（27.0 单）",
-    "近30日在售较峰后 −30.2%",
-    "阶段：拉升早期"
+    "在售 60 日中位比前段 +2.8%",
+    "在售距 60 日高 -14.2%",
+    "在售 7 日 +24.5%",
+    "价格 7 日 +1.3%，60 日 -2.5%",
+    "求购 7 日 +10.7%（31.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 23
+  },
+  {
+   "gid": 667,
+   "name": "双持贝瑞塔 | 龙之双子 (崭新出厂)",
+   "caseName": "暗影武器箱",
+   "tier": "small",
+   "price": 20,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2756,
+   "dP7": -0.1449,
+   "listedNow": 162,
+   "buyNow": 13,
+   "listedSurge": -0.0522,
+   "priceChg60": 0.243,
+   "listedDropFromHigh": -0.2322,
+   "concDecline": 0,
+   "buy7Chg": -0.1765,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 4.5814,
+   "roomPairs": 1,
+   "dying": false,
+   "score": 74.72,
+   "scoreParts": {
+    "strength": 0.6756,
+    "liquidity": 0.6817,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +27.6%（价格 7 日 -14.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 48,
+    "events": [
+     {
+      "date": "2026-07-20",
+      "variant": "A7",
+      "ret120": -0.5697,
+      "max120": -0.0373,
+      "dN7": 0.3558,
+      "listedSurge": 0.1523
+     },
+     {
+      "date": "2026-07-05",
+      "variant": "A7",
+      "ret120": -0.5666,
+      "max120": 0.3596,
+      "dN7": 0.2529,
+      "listedSurge": 0.4182
+     },
+     {
+      "date": "2026-06-15",
+      "variant": "A7",
+      "ret120": -0.5803,
+      "max120": 0.4129,
+      "dN7": 0.4419,
+      "listedSurge": 0.522
+     }
+    ],
+    "ret120Med": 0.0711,
+    "max120Med": 0.4225,
+    "doubleRate": 0.2708,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -5.2%",
+    "在售距 60 日高 -23.2%",
+    "在售 7 日 +27.6%",
+    "价格 7 日 -14.5%，60 日 +24.3%",
+    "求购 7 日 -17.6%（14.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 24
+  },
+  {
+   "gid": 18712,
+   "name": "内格夫 | 动力装载机 (崭新出厂)",
+   "caseName": "左轮武器箱",
+   "tier": "mid",
+   "price": 44.5,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.215,
+   "dP7": 0.1081,
+   "listedNow": 260,
+   "buyNow": 22,
+   "listedSurge": -0.0476,
+   "priceChg60": 0.0598,
+   "listedDropFromHigh": -0.1531,
+   "concDecline": 1,
+   "buy7Chg": -0.2593,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 2.6812,
+   "roomPairs": 2,
+   "dying": false,
+   "score": 74.4,
+   "scoreParts": {
+    "strength": 0.615,
+    "liquidity": 0.7737,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +21.5%（价格 7 日 +10.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 37,
+    "events": [
+     {
+      "date": "2026-06-17",
+      "variant": "A60",
+      "ret120": -0.3745,
+      "max120": 0.0773,
+      "dN7": -0.0524,
+      "listedSurge": 0.2805
+     },
+     {
+      "date": "2026-06-12",
+      "variant": "A60",
+      "ret120": -0.3579,
+      "max120": 0.0787,
+      "dN7": 0.1157,
+      "listedSurge": 0.2494
+     },
+     {
+      "date": "2026-05-08",
+      "variant": "A7",
+      "ret120": -0.4187,
+      "max120": -0.0362,
+      "dN7": 0.3401,
+      "listedSurge": -0.13
+     }
+    ],
+    "ret120Med": 0.0552,
+    "max120Med": 0.2523,
+    "doubleRate": 0.1892,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -4.8%",
+    "在售距 60 日高 -15.3%",
+    "在售 7 日 +21.5%",
+    "价格 7 日 +10.8%，60 日 +6.0%",
+    "求购 7 日 -25.9%（20.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 25
+  },
+  {
+   "gid": 816,
+   "name": "FN57 | 电镀青铜 (崭新出厂)",
+   "caseName": "无畏收藏品",
+   "tier": "mid",
+   "price": 70.99,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.4786,
+   "dP7": -0.0886,
+   "listedNow": 173,
+   "buyNow": 11,
+   "listedSurge": -0.1752,
+   "priceChg60": -0.0989,
+   "listedDropFromHigh": 0,
+   "concDecline": 0,
+   "buy7Chg": -0.125,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 1.2489,
+   "roomPairs": 1,
+   "dying": false,
+   "score": 74.34,
+   "scoreParts": {
+    "strength": 0.8786,
+    "liquidity": 0.669,
+    "room": 0.6244,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +47.9%（价格 7 日 -8.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 32,
+    "events": [
+     {
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": -0.3958,
+      "max120": 0.2255,
+      "dN7": -0.0659,
+      "listedSurge": 0.3451
+     },
+     {
+      "date": "2026-08-19",
+      "variant": "A60",
+      "ret120": -0.3335,
+      "max120": 0.2857,
+      "dN7": 0.0452,
+      "listedSurge": 0.3591
+     },
+     {
+      "date": "2026-08-14",
+      "variant": "A60",
+      "ret120": -0.3482,
+      "max120": 0.2052,
+      "dN7": 0.1898,
+      "listedSurge": 0.3349
+     }
+    ],
+    "ret120Med": -0.3528,
+    "max120Med": 0.2575,
+    "doubleRate": 0.1875,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -17.5%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +47.9%",
+    "价格 7 日 -8.9%，60 日 -9.9%",
+    "求购 7 日 -12.5%（14.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 26
+  },
+  {
+   "gid": 17544,
+   "name": "XM1014 | 蓝色轮胎 (崭新出厂)",
+   "caseName": "2021 殒命大厦收藏品",
+   "tier": "micro",
+   "price": 9.65,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2941,
+   "dP7": -0.3107,
+   "listedNow": 110,
+   "buyNow": 10.5,
+   "listedSurge": -0.1805,
+   "priceChg60": 0.1812,
+   "listedDropFromHigh": -0.3785,
+   "concDecline": 0,
+   "buy7Chg": 0.1818,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 3.2576,
+   "roomPairs": 1,
+   "dying": false,
+   "score": 73.88,
+   "scoreParts": {
+    "strength": 0.6941,
+    "liquidity": 0.6303,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +29.4%（价格 7 日 -31.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 21,
+    "events": [
+     {
+      "date": "2026-08-08",
+      "variant": "A7",
+      "ret120": -0.9046,
+      "max120": -0.0607,
+      "dN7": 0.586,
+      "listedSurge": 0.4762
+     },
+     {
+      "date": "2026-08-03",
+      "variant": "A7",
+      "ret120": -0.925,
+      "max120": 0.0294,
+      "dN7": 0.2197,
+      "listedSurge": 0.4783
+     },
+     {
+      "date": "2026-07-29",
+      "variant": "A7",
+      "ret120": -0.9118,
+      "max120": 0.2392,
+      "dN7": 1.2935,
+      "listedSurge": 0.3818
+     }
+    ],
+    "ret120Med": -0.2203,
+    "max120Med": 0.5385,
+    "doubleRate": 0.4286,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -18.0%",
+    "在售距 60 日高 -37.9%",
+    "在售 7 日 +29.4%",
+    "价格 7 日 -31.1%，60 日 +18.1%",
+    "求购 7 日 +18.2%（13.0 单）",
+    "近30日在售较峰后 −26.9%",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 27
   },
   {
    "gid": 12526,
    "name": "双持贝瑞塔 | 暗网总机 (崭新出厂)",
    "caseName": "控制收藏品",
    "tier": "small",
-   "price": 36.99,
+   "price": 36.69,
    "kinds": [
     "A"
    ],
@@ -2296,13 +2370,13 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": -0.0533,
-   "dP7": -0.2126,
-   "listedNow": 142,
+   "dN7": -0.128,
+   "dP7": -0.2022,
+   "listedNow": 143,
    "buyNow": 11.5,
    "listedSurge": 0.2699,
-   "priceChg60": -0.2128,
-   "listedDropFromHigh": -0.224,
+   "priceChg60": -0.1829,
+   "listedDropFromHigh": -0.2186,
    "concDecline": 0,
    "buy7Chg": 0.1176,
    "stage": "calm",
@@ -2313,22 +2387,22 @@
    "roomGainMed": 2.3333,
    "roomPairs": 1,
    "dying": false,
-   "score": 73.68,
+   "score": 73.7,
    "scoreParts": {
     "strength": 0.6699,
-    "liquidity": 0.6589,
+    "liquidity": 0.6594,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +27.0%（价格 60 日 -21.3%，在售距 60 日高 -22.4%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +27.0%（价格 60 日 -18.3%，在售距 60 日高 -21.9%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 35,
     "events": [
      {
       "date": "2026-08-24",
       "variant": "A7",
-      "ret120": -0.5902,
+      "ret120": -0.5936,
       "max120": 0.0081,
       "dN7": 0.5824,
       "listedSurge": 0
@@ -2357,22 +2431,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 +27.0%",
-    "在售距 60 日高 -22.4%",
-    "在售 7 日 -5.3%",
-    "价格 7 日 -21.3%，60 日 -21.3%",
+    "在售距 60 日高 -21.9%",
+    "在售 7 日 -12.8%",
+    "价格 7 日 -20.2%，60 日 -18.3%",
     "求购 7 日 +11.8%（19.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 27
+   "rank": 28
   },
   {
-   "gid": 13624,
-   "name": "USP 消音版 | 橙红安乐蜥 (崭新出厂)",
-   "caseName": "2021 炙热沙城 II 收藏品",
-   "tier": "large",
-   "price": 295,
+   "gid": 1826,
+   "name": "P250 | 日式薄荷涂装 (崭新出厂)",
+   "caseName": "旭日收藏品",
+   "tier": "mid",
+   "price": 81.2,
    "kinds": [
     "A"
    ],
@@ -2380,15 +2454,99 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.1258,
-   "dP7": -0.062,
-   "listedNow": 367,
+   "dN7": -0.0816,
+   "dP7": -0.0098,
+   "listedNow": 225,
+   "buyNow": 19,
+   "listedSurge": 0.2139,
+   "priceChg60": 0.1806,
+   "listedDropFromHigh": -0.1071,
+   "concDecline": 0,
+   "buy7Chg": -0.05,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "alive",
+   "stockType": "控盘型",
+   "distribute": "low",
+   "roomGainMed": 2.0042,
+   "roomPairs": 3,
+   "dying": false,
+   "score": 73.56,
+   "scoreParts": {
+    "strength": 0.6139,
+    "liquidity": 0.7469,
+    "room": 1,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 60 日建仓 · 价格未涨",
+   "why": "在售 60 日中位比前 60 日 +21.4%（价格 60 日 +18.1%，在售距 60 日高 -10.7%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
+   "history": {
+    "n": 47,
+    "events": [
+     {
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": -0.3656,
+      "max120": 0.1039,
+      "dN7": 0.1333,
+      "listedSurge": 0.3487
+     },
+     {
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": -0.3317,
+      "max120": 0.163,
+      "dN7": 0.011,
+      "listedSurge": 0.3672
+     },
+     {
+      "date": "2026-08-19",
+      "variant": "A60",
+      "ret120": -0.3496,
+      "max120": 0.1488,
+      "dN7": -0.099,
+      "listedSurge": 0.4344
+     }
+    ],
+    "ret120Med": -0.0202,
+    "max120Med": 0.2904,
+    "doubleRate": 0.3191,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +21.4%",
+    "在售距 60 日高 -10.7%",
+    "在售 7 日 -8.2%",
+    "价格 7 日 -1.0%，60 日 +18.1%",
+    "求购 7 日 -5.0%（19.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 29
+  },
+  {
+   "gid": 13624,
+   "name": "USP 消音版 | 橙红安乐蜥 (崭新出厂)",
+   "caseName": "2021 炙热沙城 II 收藏品",
+   "tier": "large",
+   "price": 312,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A60"
+   ],
+   "variant": "A60",
+   "dN7": 0.1484,
+   "dP7": -0.0032,
+   "listedNow": 356,
    "buyNow": 39.5,
-   "listedSurge": 0.3406,
-   "priceChg60": -0.2855,
-   "listedDropFromHigh": -0.0685,
-   "concDecline": 1,
-   "buy7Chg": -0.1429,
+   "listedSurge": 0.3413,
+   "priceChg60": -0.2989,
+   "listedDropFromHigh": -0.0964,
+   "concDecline": 2,
+   "buy7Chg": -0.1818,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -2397,15 +2555,15 @@
    "roomGainMed": 1.1426,
    "roomPairs": 3,
    "dying": false,
-   "score": 72.69,
+   "score": 72.66,
    "scoreParts": {
-    "strength": 0.7406,
-    "liquidity": 0.864,
+    "strength": 0.7413,
+    "liquidity": 0.8618,
     "room": 0.5713,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +34.1%（价格 60 日 -28.6%，在售距 60 日高 -6.9%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +34.1%（价格 60 日 -29.9%，在售距 60 日高 -9.6%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 59,
     "events": [
@@ -2441,190 +2599,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 +34.1%",
-    "在售距 60 日高 -6.9%",
-    "在售 7 日 +12.6%",
-    "价格 7 日 -6.2%，60 日 -28.6%",
-    "求购 7 日 -14.3%（36.0 单）",
+    "在售距 60 日高 -9.6%",
+    "在售 7 日 +14.8%（连续下降 2 天）",
+    "价格 7 日 -0.3%，60 日 -29.9%",
+    "求购 7 日 -18.2%（36.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 28
-  },
-  {
-   "gid": 12871,
-   "name": "USP 消音版 | 远古幻想 (崭新出厂)",
-   "caseName": "远古收藏品",
-   "tier": "mid",
-   "price": 238.7,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2667,
-   "dP7": -0.1126,
-   "listedNow": 57,
-   "buyNow": 13,
-   "listedSurge": -0.1967,
-   "priceChg60": 0.124,
-   "listedDropFromHigh": -0.1231,
-   "concDecline": 0,
-   "buy7Chg": -0.35,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.6104,
-   "roomPairs": 0,
-   "dying": false,
-   "score": 71.61,
-   "scoreParts": {
-    "strength": 0.6667,
-    "liquidity": 0.6035,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +26.7%（价格 7 日 -11.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 12,
-    "events": [
-     {
-      "date": "2026-08-19",
-      "variant": "A7",
-      "ret120": -0.3478,
-      "max120": 0.0246,
-      "dN7": 0.3404,
-      "listedSurge": 0.051
-     },
-     {
-      "date": "2026-07-30",
-      "variant": "A7",
-      "ret120": -0.4886,
-      "max120": 0.0681,
-      "dN7": 0.2444,
-      "listedSurge": 0.1183
-     },
-     {
-      "date": "2026-07-10",
-      "variant": "A60",
-      "ret120": -0.4791,
-      "max120": 0.0275,
-      "dN7": -0.0299,
-      "listedSurge": 0.2262
-     }
-    ],
-    "ret120Med": -0.4838,
-    "max120Med": 0.1484,
-    "doubleRate": 0,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -19.7%",
-    "在售距 60 日高 -12.3%",
-    "在售 7 日 +26.7%",
-    "价格 7 日 -11.3%，60 日 +12.4%",
-    "求购 7 日 -35.0%（13.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 29
-  },
-  {
-   "gid": 2316,
-   "name": "SSG 08 | 迂回路线 (崭新出厂)",
-   "caseName": "死亡游乐园收藏品",
-   "tier": "mid",
-   "price": 330,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2009,
-   "dP7": 0,
-   "listedNow": 275,
-   "buyNow": 11,
-   "listedSurge": -0.1777,
-   "priceChg60": 1.5191,
-   "listedDropFromHigh": -0.0214,
-   "concDecline": 0,
-   "buy7Chg": -0.0417,
-   "stage": "rallyEarly",
-   "stageName": "拉升早期",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.3858,
-   "roomPairs": 1,
-   "dying": false,
-   "score": 71.56,
-   "scoreParts": {
-    "strength": 0.6009,
-    "liquidity": 0.7037,
-    "room": 1,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +20.1%（价格 7 日 0.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 41,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A60",
-      "ret120": 0.3453,
-      "max120": 0.4472,
-      "dN7": 0.0335,
-      "listedSurge": 1.1444
-     },
-     {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": 0.3469,
-      "max120": 0.4489,
-      "dN7": -0.063,
-      "listedSurge": 1.5844
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": 0.3372,
-      "max120": 0.4384,
-      "dN7": 0,
-      "listedSurge": 1.7136
-     }
-    ],
-    "ret120Med": 0.24,
-    "max120Med": 0.298,
-    "doubleRate": 0.2683,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -17.8%",
-    "在售距 60 日高 -2.1%",
-    "在售 7 日 +20.1%",
-    "价格 7 日 0.0%，60 日 +151.9%",
-    "求购 7 日 -4.2%（23.0 单）",
-    "阶段：拉升早期"
-   ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 30
   },
   {
-   "gid": 18004,
-   "name": "新星 | 晶红石英 (崭新出厂)",
-   "caseName": "2021 列车停放站收藏品",
-   "tier": "small",
-   "price": 68,
+   "gid": 17744,
+   "name": "截短霰弹枪 | 北海巨妖 (崭新出厂)",
+   "caseName": "冬季攻势武器箱",
+   "tier": "mid",
+   "price": 449.1,
    "kinds": [
     "A"
    ],
@@ -2632,422 +2622,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3,
-   "dP7": 0.0462,
-   "listedNow": 91,
-   "buyNow": 6,
-   "listedSurge": -0.1744,
-   "priceChg60": 0.1951,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
-   "buy7Chg": -0.3333,
-   "stage": "distribute",
-   "stageName": "派发",
+   "dN7": 0.2931,
+   "dP7": -0.0042,
+   "listedNow": 75,
+   "buyNow": 10,
+   "listedSurge": 0.0725,
+   "priceChg60": -0.1432,
+   "listedDropFromHigh": -0.1071,
+   "concDecline": 1,
+   "buy7Chg": -0.1538,
+   "stage": "accumulate",
+   "stageName": "吸筹",
    "deadVerdict": "alive",
    "stockType": "控盘型",
    "distribute": "low",
-   "roomGainMed": 2.2591,
-   "roomPairs": 1,
+   "roomGainMed": 14.3927,
+   "roomPairs": 0,
    "dying": false,
-   "score": 71.55,
+   "score": 72.62,
    "scoreParts": {
-    "strength": 0.7,
-    "liquidity": 0.5594,
+    "strength": 0.6931,
+    "liquidity": 0.5965,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +30.0%（价格 7 日 +4.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +29.3%（价格 7 日 -0.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 42,
+    "n": 31,
     "events": [
      {
-      "date": "2026-07-22",
+      "date": "2026-06-07",
       "variant": "A7",
-      "ret120": -0.4699,
-      "max120": -0.0062,
-      "dN7": 0.3472,
-      "listedSurge": 0.1355
+      "ret120": -0.0497,
+      "max120": 0.033,
+      "dN7": 0.2466,
+      "listedSurge": 0
      },
      {
-      "date": "2026-05-08",
+      "date": "2026-05-13",
       "variant": "A7",
-      "ret120": -0.3792,
-      "max120": 0.0347,
-      "dN7": 0.3026,
-      "listedSurge": -0.2424
+      "ret120": -0.1069,
+      "max120": -0.0036,
+      "dN7": 0.2083,
+      "listedSurge": -0.1203
      },
      {
-      "date": "2026-04-03",
+      "date": "2026-04-18",
       "variant": "A7",
-      "ret120": -0.5079,
-      "max120": 0.012,
-      "dN7": 0.3333,
-      "listedSurge": -0.1538
+      "ret120": -0.1982,
+      "max120": -0.0027,
+      "dN7": 0.2857,
+      "listedSurge": -0.0548
      }
     ],
-    "ret120Med": 0.0475,
-    "max120Med": 0.2987,
-    "doubleRate": 0.0238,
+    "ret120Med": 0.0821,
+    "max120Med": 0.2907,
+    "doubleRate": 0.3226,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -17.4%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +30.0%",
-    "价格 7 日 +4.6%，60 日 +19.5%",
-    "求购 7 日 -33.3%（4.0 单）",
-    "阶段：派发"
+    "在售 60 日中位比前段 +7.2%",
+    "在售距 60 日高 -10.7%",
+    "在售 7 日 +29.3%",
+    "价格 7 日 -0.4%，60 日 -14.3%",
+    "求购 7 日 -15.4%（11.0 单）",
+    "阶段：吸筹"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
    "rank": 31
-  },
-  {
-   "gid": 11285,
-   "name": "MP9 | 九头蛇 (崭新出厂)",
-   "caseName": "反恐精英20周年武器箱",
-   "tier": "mid",
-   "price": 278.5,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2658,
-   "dP7": -0.188,
-   "listedNow": 100,
-   "buyNow": 15,
-   "listedSurge": -0.0528,
-   "priceChg60": 0.1909,
-   "listedDropFromHigh": -0.3151,
-   "concDecline": 0,
-   "buy7Chg": 0.2143,
-   "stage": "rallyLate",
-   "stageName": "拉升末期",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 1.6786,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 70.39,
-   "scoreParts": {
-    "strength": 0.6658,
-    "liquidity": 0.6608,
-    "room": 0.8393,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +26.6%（价格 7 日 -18.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 21,
-    "events": [
-     {
-      "date": "2026-03-27",
-      "variant": "A60",
-      "ret120": -0.4555,
-      "max120": 0.0234,
-      "dN7": 0.0814,
-      "listedSurge": 4.4706
-     },
-     {
-      "date": "2026-03-12",
-      "variant": "A60",
-      "ret120": -0.4581,
-      "max120": 0.1277,
-      "dN7": 0.1063,
-      "listedSurge": 4.451
-     },
-     {
-      "date": "2026-03-02",
-      "variant": "A60",
-      "ret120": -0.4447,
-      "max120": 0.0802,
-      "dN7": 0.0268,
-      "listedSurge": 3.7105
-     }
-    ],
-    "ret120Med": 0.2446,
-    "max120Med": 0.3578,
-    "doubleRate": 0.4762,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -5.3%",
-    "在售距 60 日高 -31.5%",
-    "在售 7 日 +26.6%",
-    "价格 7 日 -18.8%，60 日 +19.1%",
-    "求购 7 日 +21.4%（17.0 单）",
-    "近10日 +30.1%",
-    "近30日在售较峰后 −60.8%",
-    "阶段：拉升末期"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 32
-  },
-  {
-   "gid": 8486,
-   "name": "CZ75 | 经济 (崭新出厂)",
-   "caseName": "地平线武器箱",
-   "tier": "mid",
-   "price": 71.39,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.227,
-   "dP7": -0.1785,
-   "listedNow": 173,
-   "buyNow": 8.5,
-   "listedSurge": 0.0813,
-   "priceChg60": 0.0086,
-   "listedDropFromHigh": -0.152,
-   "concDecline": 2,
-   "buy7Chg": 0,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 1.7936,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 69.06,
-   "scoreParts": {
-    "strength": 0.627,
-    "liquidity": 0.6423,
-    "room": 0.8968,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +22.7%（价格 7 日 -17.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 58,
-    "events": [
-     {
-      "date": "2026-07-30",
-      "variant": "A60",
-      "ret120": -0.417,
-      "max120": 0.173,
-      "dN7": -0.1006,
-      "listedSurge": 0.2888
-     },
-     {
-      "date": "2026-07-25",
-      "variant": "A60",
-      "ret120": -0.4615,
-      "max120": 0.0376,
-      "dN7": 0.1391,
-      "listedSurge": 0.3274
-     },
-     {
-      "date": "2026-07-20",
-      "variant": "A60",
-      "ret120": -0.4166,
-      "max120": 0.0203,
-      "dN7": 0.1164,
-      "listedSurge": 0.3486
-     }
-    ],
-    "ret120Med": 0.1135,
-    "max120Med": 0.2535,
-    "doubleRate": 0.2069,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +8.1%",
-    "在售距 60 日高 -15.2%",
-    "在售 7 日 +22.7%（连续下降 2 天）",
-    "价格 7 日 -17.8%，60 日 +0.9%",
-    "求购 7 日 0.0%（11.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 33
-  },
-  {
-   "gid": 816,
-   "name": "FN57 | 电镀青铜 (崭新出厂)",
-   "caseName": "无畏收藏品",
-   "tier": "mid",
-   "price": 74.65,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.3445,
-   "dP7": -0.0401,
-   "listedNow": 160,
-   "buyNow": 11,
-   "listedSurge": -0.1752,
-   "priceChg60": -0.0524,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
-   "buy7Chg": -0.125,
-   "stage": "distribute",
-   "stageName": "派发",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 1.2489,
-   "roomPairs": 1,
-   "dying": false,
-   "score": 68.82,
-   "scoreParts": {
-    "strength": 0.7445,
-    "liquidity": 0.6632,
-    "room": 0.6244,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +34.5%（价格 7 日 -4.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 32,
-    "events": [
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.3647,
-      "max120": 0.2255,
-      "dN7": -0.0659,
-      "listedSurge": 0.3451
-     },
-     {
-      "date": "2026-08-19",
-      "variant": "A60",
-      "ret120": -0.3335,
-      "max120": 0.2857,
-      "dN7": 0.0452,
-      "listedSurge": 0.3591
-     },
-     {
-      "date": "2026-08-14",
-      "variant": "A60",
-      "ret120": -0.3482,
-      "max120": 0.2052,
-      "dN7": 0.1898,
-      "listedSurge": 0.3349
-     }
-    ],
-    "ret120Med": -0.3528,
-    "max120Med": 0.2575,
-    "doubleRate": 0.1875,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -17.5%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +34.5%",
-    "价格 7 日 -4.0%，60 日 -5.2%",
-    "求购 7 日 -12.5%（14.0 单）",
-    "阶段：派发"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 34
-  },
-  {
-   "gid": 18502,
-   "name": "M249 | 闹市区 (崭新出厂)",
-   "caseName": "反冲武器箱",
-   "tier": "small",
-   "price": 7,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.4273,
-   "dP7": -0.0667,
-   "listedNow": 324,
-   "buyNow": 15,
-   "listedSurge": -0.1974,
-   "priceChg60": -0.0579,
-   "listedDropFromHigh": -0.2686,
-   "concDecline": 1,
-   "buy7Chg": 0,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "控盘型",
-   "distribute": "low",
-   "roomGainMed": 0.8693,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 68.36,
-   "scoreParts": {
-    "strength": 0.8273,
-    "liquidity": 0.7488,
-    "room": 0.4347,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +42.7%（价格 7 日 -6.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 56,
-    "events": [
-     {
-      "date": "2026-08-21",
-      "variant": "A7",
-      "ret120": -0.2585,
-      "max120": -0.0085,
-      "dN7": 0.6684,
-      "listedSurge": -0.1106
-     },
-     {
-      "date": "2026-08-16",
-      "variant": "A7",
-      "ret120": -0.286,
-      "max120": -0.013,
-      "dN7": 0.2571,
-      "listedSurge": -0.1571
-     },
-     {
-      "date": "2026-07-02",
-      "variant": "A7",
-      "ret120": -0.3434,
-      "max120": 0.0401,
-      "dN7": 0.4122,
-      "listedSurge": -0.1321
-     }
-    ],
-    "ret120Med": -0.0329,
-    "max120Med": 0.212,
-    "doubleRate": 0.0179,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -19.7%",
-    "在售距 60 日高 -26.9%",
-    "在售 7 日 +42.7%",
-    "价格 7 日 -6.7%，60 日 -5.8%",
-    "求购 7 日 0.0%（17.0 单）",
-    "近30日在售较峰后 −38.8%",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 35
   },
   {
    "gid": 13650,
    "name": "G3SG1 | 特训地图 (崭新出厂)",
    "caseName": "“激流大行动”武器箱",
    "tier": "micro",
-   "price": 15.8,
+   "price": 15.79,
    "kinds": [
     "A"
    ],
@@ -3055,15 +2706,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2619,
-   "dP7": 0.119,
-   "listedNow": 53,
+   "dN7": 0.2273,
+   "dP7": 0.123,
+   "listedNow": 54,
    "buyNow": 6,
    "listedSurge": -0.1667,
-   "priceChg60": 0.0822,
-   "listedDropFromHigh": -0.1587,
-   "concDecline": 2,
-   "buy7Chg": 0.6667,
+   "priceChg60": 0.1714,
+   "listedDropFromHigh": -0.1429,
+   "concDecline": 0,
+   "buy7Chg": 1,
    "stage": "distribute",
    "stageName": "派发",
    "deadVerdict": "alive",
@@ -3072,15 +2723,15 @@
    "roomGainMed": 2.7153,
    "roomPairs": 1,
    "dying": false,
-   "score": 68.22,
+   "score": 66.64,
    "scoreParts": {
-    "strength": 0.6619,
-    "liquidity": 0.519,
+    "strength": 0.6273,
+    "liquidity": 0.5204,
     "room": 1,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +26.2%（价格 7 日 +11.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +22.7%（价格 7 日 +12.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 17,
     "events": [
@@ -3116,106 +2767,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 -16.7%",
-    "在售距 60 日高 -15.9%",
-    "在售 7 日 +26.2%（连续下降 2 天）",
-    "价格 7 日 +11.9%，60 日 +8.2%",
-    "求购 7 日 +66.7%（10.0 单）",
+    "在售距 60 日高 -14.3%",
+    "在售 7 日 +22.7%",
+    "价格 7 日 +12.3%，60 日 +17.1%",
+    "求购 7 日 +100.0%（10.0 单）",
     "阶段：派发"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 36
-  },
-  {
-   "gid": 13504,
-   "name": "MAC-10 | 策略 (崭新出厂)",
-   "caseName": "2021 殒命大厦收藏品",
-   "tier": "small",
-   "price": 14,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2007,
-   "dP7": -0.1546,
-   "listedNow": 335,
-   "buyNow": 19,
-   "listedSurge": 0.0364,
-   "priceChg60": 0.4752,
-   "listedDropFromHigh": -0.0616,
-   "concDecline": 0,
-   "buy7Chg": 0.6,
-   "stage": "calm",
-   "stageName": "平静",
-   "deadVerdict": "alive",
-   "stockType": "倒货型",
-   "distribute": "low",
-   "roomGainMed": 1.4649,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 68.18,
-   "scoreParts": {
-    "strength": 0.6007,
-    "liquidity": 0.7767,
-    "room": 0.7325,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +20.1%（价格 7 日 -15.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 22,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A7",
-      "ret120": -0.5122,
-      "max120": 0,
-      "dN7": 0.3452,
-      "listedSurge": -0.1415
-     },
-     {
-      "date": "2026-07-20",
-      "variant": "A7",
-      "ret120": -0.6623,
-      "max120": 0.1807,
-      "dN7": 0.2247,
-      "listedSurge": 0.263
-     },
-     {
-      "date": "2026-07-05",
-      "variant": "A60",
-      "ret120": -0.7013,
-      "max120": 0.2712,
-      "dN7": -0.1486,
-      "listedSurge": 0.6242
-     }
-    ],
-    "ret120Med": -0.5171,
-    "max120Med": 0.4389,
-    "doubleRate": 0.2273,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +3.6%",
-    "在售距 60 日高 -6.2%",
-    "在售 7 日 +20.1%",
-    "价格 7 日 -15.5%，60 日 +47.5%",
-    "求购 7 日 +60.0%（24.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 37
+   "rank": 32
   },
   {
    "gid": 701,
    "name": "双持贝瑞塔 | 都市冲击 (崭新出厂)",
    "caseName": "幻彩武器箱",
    "tier": "small",
-   "price": 24.88,
+   "price": 23.8,
    "kinds": [
     "A"
    ],
@@ -3223,15 +2790,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.304,
-   "dP7": -0.1355,
-   "listedNow": 163,
+   "dN7": 0.2628,
+   "dP7": -0.1587,
+   "listedNow": 173,
    "buyNow": 17.5,
-   "listedSurge": -0.0605,
-   "priceChg60": -0.254,
-   "listedDropFromHigh": -0.2275,
-   "concDecline": 1,
-   "buy7Chg": -0.2381,
+   "listedSurge": -0.0478,
+   "priceChg60": -0.2857,
+   "listedDropFromHigh": -0.1801,
+   "concDecline": 0,
+   "buy7Chg": -0.4,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -3240,15 +2807,15 @@
    "roomGainMed": 1.1118,
    "roomPairs": 3,
    "dying": false,
-   "score": 66.64,
+   "score": 64.98,
    "scoreParts": {
-    "strength": 0.704,
-    "liquidity": 0.7139,
+    "strength": 0.6628,
+    "liquidity": 0.7184,
     "room": 0.5559,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +30.4%（价格 7 日 -13.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +26.3%（价格 7 日 -15.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 68,
     "events": [
@@ -3283,16 +2850,16 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -6.1%",
-    "在售距 60 日高 -22.7%",
-    "在售 7 日 +30.4%",
-    "价格 7 日 -13.6%，60 日 -25.4%",
-    "求购 7 日 -23.8%（16.0 单）",
+    "在售 60 日中位比前段 -4.8%",
+    "在售距 60 日高 -18.0%",
+    "在售 7 日 +26.3%",
+    "价格 7 日 -15.9%，60 日 -28.6%",
+    "求购 7 日 -40.0%（15.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 38
+   "rank": 33
   },
   {
    "gid": 12518,
@@ -3307,13 +2874,13 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.1194,
+   "dN7": -0.0128,
    "dP7": 0.0498,
-   "listedNow": 75,
+   "listedNow": 77,
    "buyNow": 6,
-   "listedSurge": 0.3455,
-   "priceChg60": -0.143,
-   "listedDropFromHigh": -0.1848,
+   "listedSurge": 0.3636,
+   "priceChg60": -0.139,
+   "listedDropFromHigh": -0.163,
    "concDecline": 0,
    "buy7Chg": 0.3333,
    "stage": "calm",
@@ -3324,15 +2891,15 @@
    "roomGainMed": 1.1049,
    "roomPairs": 0,
    "dying": false,
-   "score": 62.96,
+   "score": 63.72,
    "scoreParts": {
-    "strength": 0.7455,
-    "liquidity": 0.545,
+    "strength": 0.7636,
+    "liquidity": 0.5469,
     "room": 0.5525,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +34.5%（价格 60 日 -14.3%，在售距 60 日高 -18.5%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +36.4%（价格 60 日 -13.9%，在售距 60 日高 -16.3%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 12,
     "events": [
@@ -3367,23 +2934,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +34.5%",
-    "在售距 60 日高 -18.5%",
-    "在售 7 日 +11.9%",
-    "价格 7 日 +5.0%，60 日 -14.3%",
+    "在售 60 日中位比前段 +36.4%",
+    "在售距 60 日高 -16.3%",
+    "在售 7 日 -1.3%",
+    "价格 7 日 +5.0%，60 日 -13.9%",
     "求购 7 日 +33.3%（8.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 39
+   "rank": 34
   },
   {
-   "gid": 1967,
-   "name": "P90 | 浅坟 (崭新出厂)",
-   "caseName": "手套武器箱",
-   "tier": "mid",
-   "price": 288.99,
+   "gid": 8124,
+   "name": "MP9 | 黑砂 (崭新出厂)",
+   "caseName": "命悬一线武器箱",
+   "tier": "micro",
+   "price": 6.1,
    "kinds": [
     "A"
    ],
@@ -3391,84 +2958,169 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.26,
-   "dP7": -0.1229,
-   "listedNow": 63,
-   "buyNow": 9,
-   "listedSurge": -0.1224,
-   "priceChg60": -0.0447,
-   "listedDropFromHigh": -0.3571,
+   "dN7": 0.2842,
+   "dP7": 0.0683,
+   "listedNow": 235,
+   "buyNow": 17,
+   "listedSurge": -0.2471,
+   "priceChg60": 0.4524,
+   "listedDropFromHigh": -0.7429,
    "concDecline": 0,
    "buy7Chg": 0,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
-   "stockType": "控盘型",
+   "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 1.1045,
+   "roomGainMed": 0.9182,
    "roomPairs": 2,
    "dying": false,
-   "score": 60.49,
+   "score": 63.35,
    "scoreParts": {
-    "strength": 0.66,
-    "liquidity": 0.5726,
-    "room": 0.5523,
+    "strength": 0.6842,
+    "liquidity": 0.7382,
+    "room": 0.4591,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +26.0%（价格 7 日 -12.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +28.4%（价格 7 日 +6.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 16,
+    "n": 22,
     "events": [
      {
-      "date": "2026-07-10",
+      "date": "2026-09-03",
       "variant": "A7",
-      "ret120": -0.3003,
-      "max120": -0.0028,
-      "dN7": 0.5357,
-      "listedSurge": 0.2775
+      "ret120": -0.5444,
+      "max120": -0.009,
+      "dN7": 0.304,
+      "listedSurge": -0.1328
      },
      {
-      "date": "2026-06-15",
+      "date": "2026-08-29",
       "variant": "A7",
-      "ret120": -0.425,
-      "max120": -0.0054,
-      "dN7": 0.6712,
-      "listedSurge": 0.0942
+      "ret120": -0.5987,
+      "max120": -0.0526,
+      "dN7": 0.2396,
+      "listedSurge": -0.1429
+     },
+     {
+      "date": "2026-07-20",
+      "variant": "A60+A7",
+      "ret120": -0.5,
+      "max120": 0.5599,
+      "dN7": 0.3512,
+      "listedSurge": 0.2046
+     }
+    ],
+    "ret120Med": -0.4319,
+    "max120Med": 0.5357,
+    "doubleRate": 0.2727,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -24.7%",
+    "在售距 60 日高 -74.3%",
+    "在售 7 日 +28.4%",
+    "价格 7 日 +6.8%，60 日 +45.2%",
+    "求购 7 日 0.0%（18.0 单）",
+    "近10日 +28.7%",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 35
+  },
+  {
+   "gid": 13012,
+   "name": "M4A1消音版 | 冒险家乐园 (崭新出厂)",
+   "caseName": "远古收藏品",
+   "tier": "huge",
+   "price": 9600,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.275,
+   "dP7": 0.0047,
+   "listedNow": 51,
+   "buyNow": 13,
+   "listedSurge": -0.0455,
+   "priceChg60": 0.0218,
+   "listedDropFromHigh": 0,
+   "concDecline": 0,
+   "buy7Chg": 0.2308,
+   "stage": "distribute",
+   "stageName": "派发",
+   "deadVerdict": "alive",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 1.1138,
+   "roomPairs": 0,
+   "dying": false,
+   "score": 61.95,
+   "scoreParts": {
+    "strength": 0.675,
+    "liquidity": 0.5952,
+    "room": 0.5569,
+    "dyingPenalty": 1
+   },
+   "verdict": "在售 7 日激增 · 价格未涨",
+   "why": "在售 7 日 +27.5%（价格 7 日 +0.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 20,
+    "events": [
+     {
+      "date": "2026-06-30",
+      "variant": "A7",
+      "ret120": -0.3058,
+      "max120": 0.0331,
+      "dN7": 0.2292,
+      "listedSurge": -0.0893
      },
      {
       "date": "2026-06-10",
       "variant": "A7",
-      "ret120": -0.4149,
-      "max120": 0.0196,
-      "dN7": 0.2243,
-      "listedSurge": 0.0904
+      "ret120": -0.2188,
+      "max120": 0.0069,
+      "dN7": 0.2553,
+      "listedSurge": -0.1667
+     },
+     {
+      "date": "2026-05-31",
+      "variant": "A7",
+      "ret120": -0.1806,
+      "max120": 0.16,
+      "dN7": 0.2222,
+      "listedSurge": -0.1613
      }
     ],
-    "ret120Med": -0.2154,
-    "max120Med": 0.1647,
+    "ret120Med": -0.0307,
+    "max120Med": 0.0518,
     "doubleRate": 0,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -12.2%",
-    "在售距 60 日高 -35.7%",
-    "在售 7 日 +26.0%",
-    "价格 7 日 -12.3%，60 日 -4.5%",
-    "求购 7 日 0.0%（10.0 单）",
-    "近30日在售较峰后 −28.4%",
-    "阶段：平静"
+    "在售 60 日中位比前段 -4.5%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +27.5%",
+    "价格 7 日 +0.5%，60 日 +2.2%",
+    "求购 7 日 +23.1%（16.0 单）",
+    "近30日在售较峰后 −40.8%",
+    "阶段：派发"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 40
+   "rank": 36
   },
   {
    "gid": 2297,
    "name": "SSG 08 | 巨铁 (崭新出厂)",
    "caseName": "暗影武器箱",
    "tier": "mid",
-   "price": 148,
+   "price": 146.89,
    "kinds": [
     "A"
    ],
@@ -3476,15 +3128,15 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": -0.0482,
-   "dP7": -0.0032,
-   "listedNow": 79,
+   "dN7": -0.0471,
+   "dP7": -0.0141,
+   "listedNow": 81,
    "buyNow": 9,
-   "listedSurge": 0.2083,
-   "priceChg60": -0.0819,
-   "listedDropFromHigh": -0.0814,
-   "concDecline": 2,
-   "buy7Chg": 0.1111,
+   "listedSurge": 0.2167,
+   "priceChg60": 0.013,
+   "listedDropFromHigh": -0.0581,
+   "concDecline": 0,
+   "buy7Chg": -0.1,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "alive",
@@ -3493,15 +3145,15 @@
    "roomGainMed": 1.2118,
    "roomPairs": 2,
    "dying": false,
-   "score": 60.2,
+   "score": 60.63,
    "scoreParts": {
-    "strength": 0.6083,
-    "liquidity": 0.5896,
+    "strength": 0.6167,
+    "liquidity": 0.5914,
     "room": 0.6059,
     "dyingPenalty": 1
    },
    "verdict": "在售 60 日建仓 · 价格未涨",
-   "why": "在售 60 日中位比前 60 日 +20.8%（价格 60 日 -8.2%，在售距 60 日高 -8.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +21.7%（价格 60 日 +1.3%，在售距 60 日高 -5.8%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 32,
     "events": [
@@ -3536,23 +3188,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +20.8%",
-    "在售距 60 日高 -8.1%",
-    "在售 7 日 -4.8%（连续下降 2 天）",
-    "价格 7 日 -0.3%，60 日 -8.2%",
-    "求购 7 日 +11.1%（10.0 单）",
+    "在售 60 日中位比前段 +21.7%",
+    "在售距 60 日高 -5.8%",
+    "在售 7 日 -4.7%",
+    "价格 7 日 -1.4%，60 日 +1.3%",
+    "求购 7 日 -10.0%（9.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 41
+   "rank": 37
   },
   {
-   "gid": 8124,
-   "name": "MP9 | 黑砂 (崭新出厂)",
-   "caseName": "命悬一线武器箱",
-   "tier": "micro",
-   "price": 6.68,
+   "gid": 12781,
+   "name": "AUG | 璞玉 (崭新出厂)",
+   "caseName": "远古收藏品",
+   "tier": "large",
+   "price": 481,
    "kinds": [
     "A"
    ],
@@ -3560,168 +3212,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2063,
-   "dP7": 0.1719,
-   "listedNow": 228,
-   "buyNow": 17,
-   "listedSurge": -0.2456,
-   "priceChg60": 0.5792,
-   "listedDropFromHigh": -0.7505,
-   "concDecline": 0,
-   "buy7Chg": 0.375,
-   "stage": "rallyLate",
-   "stageName": "拉升末期",
-   "deadVerdict": "alive",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 0.9182,
-   "roomPairs": 2,
-   "dying": false,
-   "score": 59.94,
-   "scoreParts": {
-    "strength": 0.6063,
-    "liquidity": 0.7359,
-    "room": 0.4591,
-    "dyingPenalty": 1
-   },
-   "verdict": "在售 7 日激增 · 价格未涨",
-   "why": "在售 7 日 +20.6%（价格 7 日 +17.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 22,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A7",
-      "ret120": -0.5011,
-      "max120": -0.009,
-      "dN7": 0.304,
-      "listedSurge": -0.1328
-     },
-     {
-      "date": "2026-08-29",
-      "variant": "A7",
-      "ret120": -0.5605,
-      "max120": -0.0526,
-      "dN7": 0.2396,
-      "listedSurge": -0.1429
-     },
-     {
-      "date": "2026-07-20",
-      "variant": "A60+A7",
-      "ret120": -0.5,
-      "max120": 0.5599,
-      "dN7": 0.3512,
-      "listedSurge": 0.2046
-     }
-    ],
-    "ret120Med": -0.4319,
-    "max120Med": 0.5357,
-    "doubleRate": 0.2727,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -24.6%",
-    "在售距 60 日高 -75.1%",
-    "在售 7 日 +20.6%",
-    "价格 7 日 +17.2%，60 日 +57.9%",
-    "求购 7 日 +37.5%（22.0 单）",
-    "近10日 +29.2%",
-    "阶段：拉升末期"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 42
-  },
-  {
-   "gid": 6365,
-   "name": "Tec-9 | 碎蛋白石 (崭新出厂)",
-   "caseName": "光谱 2 号武器箱",
-   "tier": "mid",
-   "price": 163.5,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 1.7709,
-   "dP7": -0.0757,
-   "listedNow": 496,
-   "buyNow": 38,
-   "listedSurge": -0.2689,
-   "priceChg60": 1.9836,
+   "dN7": 0.6491,
+   "dP7": 0.0256,
+   "listedNow": 470,
+   "buyNow": 68,
+   "listedSurge": -0.1606,
+   "priceChg60": 0.822,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0,
+   "buy7Chg": 0.0762,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
-   "stockType": "控盘型",
+   "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 3.0667,
-   "roomPairs": 3,
+   "roomGainMed": 2.3748,
+   "roomPairs": 2,
    "dying": true,
-   "score": 57.79,
+   "score": 58.96,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.8823,
+    "liquidity": 0.9433,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +177.1%（价格 7 日 -7.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +64.9%（价格 7 日 +2.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 28,
+    "n": 34,
     "events": [
      {
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": 0.6789,
+      "max120": 0.8325,
+      "dN7": -0.0281,
+      "listedSurge": 0.4523
+     },
+     {
       "date": "2026-08-24",
-      "variant": "A7",
-      "ret120": 3.3026,
-      "max120": 3.6553,
-      "dN7": 0.307,
-      "listedSurge": 0.2477
+      "variant": "A60",
+      "ret120": 0.7333,
+      "max120": 0.8919,
+      "dN7": -0.0126,
+      "listedSurge": 0.6862
      },
      {
-      "date": "2026-08-14",
+      "date": "2026-08-19",
       "variant": "A60",
-      "ret120": 4.2809,
-      "max120": 4.679,
-      "dN7": -0.0407,
-      "listedSurge": 0.3356
-     },
-     {
-      "date": "2026-08-04",
-      "variant": "A60",
-      "ret120": 1.7973,
-      "max120": 1.7973,
-      "dN7": 0.0863,
-      "listedSurge": 0.3989
+      "ret120": 0.8392,
+      "max120": 1.035,
+      "dN7": -0.0061,
+      "listedSurge": 0.8455
      }
     ],
-    "ret120Med": 0.7264,
-    "max120Med": 2.36,
-    "doubleRate": 0.6786,
+    "ret120Med": -0.0371,
+    "max120Med": 0.3006,
+    "doubleRate": 0.1471,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -26.9%",
+    "在售 60 日中位比前段 -16.1%",
     "在售距 60 日高 0.0%",
-    "在售 7 日 +177.1%",
-    "价格 7 日 -7.6%，60 日 +198.4%",
-    "求购 7 日 0.0%（38.0 单）",
+    "在售 7 日 +64.9%",
+    "价格 7 日 +2.6%，60 日 +82.2%",
+    "求购 7 日 +7.6%（113.0 单）",
     "阶段：拉升早期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 43
+   "rank": 38
   },
   {
    "gid": 839,
    "name": "FN57 | 暮色森林 (崭新出厂)",
    "caseName": "列车停放站收藏品",
    "tier": "small",
-   "price": 11.9,
+   "price": 10,
    "kinds": [
     "A"
    ],
@@ -3729,15 +3296,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.9032,
-   "dP7": -0.3117,
-   "listedNow": 1003,
+   "dN7": 0.9022,
+   "dP7": -0.3548,
+   "listedNow": 1031,
    "buyNow": 27,
-   "listedSurge": 0.0956,
-   "priceChg60": 0.6257,
-   "listedDropFromHigh": -0.0309,
-   "concDecline": 1,
-   "buy7Chg": 0,
+   "listedSurge": 0.1087,
+   "priceChg60": 0.3333,
+   "listedDropFromHigh": -0.0039,
+   "concDecline": 0,
+   "buy7Chg": -0.0357,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "dying",
@@ -3754,14 +3321,14 @@
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +90.3%（价格 7 日 -31.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +90.2%（价格 7 日 -35.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 21,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A7",
-      "ret120": -0.4279,
+      "ret120": -0.5192,
       "max120": 0.4808,
       "dN7": 0.2122,
       "listedSurge": 0.2926
@@ -3789,23 +3356,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +9.6%",
-    "在售距 60 日高 -3.1%",
-    "在售 7 日 +90.3%",
-    "价格 7 日 -31.2%，60 日 +62.6%",
-    "求购 7 日 0.0%（28.0 单）",
+    "在售 60 日中位比前段 +10.9%",
+    "在售距 60 日高 -0.4%",
+    "在售 7 日 +90.2%",
+    "价格 7 日 -35.5%，60 日 +33.3%",
+    "求购 7 日 -3.6%（27.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 44
+   "rank": 39
   },
   {
-   "gid": 13593,
-   "name": "双持贝瑞塔 | 更换机油 (崭新出厂)",
-   "caseName": "2021 殒命大厦收藏品",
-   "tier": "small",
-   "price": 18,
+   "gid": 6365,
+   "name": "Tec-9 | 碎蛋白石 (崭新出厂)",
+   "caseName": "光谱 2 号武器箱",
+   "tier": "mid",
+   "price": 159,
    "kinds": [
     "A"
    ],
@@ -3813,84 +3380,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 1.0226,
-   "dP7": -0.0426,
-   "listedNow": 358,
-   "buyNow": 19,
-   "listedSurge": -0.1303,
-   "priceChg60": 1.0157,
-   "listedDropFromHigh": 0,
-   "concDecline": 0,
-   "buy7Chg": -0.1429,
+   "dN7": 1.0534,
+   "dP7": -0.0619,
+   "listedNow": 423,
+   "buyNow": 38,
+   "listedSurge": -0.2602,
+   "priceChg60": 1.5367,
+   "listedDropFromHigh": -0.1472,
+   "concDecline": 1,
+   "buy7Chg": 0,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
-   "stockType": "倒货型",
+   "stockType": "控盘型",
    "distribute": "low",
-   "roomGainMed": 2.1646,
-   "roomPairs": 2,
+   "roomGainMed": 3.0667,
+   "roomPairs": 3,
    "dying": true,
-   "score": 55.73,
+   "score": 57.55,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.7817,
+    "liquidity": 0.8704,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +102.3%（价格 7 日 -4.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +105.3%（价格 7 日 -6.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 31,
+    "n": 28,
     "events": [
      {
-      "date": "2026-08-14",
+      "date": "2026-08-24",
       "variant": "A7",
-      "ret120": 0.3803,
-      "max120": 1.0152,
-      "dN7": 0.3011,
-      "listedSurge": 0.1766
+      "ret120": 3.1842,
+      "max120": 3.6553,
+      "dN7": 0.307,
+      "listedSurge": 0.2477
+     },
+     {
+      "date": "2026-08-14",
+      "variant": "A60",
+      "ret120": 4.2809,
+      "max120": 4.679,
+      "dN7": -0.0407,
+      "listedSurge": 0.3356
      },
      {
       "date": "2026-08-04",
       "variant": "A60",
-      "ret120": -0.3702,
-      "max120": 1.0947,
-      "dN7": 0.0546,
-      "listedSurge": 0.3636
-     },
-     {
-      "date": "2026-07-15",
-      "variant": "A7",
-      "ret120": -0.6059,
-      "max120": 0.5044,
-      "dN7": 0.8402,
-      "listedSurge": 1.3558
+      "ret120": 1.7973,
+      "max120": 1.7973,
+      "dN7": 0.0863,
+      "listedSurge": 0.3989
      }
     ],
-    "ret120Med": -0.1987,
-    "max120Med": 0.4035,
-    "doubleRate": 0.3226,
+    "ret120Med": 0.7264,
+    "max120Med": 2.36,
+    "doubleRate": 0.6786,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -13.0%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +102.3%",
-    "价格 7 日 -4.3%，60 日 +101.6%",
-    "求购 7 日 -14.3%（18.0 单）",
-    "近10日 +23.1%",
+    "在售 60 日中位比前段 -26.0%",
+    "在售距 60 日高 -14.7%",
+    "在售 7 日 +105.3%",
+    "价格 7 日 -6.2%，60 日 +153.7%",
+    "求购 7 日 0.0%（38.0 单）",
     "阶段：拉升早期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 45
+   "rank": 40
   },
   {
    "gid": 12545,
    "name": "P250 | 污染物 (崭新出厂)",
    "caseName": "“狂牙大行动”武器箱",
    "tier": "mid",
-   "price": 33.39,
+   "price": 33.28,
    "kinds": [
     "A"
    ],
@@ -3898,15 +3464,15 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": -0.0032,
-   "dP7": -0.0594,
+   "dN7": -0.0127,
+   "dP7": -0.0409,
    "listedNow": 621,
    "buyNow": 11.5,
-   "listedSurge": 1.3815,
-   "priceChg60": -0.6201,
+   "listedSurge": 1.3855,
+   "priceChg60": -0.653,
    "listedDropFromHigh": -0.0773,
-   "concDecline": 2,
-   "buy7Chg": 0.0833,
+   "concDecline": 0,
+   "buy7Chg": 0,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "dying",
@@ -3923,14 +3489,14 @@
     "dyingPenalty": 0.6
    },
    "verdict": "在售 60 日建仓 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 60 日中位比前 60 日 +138.2%（价格 60 日 -62.0%，在售距 60 日高 -7.7%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +138.6%（价格 60 日 -65.3%，在售距 60 日高 -7.7%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 47,
     "events": [
      {
       "date": "2026-08-29",
       "variant": "A7",
-      "ret120": -0.4341,
+      "ret120": -0.4359,
       "max120": 0.6954,
       "dN7": 0.3723,
       "listedSurge": 0.2258
@@ -3938,7 +3504,7 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": -0.4341,
+      "ret120": -0.4359,
       "max120": 0.6954,
       "dN7": -0.0921,
       "listedSurge": 0.2016
@@ -3958,23 +3524,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +138.2%",
+    "在售 60 日中位比前段 +138.6%",
     "在售距 60 日高 -7.7%",
-    "在售 7 日 -0.3%（连续下降 2 天）",
-    "价格 7 日 -5.9%，60 日 -62.0%",
-    "求购 7 日 +8.3%（13.0 单）",
+    "在售 7 日 -1.3%",
+    "价格 7 日 -4.1%，60 日 -65.3%",
+    "求购 7 日 0.0%（13.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 46
+   "rank": 41
   },
   {
-   "gid": 12781,
-   "name": "AUG | 璞玉 (崭新出厂)",
-   "caseName": "远古收藏品",
-   "tier": "large",
-   "price": 474.5,
+   "gid": 892,
+   "name": "FN57 | 斯康里娅 (崭新出厂)",
+   "caseName": "伽玛 2 号武器箱",
+   "tier": "mid",
+   "price": 56.8,
    "kinds": [
     "A"
    ],
@@ -3982,83 +3548,167 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3833,
-   "dP7": 0.0615,
-   "listedNow": 415,
-   "buyNow": 58,
-   "listedSurge": -0.1685,
-   "priceChg60": 0.9937,
-   "listedDropFromHigh": -0.0737,
+   "dN7": 0.4824,
+   "dP7": -0.2426,
+   "listedNow": 252,
+   "buyNow": 25,
+   "listedSurge": -0.1134,
+   "priceChg60": 1.3279,
+   "listedDropFromHigh": -0.8088,
    "concDecline": 0,
-   "buy7Chg": 0.1373,
-   "stage": "rallyEarly",
-   "stageName": "拉升早期",
+   "buy7Chg": -0.3235,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "dying",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 2.3748,
-   "roomPairs": 2,
+   "roomGainMed": 3.6794,
+   "roomPairs": 3,
    "dying": true,
-   "score": 52.36,
+   "score": 52.75,
    "scoreParts": {
-    "strength": 0.7833,
-    "liquidity": 0.9162,
+    "strength": 0.8824,
+    "liquidity": 0.7854,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +38.3%（价格 7 日 +6.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +48.2%（价格 7 日 -24.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 34,
+    "n": 22,
     "events": [
      {
-      "date": "2026-08-29",
+      "date": "2026-06-25",
       "variant": "A60",
-      "ret120": 0.6562,
-      "max120": 0.8325,
-      "dN7": -0.0281,
-      "listedSurge": 0.4523
+      "ret120": -0.4576,
+      "max120": 0.5926,
+      "dN7": -0.187,
+      "listedSurge": 0.8041
+     },
+     {
+      "date": "2026-06-20",
+      "variant": "A7",
+      "ret120": -0.3909,
+      "max120": 1.2291,
+      "dN7": 0.324,
+      "listedSurge": 0.8795
+     },
+     {
+      "date": "2026-06-15",
+      "variant": "A7",
+      "ret120": -0.4584,
+      "max120": 0.7992,
+      "dN7": 0.3916,
+      "listedSurge": 1.2308
+     }
+    ],
+    "ret120Med": -0.3236,
+    "max120Med": 0.539,
+    "doubleRate": 0.2727,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -11.3%",
+    "在售距 60 日高 -80.9%",
+    "在售 7 日 +48.2%",
+    "价格 7 日 -24.3%，60 日 +132.8%",
+    "求购 7 日 -32.4%（23.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 42
+  },
+  {
+   "gid": 1328,
+   "name": "M4A4 | 狮鹫 (崭新出厂)",
+   "caseName": "“先锋大行动”武器箱",
+   "tier": "large",
+   "price": 508.9,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.3834,
+   "dP7": -0.0662,
+   "listedNow": 451,
+   "buyNow": 59,
+   "listedSurge": -0.0065,
+   "priceChg60": -0.0325,
+   "listedDropFromHigh": -0.2702,
+   "concDecline": 1,
+   "buy7Chg": -0.2532,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "dying",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 7.9711,
+   "roomPairs": 2,
+   "dying": true,
+   "score": 52.5,
+   "scoreParts": {
+    "strength": 0.7834,
+    "liquidity": 0.9243,
+    "room": 1,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +38.3%（价格 7 日 -6.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 52,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A60+A7",
+      "ret120": -0.272,
+      "max120": 0.0215,
+      "dN7": 0.2707,
+      "listedSurge": 0.6322
      },
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": 0.7099,
-      "max120": 0.8919,
-      "dN7": -0.0126,
-      "listedSurge": 0.6862
+      "ret120": -0.2171,
+      "max120": 0.2385,
+      "dN7": -0.0222,
+      "listedSurge": 0.7526
      },
      {
       "date": "2026-08-19",
       "variant": "A60",
-      "ret120": 0.8392,
-      "max120": 1.035,
-      "dN7": -0.0061,
-      "listedSurge": 0.8455
+      "ret120": -0.2451,
+      "max120": 0.2033,
+      "dN7": 0.0337,
+      "listedSurge": 0.7521
      }
     ],
-    "ret120Med": -0.0371,
-    "max120Med": 0.3006,
-    "doubleRate": 0.1471,
+    "ret120Med": 0.6483,
+    "max120Med": 0.9449,
+    "doubleRate": 0.4808,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -16.9%",
-    "在售距 60 日高 -7.4%",
+    "在售 60 日中位比前段 -0.6%",
+    "在售距 60 日高 -27.0%",
     "在售 7 日 +38.3%",
-    "价格 7 日 +6.2%，60 日 +99.4%",
-    "求购 7 日 +13.7%（116.0 单）",
-    "阶段：拉升早期"
+    "价格 7 日 -6.6%，60 日 -3.3%",
+    "求购 7 日 -25.3%（59.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 47
+   "rank": 43
   },
   {
-   "gid": 6431,
-   "name": "Tec-9 | 核子剧毒 (崭新出厂)",
-   "caseName": "死城之谜收藏品",
+   "gid": 887,
+   "name": "FN57 | 朝枪夕拾 (崭新出厂)",
+   "caseName": "左轮武器箱",
    "tier": "mid",
-   "price": 190,
+   "price": 145.5,
    "kinds": [
     "A"
    ],
@@ -4066,83 +3716,84 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.4145,
-   "dP7": -0.0571,
-   "listedNow": 215,
-   "buyNow": 33.5,
-   "listedSurge": -0.062,
-   "priceChg60": 0.5447,
-   "listedDropFromHigh": -0.2637,
-   "concDecline": 1,
-   "buy7Chg": 0.2927,
-   "stage": "distribute",
-   "stageName": "派发",
+   "dN7": 0.4319,
+   "dP7": -0.138,
+   "listedNow": 557,
+   "buyNow": 43.5,
+   "listedSurge": 0.0758,
+   "priceChg60": 0.9932,
+   "listedDropFromHigh": -0.0018,
+   "concDecline": 0,
+   "buy7Chg": 0.2439,
+   "stage": "rallyLate",
+   "stageName": "拉升末期",
    "deadVerdict": "dying",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 2.7112,
-   "roomPairs": 2,
+   "roomGainMed": 1.7818,
+   "roomPairs": 3,
    "dying": true,
-   "score": 51.28,
+   "score": 52.09,
    "scoreParts": {
-    "strength": 0.8145,
-    "liquidity": 0.8057,
-    "room": 1,
+    "strength": 0.8319,
+    "liquidity": 0.906,
+    "room": 0.8909,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +41.4%（价格 7 日 -5.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +43.2%（价格 7 日 -13.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 54,
+    "n": 32,
     "events": [
      {
-      "date": "2026-08-14",
-      "variant": "A60",
-      "ret120": -0.1767,
-      "max120": 0.0743,
-      "dN7": 0.0728,
-      "listedSurge": 0.2259
+      "date": "2026-07-05",
+      "variant": "A7",
+      "ret120": -0.6204,
+      "max120": 0.1098,
+      "dN7": 0.6486,
+      "listedSurge": -0.0697
      },
      {
-      "date": "2026-08-09",
-      "variant": "A60",
-      "ret120": -0.4648,
-      "max120": -0.0245,
-      "dN7": 0.0971,
-      "listedSurge": 0.2514
+      "date": "2026-04-06",
+      "variant": "A7",
+      "ret120": -0.4398,
+      "max120": 0.1966,
+      "dN7": 0.452,
+      "listedSurge": -0.1112
      },
      {
-      "date": "2026-07-30",
-      "variant": "A60",
-      "ret120": -0.4198,
-      "max120": 0.2719,
-      "dN7": -0.048,
-      "listedSurge": 0.2861
+      "date": "2026-01-31",
+      "variant": "A7",
+      "ret120": -0.001,
+      "max120": 0.9646,
+      "dN7": 0.2095,
+      "listedSurge": 0.037
      }
     ],
-    "ret120Med": 0.2401,
-    "max120Med": 0.4768,
-    "doubleRate": 0.3704,
+    "ret120Med": 0.173,
+    "max120Med": 0.9273,
+    "doubleRate": 0.4688,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -6.2%",
-    "在售距 60 日高 -26.4%",
-    "在售 7 日 +41.4%",
-    "价格 7 日 -5.7%，60 日 +54.5%",
-    "求购 7 日 +29.3%（53.0 单）",
-    "阶段：派发"
+    "在售 60 日中位比前段 +7.6%",
+    "在售距 60 日高 -0.2%",
+    "在售 7 日 +43.2%",
+    "价格 7 日 -13.8%，60 日 +99.3%",
+    "求购 7 日 +24.4%（51.0 单）",
+    "近10日 +51.5%",
+    "阶段：拉升末期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 48
+   "rank": 44
   },
   {
    "gid": 6480,
    "name": "UMP-45 | 硝烟 (崭新出厂)",
    "caseName": "意大利小镇收藏品",
    "tier": "micro",
-   "price": 7.03,
+   "price": 7.01,
    "kinds": [
     "A"
    ],
@@ -4150,13 +3801,13 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.0127,
-   "dP7": -0.05,
-   "listedNow": 80,
+   "dN7": 0.0125,
+   "dP7": -0.0501,
+   "listedNow": 81,
    "buyNow": 9,
    "listedSurge": 1.3143,
-   "priceChg60": -0.2767,
-   "listedDropFromHigh": -0.1209,
+   "priceChg60": -0.2788,
+   "listedDropFromHigh": -0.1099,
    "concDecline": 0,
    "buy7Chg": 0.1111,
    "stage": "accumulate",
@@ -4167,15 +3818,15 @@
    "roomGainMed": 6.8492,
    "roomPairs": 1,
    "dying": true,
-   "score": 51.23,
+   "score": 51.25,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.5905,
+    "liquidity": 0.5914,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 60 日建仓 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 60 日中位比前 60 日 +131.4%（价格 60 日 -27.7%，在售距 60 日高 -12.1%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +131.4%（价格 60 日 -27.9%，在售距 60 日高 -11.0%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 3,
     "events": [
@@ -4211,22 +3862,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 +131.4%",
-    "在售距 60 日高 -12.1%",
-    "在售 7 日 +1.3%",
-    "价格 7 日 -5.0%，60 日 -27.7%",
+    "在售距 60 日高 -11.0%",
+    "在售 7 日 +1.2%",
+    "价格 7 日 -5.0%，60 日 -27.9%",
     "求购 7 日 +11.1%（10.0 单）",
     "阶段：吸筹"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 49
+   "rank": 45
   },
   {
-   "gid": 2032,
-   "name": "PP-野牛 | 核燃料棒 (崭新出厂)",
-   "caseName": "左轮武器箱",
-   "tier": "small",
-   "price": 58.6,
+   "gid": 11289,
+   "name": "MAC-10 | 板条箱 (崭新出厂)",
+   "caseName": "反恐精英20周年武器箱",
+   "tier": "micro",
+   "price": 12.29,
    "kinds": [
     "A"
    ],
@@ -4234,15 +3885,100 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.8315,
-   "dP7": 0.1295,
-   "listedNow": 337,
-   "buyNow": 19,
-   "listedSurge": 0.0692,
-   "priceChg60": 1.6552,
+   "dN7": 0.5231,
+   "dP7": -0.3353,
+   "listedNow": 99,
+   "buyNow": 13,
+   "listedSurge": -0.225,
+   "priceChg60": -0.0406,
+   "listedDropFromHigh": -0.5025,
+   "concDecline": 0,
+   "buy7Chg": 0.75,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "dying",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 4.7018,
+   "roomPairs": 1,
+   "dying": true,
+   "score": 50.74,
+   "scoreParts": {
+    "strength": 0.9231,
+    "liquidity": 0.6448,
+    "room": 1,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +52.3%（价格 7 日 -33.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 21,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A7",
+      "ret120": -0.6757,
+      "max120": -0.0079,
+      "dN7": 0.9718,
+      "listedSurge": -0.0648
+     },
+     {
+      "date": "2026-08-29",
+      "variant": "A7",
+      "ret120": -0.736,
+      "max120": -0.055,
+      "dN7": 0.8387,
+      "listedSurge": 0.0887
+     },
+     {
+      "date": "2026-07-25",
+      "variant": "A7",
+      "ret120": -0.7191,
+      "max120": 0.6724,
+      "dN7": 0.431,
+      "listedSurge": 0.975
+     }
+    ],
+    "ret120Med": -0.6754,
+    "max120Med": 0.7143,
+    "doubleRate": 0.1905,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -22.5%",
+    "在售距 60 日高 -50.3%",
+    "在售 7 日 +52.3%",
+    "价格 7 日 -33.5%，60 日 -4.1%",
+    "求购 7 日 +75.0%（21.0 单）",
+    "近10日 +28.7%",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 46
+  },
+  {
+   "gid": 2032,
+   "name": "PP-野牛 | 核燃料棒 (崭新出厂)",
+   "caseName": "左轮武器箱",
+   "tier": "small",
+   "price": 54,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.8796,
+   "dP7": 0.0112,
+   "listedNow": 359,
+   "buyNow": 19.5,
+   "listedSurge": 0.0723,
+   "priceChg60": 0.6875,
    "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": 0.0476,
+   "buy7Chg": 0,
    "stage": "rallyEarly",
    "stageName": "拉升早期",
    "deadVerdict": "dying",
@@ -4251,15 +3987,15 @@
    "roomGainMed": 1.3563,
    "roomPairs": 2,
    "dying": true,
-   "score": 50.48,
+   "score": 50.63,
    "scoreParts": {
     "strength": 1,
-    "liquidity": 0.7772,
+    "liquidity": 0.7847,
     "room": 0.6782,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +83.2%（价格 7 日 +13.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +88.0%（价格 7 日 +1.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 45,
     "events": [
@@ -4294,23 +4030,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +6.9%",
+    "在售 60 日中位比前段 +7.2%",
     "在售距 60 日高 0.0%",
-    "在售 7 日 +83.2%",
-    "价格 7 日 +13.0%，60 日 +165.5%",
-    "求购 7 日 +4.8%（22.0 单）",
+    "在售 7 日 +88.0%",
+    "价格 7 日 +1.1%，60 日 +68.8%",
+    "求购 7 日 0.0%（22.0 单）",
     "阶段：拉升早期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 50
+   "rank": 47
   },
   {
-   "gid": 561,
-   "name": "沙漠之鹰 | 黄金锦鲤 (崭新出厂)",
-   "caseName": "“英勇大行动”武器箱",
-   "tier": "huge",
-   "price": 1328.5,
+   "gid": 13525,
+   "name": "Tec-9 | 安全网 (崭新出厂)",
+   "caseName": "2021 列车停放站收藏品",
+   "tier": "mid",
+   "price": 75,
    "kinds": [
     "A"
    ],
@@ -4318,32 +4054,116 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3476,
-   "dP7": -0.0324,
-   "listedNow": 504,
-   "buyNow": 55,
-   "listedSurge": -0.0874,
-   "priceChg60": 0.1684,
-   "listedDropFromHigh": 0,
+   "dN7": 0.3305,
+   "dP7": -0.0927,
+   "listedNow": 471,
+   "buyNow": 35.5,
+   "listedSurge": 0.0303,
+   "priceChg60": 0.0316,
+   "listedDropFromHigh": -0.1389,
    "concDecline": 0,
-   "buy7Chg": 0.0476,
-   "stage": "calm",
-   "stageName": "平静",
+   "buy7Chg": -0.0286,
+   "stage": "decline",
+   "stageName": "回落",
+   "deadVerdict": "dying",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 4.6437,
+   "roomPairs": 3,
+   "dying": true,
+   "score": 49.98,
+   "scoreParts": {
+    "strength": 0.7305,
+    "liquidity": 0.8708,
+    "room": 1,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +33.1%（价格 7 日 -9.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 66,
+    "events": [
+     {
+      "date": "2026-08-04",
+      "variant": "A7",
+      "ret120": -0.1061,
+      "max120": 0.1023,
+      "dN7": 1.9015,
+      "listedSurge": 0.3479
+     },
+     {
+      "date": "2026-07-10",
+      "variant": "A7",
+      "ret120": -0.6885,
+      "max120": -0.0456,
+      "dN7": 0.3667,
+      "listedSurge": 0.6679
+     },
+     {
+      "date": "2026-07-05",
+      "variant": "A60",
+      "ret120": -0.6877,
+      "max120": 0.0411,
+      "dN7": 0.0792,
+      "listedSurge": 0.6698
+     }
+    ],
+    "ret120Med": 0.1202,
+    "max120Med": 0.4457,
+    "doubleRate": 0.3485,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 +3.0%",
+    "在售距 60 日高 -13.9%",
+    "在售 7 日 +33.1%",
+    "价格 7 日 -9.3%，60 日 +3.2%",
+    "求购 7 日 -2.9%（34.0 单）",
+    "阶段：回落"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 48
+  },
+  {
+   "gid": 561,
+   "name": "沙漠之鹰 | 黄金锦鲤 (崭新出厂)",
+   "caseName": "“英勇大行动”武器箱",
+   "tier": "huge",
+   "price": 1439.99,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.327,
+   "dP7": 0.0363,
+   "listedNow": 491,
+   "buyNow": 55.5,
+   "listedSurge": -0.0874,
+   "priceChg60": 0.201,
+   "listedDropFromHigh": -0.0258,
+   "concDecline": 1,
+   "buy7Chg": 0.1231,
+   "stage": "rallyEarly",
+   "stageName": "拉升早期",
    "deadVerdict": "dying",
    "stockType": "控盘型",
    "distribute": "low",
    "roomGainMed": 1.7143,
    "roomPairs": 2,
    "dying": true,
-   "score": 49.47,
+   "score": 48.84,
    "scoreParts": {
-    "strength": 0.7476,
-    "liquidity": 0.9247,
+    "strength": 0.727,
+    "liquidity": 0.9238,
     "room": 0.8572,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +34.8%（价格 7 日 -3.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +32.7%（价格 7 日 +3.6%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 40,
     "events": [
@@ -4379,22 +4199,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 -8.7%",
-    "在售距 60 日高 0.0%",
-    "在售 7 日 +34.8%",
-    "价格 7 日 -3.2%，60 日 +16.8%",
-    "求购 7 日 +4.8%（66.0 单）",
-    "阶段：平静"
+    "在售距 60 日高 -2.6%",
+    "在售 7 日 +32.7%",
+    "价格 7 日 +3.6%，60 日 +20.1%",
+    "求购 7 日 +12.3%（73.0 单）",
+    "阶段：拉升早期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 51
+   "rank": 49
   },
   {
    "gid": 11550,
    "name": "AUG | 极地孤狼 (崭新出厂)",
    "caseName": "“裂网大行动”武器箱",
    "tier": "mid",
-   "price": 49.99,
+   "price": 48.87,
    "kinds": [
     "A"
    ],
@@ -4402,39 +4222,39 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.3509,
-   "dP7": 0.0223,
-   "listedNow": 358,
+   "dN7": 0.3295,
+   "dP7": -0.0006,
+   "listedNow": 351,
    "buyNow": 15,
-   "listedSurge": -0.3808,
-   "priceChg60": 0.1216,
-   "listedDropFromHigh": -0.2557,
-   "concDecline": 0,
-   "buy7Chg": 0,
-   "stage": "distribute",
-   "stageName": "派发",
+   "listedSurge": -0.3768,
+   "priceChg60": 0.086,
+   "listedDropFromHigh": -0.2703,
+   "concDecline": 1,
+   "buy7Chg": -0.12,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "dying",
    "stockType": "倒货型",
    "distribute": "low",
    "roomGainMed": 5.3362,
    "roomPairs": 1,
    "dying": true,
-   "score": 48.5,
+   "score": 47.85,
    "scoreParts": {
-    "strength": 0.7509,
-    "liquidity": 0.7562,
+    "strength": 0.7295,
+    "liquidity": 0.7547,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +35.1%（价格 7 日 +2.2%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +33.0%（价格 7 日 -0.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 51,
     "events": [
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": -0.4423,
+      "ret120": -0.4548,
       "max120": 0.0375,
       "dN7": 0.06,
       "listedSurge": 0.3675
@@ -4442,7 +4262,7 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": -0.4541,
+      "ret120": -0.4664,
       "max120": 0.0155,
       "dN7": 0.088,
       "listedSurge": 0.2741
@@ -4462,23 +4282,23 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -38.1%",
-    "在售距 60 日高 -25.6%",
-    "在售 7 日 +35.1%",
-    "价格 7 日 +2.2%，60 日 +12.2%",
-    "求购 7 日 0.0%（24.0 单）",
-    "阶段：派发"
+    "在售 60 日中位比前段 -37.7%",
+    "在售距 60 日高 -27.0%",
+    "在售 7 日 +33.0%",
+    "价格 7 日 -0.1%，60 日 +8.6%",
+    "求购 7 日 -12.0%（22.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 52
+   "rank": 50
   },
   {
-   "gid": 13534,
-   "name": "PP-野牛 | 战术手电 (崭新出厂)",
-   "caseName": "“激流大行动”武器箱",
-   "tier": "mid",
-   "price": 17.4,
+   "gid": 13463,
+   "name": "AWP | 复古流行 (崭新出厂)",
+   "caseName": "2021 列车停放站收藏品",
+   "tier": "large",
+   "price": 192.5,
    "kinds": [
     "A"
    ],
@@ -4486,83 +4306,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.375,
-   "dP7": -0.115,
-   "listedNow": 231,
-   "buyNow": 10.5,
-   "listedSurge": -0.4557,
-   "priceChg60": -0.3998,
-   "listedDropFromHigh": -0.4821,
+   "dN7": 0.2004,
+   "dP7": -0.0833,
+   "listedNow": 1330,
+   "buyNow": 95,
+   "listedSurge": -0.0792,
+   "priceChg60": -0.061,
+   "listedDropFromHigh": 0,
    "concDecline": 0,
-   "buy7Chg": -0.3571,
-   "stage": "decline",
-   "stageName": "回落",
+   "buy7Chg": -0.2661,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "dying",
    "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 2.6158,
+   "roomGainMed": 3.7158,
    "roomPairs": 1,
    "dying": true,
-   "score": 47.77,
+   "score": 47.69,
    "scoreParts": {
-    "strength": 0.775,
-    "liquidity": 0.6858,
+    "strength": 0.6004,
+    "liquidity": 1,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +37.5%（价格 7 日 -11.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +20.0%（价格 7 日 -8.3%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 32,
+    "n": 40,
     "events": [
      {
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": -0.4149,
+      "max120": 0.0517,
+      "dN7": 0.0512,
+      "listedSurge": 0.9829
+     },
+     {
       "date": "2026-08-24",
-      "variant": "A7",
-      "ret120": -0.5934,
-      "max120": 0.3788,
-      "dN7": 0.3069,
-      "listedSurge": 0.7294
+      "variant": "A60",
+      "ret120": -0.3497,
+      "max120": 0.1689,
+      "dN7": 0.0847,
+      "listedSurge": 0.9869
      },
      {
       "date": "2026-08-19",
-      "variant": "A7",
-      "ret120": -0.5787,
-      "max120": 0.4286,
-      "dN7": 0.2284,
-      "listedSurge": 0.7195
-     },
-     {
-      "date": "2026-08-14",
-      "variant": "A7",
-      "ret120": -0.5883,
-      "max120": 0.2996,
-      "dN7": 0.7481,
-      "listedSurge": 0.6728
+      "variant": "A60",
+      "ret120": -0.3726,
+      "max120": 0.1161,
+      "dN7": -0.0009,
+      "listedSurge": 0.9671
      }
     ],
-    "ret120Med": 0.209,
-    "max120Med": 0.584,
-    "doubleRate": 0.25,
+    "ret120Med": 0.1792,
+    "max120Med": 0.5476,
+    "doubleRate": 0.3,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -45.6%",
-    "在售距 60 日高 -48.2%",
-    "在售 7 日 +37.5%",
-    "价格 7 日 -11.5%，60 日 -40.0%",
-    "求购 7 日 -35.7%（9.0 单）",
-    "阶段：回落"
+    "在售 60 日中位比前段 -7.9%",
+    "在售距 60 日高 0.0%",
+    "在售 7 日 +20.0%",
+    "价格 7 日 -8.3%，60 日 -6.1%",
+    "求购 7 日 -26.6%（80.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 53
+   "rank": 51
   },
   {
-   "gid": 1328,
-   "name": "M4A4 | 狮鹫 (崭新出厂)",
-   "caseName": "“先锋大行动”武器箱",
-   "tier": "large",
-   "price": 505,
+   "gid": 11217,
+   "name": "Tec-9 | 闪光舞步 (崭新出厂)",
+   "caseName": "反恐精英20周年武器箱",
+   "tier": "mid",
+   "price": 22.69,
    "kinds": [
     "A"
    ],
@@ -4570,167 +4390,167 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2339,
-   "dP7": -0.0194,
-   "listedNow": 459,
-   "buyNow": 59,
-   "listedSurge": -0.0065,
-   "priceChg60": -0.0194,
-   "listedDropFromHigh": -0.2573,
+   "dN7": 0.2463,
+   "dP7": -0.0466,
+   "listedNow": 921,
+   "buyNow": 47.5,
+   "listedSurge": -0.1657,
+   "priceChg60": 0.2747,
+   "listedDropFromHigh": -0.0706,
    "concDecline": 0,
-   "buy7Chg": -0.1507,
+   "buy7Chg": 0.1429,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "dying",
+   "stockType": "倒货型",
+   "distribute": "low",
+   "roomGainMed": 1.8735,
+   "roomPairs": 1,
+   "dying": true,
+   "score": 47.65,
+   "scoreParts": {
+    "strength": 0.6463,
+    "liquidity": 0.9429,
+    "room": 0.9368,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +24.6%（价格 7 日 -4.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 22,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A60+A7",
+      "ret120": -0.4103,
+      "max120": -0.0465,
+      "dN7": 0.253,
+      "listedSurge": 0.577
+     },
+     {
+      "date": "2026-08-09",
+      "variant": "A60",
+      "ret120": -0.4206,
+      "max120": 0.1,
+      "dN7": -0.0319,
+      "listedSurge": 0.9332
+     },
+     {
+      "date": "2026-08-04",
+      "variant": "A60",
+      "ret120": -0.5075,
+      "max120": 0.1,
+      "dN7": 0.0049,
+      "listedSurge": 0.8865
+     }
+    ],
+    "ret120Med": -0.3284,
+    "max120Med": 0.5571,
+    "doubleRate": 0.3182,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -16.6%",
+    "在售距 60 日高 -7.1%",
+    "在售 7 日 +24.6%",
+    "价格 7 日 -4.7%，60 日 +27.5%",
+    "求购 7 日 +14.3%（48.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 52
+  },
+  {
+   "gid": 8506,
+   "name": "M4A1消音版 | 梦魇 (崭新出厂)",
+   "caseName": "地平线武器箱",
+   "tier": "huge",
+   "price": 1220,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.2098,
+   "dP7": -0.1279,
+   "listedNow": 467,
+   "buyNow": 41,
+   "listedSurge": 0.1278,
+   "priceChg60": -0.1439,
+   "listedDropFromHigh": -0.4693,
+   "concDecline": 0,
+   "buy7Chg": -0.3542,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "dying",
    "stockType": "中间型",
    "distribute": "low",
-   "roomGainMed": 7.9711,
+   "roomGainMed": 2.316,
    "roomPairs": 2,
    "dying": true,
-   "score": 47.75,
+   "score": 46.32,
    "scoreParts": {
-    "strength": 0.6339,
-    "liquidity": 0.9256,
+    "strength": 0.6098,
+    "liquidity": 0.8862,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +23.4%（价格 7 日 -1.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +21.0%（价格 7 日 -12.8%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 52,
+    "n": 46,
     "events": [
      {
       "date": "2026-09-03",
-      "variant": "A60+A7",
-      "ret120": -0.2775,
-      "max120": 0.0215,
-      "dN7": 0.2707,
-      "listedSurge": 0.6322
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.2231,
-      "max120": 0.2385,
-      "dN7": -0.0222,
-      "listedSurge": 0.7526
-     },
-     {
-      "date": "2026-08-19",
-      "variant": "A60",
-      "ret120": -0.2451,
-      "max120": 0.2033,
-      "dN7": 0.0337,
-      "listedSurge": 0.7521
-     }
-    ],
-    "ret120Med": 0.6483,
-    "max120Med": 0.9449,
-    "doubleRate": 0.4808,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -0.6%",
-    "在售距 60 日高 -25.7%",
-    "在售 7 日 +23.4%",
-    "价格 7 日 -1.9%，60 日 -1.9%",
-    "求购 7 日 -15.1%（62.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 54
-  },
-  {
-   "gid": 13525,
-   "name": "Tec-9 | 安全网 (崭新出厂)",
-   "caseName": "2021 列车停放站收藏品",
-   "tier": "mid",
-   "price": 87,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.2131,
-   "dP7": -0.0813,
-   "listedNow": 427,
-   "buyNow": 36.5,
-   "listedSurge": 0.0358,
-   "priceChg60": 0.3405,
-   "listedDropFromHigh": -0.2194,
-   "concDecline": 1,
-   "buy7Chg": -0.1282,
-   "stage": "decline",
-   "stageName": "回落",
-   "deadVerdict": "dying",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 4.6437,
-   "roomPairs": 3,
-   "dying": true,
-   "score": 46.12,
-   "scoreParts": {
-    "strength": 0.6131,
-    "liquidity": 0.8666,
-    "room": 1,
-    "dyingPenalty": 0.6
-   },
-   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +21.3%（价格 7 日 -8.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 66,
-    "events": [
-     {
-      "date": "2026-08-04",
       "variant": "A7",
-      "ret120": -0.1061,
-      "max120": 0.1023,
-      "dN7": 1.9015,
-      "listedSurge": 0.3479
-     },
-     {
-      "date": "2026-07-10",
-      "variant": "A7",
-      "ret120": -0.6885,
-      "max120": -0.0456,
-      "dN7": 0.3667,
-      "listedSurge": 0.6679
+      "ret120": -0.2989,
+      "max120": 0.0546,
+      "dN7": 0.2915,
+      "listedSurge": 0.2609
      },
      {
       "date": "2026-07-05",
-      "variant": "A60",
-      "ret120": -0.6877,
-      "max120": 0.0411,
-      "dN7": 0.0792,
-      "listedSurge": 0.6698
+      "variant": "A60+A7",
+      "ret120": -0.4978,
+      "max120": 0.1332,
+      "dN7": 0.7762,
+      "listedSurge": 0.206
+     },
+     {
+      "date": "2026-06-30",
+      "variant": "A7",
+      "ret120": -0.5418,
+      "max120": 0.008,
+      "dN7": 0.5128,
+      "listedSurge": 0.1898
      }
     ],
-    "ret120Med": 0.1202,
-    "max120Med": 0.4457,
-    "doubleRate": 0.3485,
+    "ret120Med": 0.0515,
+    "max120Med": 0.3202,
+    "doubleRate": 0.3043,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +3.6%",
-    "在售距 60 日高 -21.9%",
-    "在售 7 日 +21.3%",
-    "价格 7 日 -8.1%，60 日 +34.1%",
-    "求购 7 日 -12.8%（34.0 单）",
-    "阶段：回落"
+    "在售 60 日中位比前段 +12.8%",
+    "在售距 60 日高 -46.9%",
+    "在售 7 日 +21.0%",
+    "价格 7 日 -12.8%，60 日 -14.4%",
+    "求购 7 日 -35.4%（31.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 55
+   "rank": 53
   },
   {
    "gid": 13423,
    "name": "MP9 | 八音盒 (崭新出厂)",
    "caseName": "2021 荒漠迷城收藏品",
    "tier": "mid",
-   "price": 37.38,
+   "price": 37.8,
    "kinds": [
     "A"
    ],
@@ -4738,39 +4558,39 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2407,
-   "dP7": 0.0136,
-   "listedNow": 268,
-   "buyNow": 26.5,
+   "dN7": 0.2336,
+   "dP7": -0.0053,
+   "listedNow": 264,
+   "buyNow": 25.5,
    "listedSurge": -0.0092,
-   "priceChg60": -0.0212,
-   "listedDropFromHigh": -0.2365,
-   "concDecline": 0,
-   "buy7Chg": 0.0333,
-   "stage": "distribute",
-   "stageName": "派发",
+   "priceChg60": -0.1581,
+   "listedDropFromHigh": -0.2479,
+   "concDecline": 1,
+   "buy7Chg": -0.0323,
+   "stage": "calm",
+   "stageName": "平静",
    "deadVerdict": "dying",
    "stockType": "倒货型",
    "distribute": "low",
    "roomGainMed": 4.3709,
    "roomPairs": 0,
    "dying": true,
-   "score": 45.87,
+   "score": 45.54,
    "scoreParts": {
-    "strength": 0.6407,
-    "liquidity": 0.7964,
+    "strength": 0.6336,
+    "liquidity": 0.791,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +24.1%（价格 7 日 +1.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +23.4%（价格 7 日 -0.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 19,
     "events": [
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": -0.5775,
+      "ret120": -0.5728,
       "max120": 0.0035,
       "dN7": 0.0817,
       "listedSurge": 0.4118
@@ -4799,22 +4619,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 -0.9%",
-    "在售距 60 日高 -23.6%",
-    "在售 7 日 +24.1%",
-    "价格 7 日 +1.4%，60 日 -2.1%",
-    "求购 7 日 +3.3%（31.0 单）",
-    "阶段：派发"
+    "在售距 60 日高 -24.8%",
+    "在售 7 日 +23.4%",
+    "价格 7 日 -0.5%，60 日 -15.8%",
+    "求购 7 日 -3.2%（30.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 56
+   "rank": 54
   },
   {
-   "gid": 11173,
-   "name": "双持贝瑞塔 | 1.6精英 (崭新出厂)",
-   "caseName": "反恐精英20周年武器箱",
+   "gid": 1887,
+   "name": "P250 | 翼击 (崭新出厂)",
+   "caseName": "暗影武器箱",
    "tier": "small",
-   "price": 5.28,
+   "price": 51,
    "kinds": [
     "A"
    ],
@@ -4822,15 +4642,99 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2971,
-   "dP7": -0.2235,
-   "listedNow": 179,
+   "dN7": 0.2623,
+   "dP7": 0.0494,
+   "listedNow": 154,
+   "buyNow": 17,
+   "listedSurge": -0.2021,
+   "priceChg60": 0.4362,
+   "listedDropFromHigh": -0.1676,
+   "concDecline": 1,
+   "buy7Chg": -0.1905,
+   "stage": "calm",
+   "stageName": "平静",
+   "deadVerdict": "dying",
+   "stockType": "中间型",
+   "distribute": "low",
+   "roomGainMed": 2.2727,
+   "roomPairs": 2,
+   "dying": true,
+   "score": 44.91,
+   "scoreParts": {
+    "strength": 0.6623,
+    "liquidity": 0.7066,
+    "room": 1,
+    "dyingPenalty": 0.6
+   },
+   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
+   "why": "在售 7 日 +26.2%（价格 7 日 +4.9%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "history": {
+    "n": 43,
+    "events": [
+     {
+      "date": "2026-09-03",
+      "variant": "A60",
+      "ret120": -0.2154,
+      "max120": -0.0068,
+      "dN7": 0.1916,
+      "listedSurge": 0.4355
+     },
+     {
+      "date": "2026-08-29",
+      "variant": "A60",
+      "ret120": -0.2555,
+      "max120": 0.0219,
+      "dN7": 0.0503,
+      "listedSurge": 0.4545
+     },
+     {
+      "date": "2026-08-24",
+      "variant": "A60",
+      "ret120": -0.2608,
+      "max120": 0.0262,
+      "dN7": 0.0357,
+      "listedSurge": 0.4873
+     }
+    ],
+    "ret120Med": 0.0732,
+    "max120Med": 0.4721,
+    "doubleRate": 0.2558,
+    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
+   },
+   "活迹象": [
+    "在售 60 日中位比前段 -20.2%",
+    "在售距 60 日高 -16.8%",
+    "在售 7 日 +26.2%",
+    "价格 7 日 +4.9%，60 日 +43.6%",
+    "求购 7 日 -19.0%（17.0 单）",
+    "阶段：平静"
+   ],
+   "asOf": "2026-12-18",
+   "staleDays": 0,
+   "rank": 55
+  },
+  {
+   "gid": 11173,
+   "name": "双持贝瑞塔 | 1.6精英 (崭新出厂)",
+   "caseName": "反恐精英20周年武器箱",
+   "tier": "small",
+   "price": 5.26,
+   "kinds": [
+    "A"
+   ],
+   "variants": [
+    "A7"
+   ],
+   "variant": "A7",
+   "dN7": 0.25,
+   "dP7": -0.1638,
+   "listedNow": 185,
    "buyNow": 16,
    "listedSurge": -0.5521,
-   "priceChg60": 0.0518,
-   "listedDropFromHigh": -0.5277,
+   "priceChg60": 0.0648,
+   "listedDropFromHigh": -0.5106,
    "concDecline": 0,
-   "buy7Chg": -0.0625,
+   "buy7Chg": -0.125,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "dying",
@@ -4839,22 +4743,22 @@
    "roomGainMed": 1.9218,
    "roomPairs": 1,
    "dying": true,
-   "score": 45.6,
+   "score": 44.23,
    "scoreParts": {
-    "strength": 0.6971,
-    "liquidity": 0.7113,
+    "strength": 0.65,
+    "liquidity": 0.7138,
     "room": 0.9609,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +29.7%（价格 7 日 -22.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +25.0%（价格 7 日 -16.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 22,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A7",
-      "ret120": -0.4047,
+      "ret120": -0.407,
       "max120": -0.0068,
       "dN7": 0.3558,
       "listedSurge": 0.7249
@@ -4862,7 +4766,7 @@
      {
       "date": "2026-08-29",
       "variant": "A60",
-      "ret120": -0.4436,
+      "ret120": -0.4457,
       "max120": -0.0032,
       "dN7": 0,
       "listedSurge": 0.7459
@@ -4870,7 +4774,7 @@
      {
       "date": "2026-08-24",
       "variant": "A60",
-      "ret120": -0.4436,
+      "ret120": -0.4457,
       "max120": 0.0695,
       "dN7": -0.1053,
       "listedSurge": 0.7576
@@ -4883,22 +4787,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 -55.2%",
-    "在售距 60 日高 -52.8%",
-    "在售 7 日 +29.7%",
-    "价格 7 日 -22.4%，60 日 +5.2%",
-    "求购 7 日 -6.3%（15.0 单）",
+    "在售距 60 日高 -51.1%",
+    "在售 7 日 +25.0%",
+    "价格 7 日 -16.4%，60 日 +6.5%",
+    "求购 7 日 -12.5%（14.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 57
+   "rank": 56
   },
   {
-   "gid": 165,
-   "name": "AUG | 贵族 (崭新出厂)",
-   "caseName": "伽玛武器箱",
+   "gid": 8510,
+   "name": "MP7 | 权力之心 (崭新出厂)",
+   "caseName": "地平线武器箱",
    "tier": "mid",
-   "price": 21.9,
+   "price": 61.48,
    "kinds": [
     "A"
    ],
@@ -4906,168 +4810,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2122,
-   "dP7": -0.1538,
-   "listedNow": 337,
-   "buyNow": 19,
-   "listedSurge": -0.1514,
-   "priceChg60": 0.0134,
-   "listedDropFromHigh": -0.2721,
-   "concDecline": 1,
-   "buy7Chg": 0.4615,
+   "dN7": 0.2139,
+   "dP7": -0.0068,
+   "listedNow": 210,
+   "buyNow": 17.5,
+   "listedSurge": -0.2303,
+   "priceChg60": -0.0286,
+   "listedDropFromHigh": -0.1322,
+   "concDecline": 0,
+   "buy7Chg": 0,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "dying",
-   "stockType": "中间型",
+   "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 2.177,
-   "roomPairs": 3,
-   "dying": true,
-   "score": 44.61,
-   "scoreParts": {
-    "strength": 0.6122,
-    "liquidity": 0.7772,
-    "room": 1,
-    "dyingPenalty": 0.6
-   },
-   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +21.2%（价格 7 日 -15.4%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 34,
-    "events": [
-     {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": -0.4366,
-      "max120": 0.016,
-      "dN7": -0.0654,
-      "listedSurge": 0.7007
-     },
-     {
-      "date": "2026-08-24",
-      "variant": "A60",
-      "ret120": -0.4158,
-      "max120": 0.1035,
-      "dN7": -0.0357,
-      "listedSurge": 0.732
-     },
-     {
-      "date": "2026-08-19",
-      "variant": "A60",
-      "ret120": -0.375,
-      "max120": 0.1807,
-      "dN7": -0.0144,
-      "listedSurge": 0.746
-     }
-    ],
-    "ret120Med": -0.0448,
-    "max120Med": 0.3159,
-    "doubleRate": 0.3235,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -15.1%",
-    "在售距 60 日高 -27.2%",
-    "在售 7 日 +21.2%",
-    "价格 7 日 -15.4%，60 日 +1.3%",
-    "求购 7 日 +46.2%（19.0 单）",
-    "阶段：平静"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 58
-  },
-  {
-   "gid": 1887,
-   "name": "P250 | 翼击 (崭新出厂)",
-   "caseName": "暗影武器箱",
-   "tier": "small",
-   "price": 49,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.248,
-   "dP7": 0,
-   "listedNow": 156,
-   "buyNow": 17,
-   "listedSurge": -0.1969,
-   "priceChg60": 0.4763,
-   "listedDropFromHigh": -0.1568,
-   "concDecline": 0,
-   "buy7Chg": 0.0526,
-   "stage": "rallyLate",
-   "stageName": "拉升末期",
-   "deadVerdict": "dying",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 2.2727,
+   "roomGainMed": 2.3492,
    "roomPairs": 2,
    "dying": true,
-   "score": 44.49,
+   "score": 43.88,
    "scoreParts": {
-    "strength": 0.648,
-    "liquidity": 0.7075,
+    "strength": 0.6139,
+    "liquidity": 0.7329,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +24.8%（价格 7 日 0.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +21.4%（价格 7 日 -0.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 43,
+    "n": 28,
     "events": [
      {
       "date": "2026-09-03",
       "variant": "A60",
-      "ret120": -0.2462,
-      "max120": -0.0068,
-      "dN7": 0.1916,
-      "listedSurge": 0.4355
+      "ret120": -0.3293,
+      "max120": -0.026,
+      "dN7": 0,
+      "listedSurge": 0.8415
      },
      {
-      "date": "2026-08-29",
-      "variant": "A60",
-      "ret120": -0.2847,
-      "max120": 0.0219,
-      "dN7": 0.0503,
-      "listedSurge": 0.4545
+      "date": "2026-08-09",
+      "variant": "A7",
+      "ret120": -0.4827,
+      "max120": -0.009,
+      "dN7": 0.2772,
+      "listedSurge": 0.5551
      },
      {
-      "date": "2026-08-24",
+      "date": "2026-08-04",
       "variant": "A60",
-      "ret120": -0.2898,
-      "max120": 0.0262,
-      "dN7": 0.0357,
-      "listedSurge": 0.4873
+      "ret120": -0.572,
+      "max120": -0.0309,
+      "dN7": 0.099,
+      "listedSurge": 0.4106
      }
     ],
-    "ret120Med": 0.0732,
-    "max120Med": 0.4721,
-    "doubleRate": 0.2558,
+    "ret120Med": 0.1502,
+    "max120Med": 0.8431,
+    "doubleRate": 0.4643,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -19.7%",
-    "在售距 60 日高 -15.7%",
-    "在售 7 日 +24.8%",
-    "价格 7 日 0.0%，60 日 +47.6%",
-    "求购 7 日 +5.3%（20.0 单）",
-    "近10日 +31.3%",
-    "阶段：拉升末期"
+    "在售 60 日中位比前段 -23.0%",
+    "在售距 60 日高 -13.2%",
+    "在售 7 日 +21.4%",
+    "价格 7 日 -0.7%，60 日 -2.9%",
+    "求购 7 日 0.0%（23.0 单）",
+    "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 59
+   "rank": 57
   },
   {
    "gid": 1521,
    "name": "MP7 | 森林 DDPAT (崭新出厂)",
    "caseName": "金库危机收藏品",
    "tier": "small",
-   "price": 9.29,
+   "price": 9.21,
    "kinds": [
     "A"
    ],
@@ -5075,15 +4894,15 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.2217,
-   "dP7": 0.0968,
-   "listedNow": 248,
+   "dN7": 0.2113,
+   "dP7": 0.0848,
+   "listedNow": 235,
    "buyNow": 16,
    "listedSurge": -0.0488,
-   "priceChg60": -0.172,
-   "listedDropFromHigh": -0.1706,
-   "concDecline": 0,
-   "buy7Chg": 0,
+   "priceChg60": -0.2632,
+   "listedDropFromHigh": -0.214,
+   "concDecline": 1,
+   "buy7Chg": -0.2,
    "stage": "rallyLate",
    "stageName": "拉升末期",
    "deadVerdict": "dying",
@@ -5092,15 +4911,15 @@
    "roomGainMed": 3.7143,
    "roomPairs": 2,
    "dying": true,
-   "score": 44.18,
+   "score": 43.78,
    "scoreParts": {
-    "strength": 0.6217,
-    "liquidity": 0.7357,
+    "strength": 0.6113,
+    "liquidity": 0.7316,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +22.2%（价格 7 日 +9.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +21.1%（价格 7 日 +8.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
     "n": 19,
     "events": [
@@ -5136,23 +4955,22 @@
    },
    "活迹象": [
     "在售 60 日中位比前段 -4.9%",
-    "在售距 60 日高 -17.1%",
-    "在售 7 日 +22.2%",
-    "价格 7 日 +9.7%，60 日 -17.2%",
-    "求购 7 日 0.0%（18.0 单）",
-    "近10日 +22.2%",
+    "在售距 60 日高 -21.4%",
+    "在售 7 日 +21.1%",
+    "价格 7 日 +8.5%，60 日 -26.3%",
+    "求购 7 日 -20.0%（16.0 单）",
     "阶段：拉升末期"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 60
+   "rank": 58
   },
   {
-   "gid": 11515,
-   "name": "MP5-SD | 茂竹之园 (崭新出厂)",
-   "caseName": "圣马克镇收藏品",
+   "gid": 11516,
+   "name": "MP7 | 七彩斑斓 (崭新出厂)",
+   "caseName": "“裂网大行动”武器箱",
    "tier": "small",
-   "price": 28.2,
+   "price": 76.09,
    "kinds": [
     "A"
    ],
@@ -5160,84 +4978,83 @@
     "A7"
    ],
    "variant": "A7",
-   "dN7": 0.5474,
-   "dP7": 0.0472,
-   "listedNow": 147,
-   "buyNow": 10,
-   "listedSurge": -0.0469,
-   "priceChg60": 0.0613,
-   "listedDropFromHigh": -0.4576,
-   "concDecline": 1,
-   "buy7Chg": -0.25,
+   "dN7": 0.3265,
+   "dP7": -0.0909,
+   "listedNow": 65,
+   "buyNow": 8,
+   "listedSurge": -0.2586,
+   "priceChg60": 0.0284,
+   "listedDropFromHigh": -0.4037,
+   "concDecline": 0,
+   "buy7Chg": 0.375,
    "stage": "calm",
    "stageName": "平静",
    "deadVerdict": "dying",
-   "stockType": "中间型",
+   "stockType": "倒货型",
    "distribute": "low",
-   "roomGainMed": 0.9457,
-   "roomPairs": 1,
+   "roomGainMed": 4.888,
+   "roomPairs": 0,
    "dying": true,
-   "score": 42.61,
+   "score": 43.74,
    "scoreParts": {
-    "strength": 0.9474,
-    "liquidity": 0.6469,
-    "room": 0.4729,
+    "strength": 0.7265,
+    "liquidity": 0.5629,
+    "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +54.7%（价格 7 日 +4.7%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
+   "why": "在售 7 日 +32.7%（价格 7 日 -9.1%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
    "history": {
-    "n": 39,
+    "n": 18,
     "events": [
      {
-      "date": "2026-08-14",
+      "date": "2026-08-15",
       "variant": "A7",
-      "ret120": -0.3567,
-      "max120": 0.0368,
-      "dN7": 0.3706,
-      "listedSurge": -0.2881
+      "ret120": -0.4998,
+      "max120": 0.0435,
+      "dN7": 0.4189,
+      "listedSurge": -0.0937
      },
      {
-      "date": "2026-07-30",
+      "date": "2026-07-31",
       "variant": "A7",
-      "ret120": -0.5917,
-      "max120": -0.0468,
-      "dN7": 0.2098,
-      "listedSurge": 0.038
+      "ret120": -0.6734,
+      "max120": -0.0112,
+      "dN7": 0.303,
+      "listedSurge": -0.1121
      },
      {
-      "date": "2026-05-16",
-      "variant": "A7",
-      "ret120": -0.329,
-      "max120": -0.0175,
-      "dN7": 0.9375,
-      "listedSurge": 0.0133
+      "date": "2026-06-26",
+      "variant": "A60",
+      "ret120": -0.6383,
+      "max120": 0.3524,
+      "dN7": 0.0435,
+      "listedSurge": 0.5918
      }
     ],
-    "ret120Med": -0.0059,
-    "max120Med": 0.2803,
-    "doubleRate": 0.0769,
+    "ret120Med": -0.599,
+    "max120Med": 0.248,
+    "doubleRate": 0.2222,
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 -4.7%",
-    "在售距 60 日高 -45.8%",
-    "在售 7 日 +54.7%",
-    "价格 7 日 +4.7%，60 日 +6.1%",
-    "求购 7 日 -25.0%（9.0 单）",
-    "近30日在售较峰后 −21.4%",
+    "在售 60 日中位比前段 -25.9%",
+    "在售距 60 日高 -40.4%",
+    "在售 7 日 +32.7%",
+    "价格 7 日 -9.1%，60 日 +2.8%",
+    "求购 7 日 +37.5%（11.0 单）",
     "阶段：平静"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 61
+   "rank": 59
   },
   {
    "gid": 18150,
    "name": "新星 | 幽灵迷彩 (崭新出厂)",
    "caseName": "电竞 2013 冬季武器箱",
    "tier": "micro",
-   "price": 12.12,
+   "price": 12.1,
    "kinds": [
     "A"
    ],
@@ -5245,15 +5062,15 @@
     "A60"
    ],
    "variant": "A60",
-   "dN7": 0.0339,
-   "dP7": -0.1243,
-   "listedNow": 61,
+   "dN7": 0.0333,
+   "dP7": -0.1181,
+   "listedNow": 62,
    "buyNow": 6,
-   "listedSurge": 0.2604,
-   "priceChg60": -0.4707,
-   "listedDropFromHigh": -0.1528,
-   "concDecline": 1,
-   "buy7Chg": -0.5,
+   "listedSurge": 0.2449,
+   "priceChg60": -0.4641,
+   "listedDropFromHigh": -0.1389,
+   "concDecline": 0,
+   "buy7Chg": -0.4286,
    "stage": "decline",
    "stageName": "回落",
    "deadVerdict": "dying",
@@ -5262,15 +5079,15 @@
    "roomGainMed": 2.6452,
    "roomPairs": 0,
    "dying": true,
-   "score": 41.14,
+   "score": 40.73,
    "scoreParts": {
-    "strength": 0.6604,
-    "liquidity": 0.5295,
+    "strength": 0.6449,
+    "liquidity": 0.5307,
     "room": 1,
     "dyingPenalty": 0.6
    },
    "verdict": "在售 60 日建仓 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 60 日中位比前 60 日 +26.0%（价格 60 日 -47.1%，在售距 60 日高 -15.3%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.7pp，p=0.005）",
+   "why": "在售 60 日中位比前 60 日 +24.5%（价格 60 日 -46.4%，在售距 60 日高 -13.9%） → 挂单接货形态（A60 口径（60 日中位）），历史同类之后 120 日翻倍率 22.6% vs 对照 21.6%（DiD60 +5.6pp，p=0.005；DiD120 +10.6pp，p=0.005）",
    "history": {
     "n": 0,
     "events": [],
@@ -5280,216 +5097,48 @@
     "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
    },
    "活迹象": [
-    "在售 60 日中位比前段 +26.0%",
-    "在售距 60 日高 -15.3%",
-    "在售 7 日 +3.4%",
-    "价格 7 日 -12.4%，60 日 -47.1%",
-    "求购 7 日 -50.0%（4.0 单）",
+    "在售 60 日中位比前段 +24.5%",
+    "在售距 60 日高 -13.9%",
+    "在售 7 日 +3.3%",
+    "价格 7 日 -11.8%，60 日 -46.4%",
+    "求购 7 日 -42.9%（4.0 单）",
     "阶段：回落"
    ],
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "staleDays": 0,
-   "rank": 62
-  },
-  {
-   "gid": 8499,
-   "name": "G3SG1 | 公海 (崭新出厂)",
-   "caseName": "地平线武器箱",
-   "tier": "small",
-   "price": 43.47,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.241,
-   "dP7": -0.0603,
-   "listedNow": 103,
-   "buyNow": 8,
-   "listedSurge": 0.034,
-   "priceChg60": -0.2226,
-   "listedDropFromHigh": -0.2016,
-   "concDecline": 2,
-   "buy7Chg": 0,
-   "stage": "accumulate",
-   "stageName": "吸筹",
-   "deadVerdict": "dying",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 1.8033,
-   "roomPairs": 2,
-   "dying": true,
-   "score": 41.01,
-   "scoreParts": {
-    "strength": 0.641,
-    "liquidity": 0.5974,
-    "room": 0.9017,
-    "dyingPenalty": 0.6
-   },
-   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +24.1%（价格 7 日 -6.0%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 54,
-    "events": [
-     {
-      "date": "2026-09-03",
-      "variant": "A60",
-      "ret120": -0.2917,
-      "max120": 0.1154,
-      "dN7": -0.068,
-      "listedSurge": 0.2625
-     },
-     {
-      "date": "2026-07-25",
-      "variant": "A7",
-      "ret120": -0.3173,
-      "max120": 0.0389,
-      "dN7": 0.2933,
-      "listedSurge": -0.3413
-     },
-     {
-      "date": "2026-07-20",
-      "variant": "A7",
-      "ret120": -0.3391,
-      "max120": -0.0108,
-      "dN7": 0.2576,
-      "listedSurge": -0.315
-     }
-    ],
-    "ret120Med": 0.0792,
-    "max120Med": 0.3333,
-    "doubleRate": 0.0926,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 +3.4%",
-    "在售距 60 日高 -20.2%",
-    "在售 7 日 +24.1%（连续下降 2 天）",
-    "价格 7 日 -6.0%，60 日 -22.3%",
-    "求购 7 日 0.0%（8.0 单）",
-    "阶段：吸筹"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 63
-  },
-  {
-   "gid": 13606,
-   "name": "P250 | 潜藏者 (崭新出厂)",
-   "caseName": "2021 炙热沙城 II 收藏品",
-   "tier": "small",
-   "price": 46.3,
-   "kinds": [
-    "A"
-   ],
-   "variants": [
-    "A7"
-   ],
-   "variant": "A7",
-   "dN7": 0.3065,
-   "dP7": -0.0149,
-   "listedNow": 81,
-   "buyNow": 7.5,
-   "listedSurge": -0.0738,
-   "priceChg60": -0.2592,
-   "listedDropFromHigh": -0.0471,
-   "concDecline": 0,
-   "buy7Chg": 0.6,
-   "stage": "distribute",
-   "stageName": "派发",
-   "deadVerdict": "dying",
-   "stockType": "中间型",
-   "distribute": "low",
-   "roomGainMed": 0.8289,
-   "roomPairs": 2,
-   "dying": true,
-   "score": 34.84,
-   "scoreParts": {
-    "strength": 0.7065,
-    "liquidity": 0.5729,
-    "room": 0.4145,
-    "dyingPenalty": 0.6
-   },
-   "verdict": "在售 7 日激增 · 价格未涨（供给端 dying，已降权）",
-   "why": "在售 7 日 +30.6%（价格 7 日 -1.5%） → 挂单接货形态（A7 口径（7 日激增 ≥+20%）），历史同类之后 120 日翻倍率 23.3% vs 对照 8.1%（DiD60 +5.3pp，p=0.005；DiD120 +6.2pp，p=0.0398）",
-   "history": {
-    "n": 25,
-    "events": [
-     {
-      "date": "2026-08-24",
-      "variant": "A7",
-      "ret120": -0.3069,
-      "max120": 0.1961,
-      "dN7": 0.2632,
-      "listedSurge": 0.4157
-     },
-     {
-      "date": "2026-08-14",
-      "variant": "A60+A7",
-      "ret120": -0.2303,
-      "max120": 0.3124,
-      "dN7": 0.5273,
-      "listedSurge": 0.5366
-     },
-     {
-      "date": "2026-08-04",
-      "variant": "A60+A7",
-      "ret120": -0.1737,
-      "max120": 0.4117,
-      "dN7": 0.3091,
-      "listedSurge": 0.7083
-     }
-    ],
-    "ret120Med": 0.0111,
-    "max120Med": 0.4913,
-    "doubleRate": 0,
-    "note": "该品自己历史上命中同一口径、且之后满 120 日的例子（每 5 个自然日采一个观察点，最多列 3 条）"
-   },
-   "活迹象": [
-    "在售 60 日中位比前段 -7.4%",
-    "在售距 60 日高 -4.7%",
-    "在售 7 日 +30.6%",
-    "价格 7 日 -1.5%，60 日 -25.9%",
-    "求购 7 日 +60.0%（8.0 单）",
-    "阶段：派发"
-   ],
-   "asOf": "2026-12-17",
-   "staleDays": 0,
-   "rank": 64
+   "rank": 60
   }
  ],
  "counts": {
-  "total": 64,
+  "total": 60,
   "byKind": {
-   "A": 64
+   "A": 60
   },
   "byTier": {
-   "large": 8,
-   "small": 24,
+   "large": 10,
    "mid": 23,
-   "huge": 4,
-   "micro": 5
+   "micro": 8,
+   "small": 14,
+   "huge": 5
   },
   "byVariant": {
    "A60": 12,
-   "A7": 52,
+   "A7": 48,
    "A60+A7": 0
   },
   "pool": 1073,
   "series": 1073,
-  "dyingKept": 22,
+  "dyingKept": 23,
   "firedButExcluded": {
-   "B": 3,
-   "C": 37
+   "B": 2,
+   "C": 42
   },
   "filtered": {
    "dead": 2,
    "distributeHigh": 0,
-   "distributeMid": 3,
-   "illiquid": 393,
-   "noSignal": 611,
+   "distributeMid": 2,
+   "illiquid": 391,
+   "noSignal": 618,
    "noFeature": 0
   },
   "overlapWithExistingA": {
