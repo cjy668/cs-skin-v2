@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798201381831,
- "atText": "2026/12/25 20:23:01",
+ "at": 1798211908908,
+ "atText": "2026/12/25 23:18:28",
  "script": "verify_bars_daily.cjs",
  "purpose": "任务④：每天和 csqaq 官方核对一次自建日线，差异 >5% 记入 conflict 并报警（只报不改）；★ 2026-11-17 起 intraday_agg / rt_snapshot 两口径分开统计，主指标只算可比点",
  "caliber": {
@@ -497,16 +497,16 @@
    ]
   },
   "b": {
-   "n": 88,
+   "n": 90,
    "gids": 30,
    "exact": 3,
-   "exactPct": 3.4091,
-   "medianPct": 20,
+   "exactPct": 3.3333,
+   "medianPct": 20.7547,
    "p75Pct": 33.3333,
-   "p90Pct": 41.1765,
+   "p90Pct": 44,
    "p99Pct": 75,
    "maxPct": 75,
-   "over5Pct": 87.5,
+   "over5Pct": 87.7778,
    "conflictGidCount": 29,
    "conflictShare": 96.6667,
    "conflictGids": [
@@ -551,19 +551,19 @@
     },
     {
      "day": "2026-12-23",
-     "n": 29,
+     "n": 30,
      "exact": 0,
-     "conflict": 25,
-     "medianPct": 20,
+     "conflict": 26,
+     "medianPct": 20.7547,
      "maxPct": 75
     },
     {
      "day": "2026-12-24",
-     "n": 29,
+     "n": 30,
      "exact": 1,
-     "conflict": 25,
-     "medianPct": 19.4444,
-     "maxPct": 44
+     "conflict": 26,
+     "medianPct": 25,
+     "maxPct": 56.5217
     }
    ]
   },
@@ -1343,16 +1343,16 @@
    },
    "rt_snapshot": {
     "raw": {
-     "n": 88,
+     "n": 90,
      "gids": 30,
      "exact": 3,
-     "exactPct": 3.4091,
-     "medianPct": 20,
+     "exactPct": 3.3333,
+     "medianPct": 20.7547,
      "p75Pct": 33.3333,
-     "p90Pct": 41.1765,
+     "p90Pct": 44,
      "p99Pct": 75,
      "maxPct": 75,
-     "over5Pct": 87.5,
+     "over5Pct": 87.7778,
      "conflictGidCount": 29,
      "conflictShare": 96.6667,
      "conflictGids": [
@@ -1397,33 +1397,33 @@
       },
       {
        "day": "2026-12-23",
-       "n": 29,
+       "n": 30,
        "exact": 0,
-       "conflict": 25,
-       "medianPct": 20,
+       "conflict": 26,
+       "medianPct": 20.7547,
        "maxPct": 75
       },
       {
        "day": "2026-12-24",
-       "n": 29,
+       "n": 30,
        "exact": 1,
-       "conflict": 25,
-       "medianPct": 19.4444,
-       "maxPct": 44
+       "conflict": 26,
+       "medianPct": 25,
+       "maxPct": 56.5217
       }
      ]
     },
     "comparable": {
-     "n": 87,
+     "n": 89,
      "gids": 30,
      "exact": 3,
-     "exactPct": 3.4483,
-     "medianPct": 20,
+     "exactPct": 3.3708,
+     "medianPct": 20.7547,
      "p75Pct": 33.3333,
-     "p90Pct": 41.1765,
+     "p90Pct": 44,
      "p99Pct": 75,
      "maxPct": 75,
-     "over5Pct": 88.5057,
+     "over5Pct": 88.764,
      "conflictGidCount": 29,
      "conflictShare": 96.6667,
      "conflictGids": [
@@ -1468,19 +1468,19 @@
       },
       {
        "day": "2026-12-23",
-       "n": 29,
+       "n": 30,
        "exact": 0,
-       "conflict": 25,
-       "medianPct": 20,
+       "conflict": 26,
+       "medianPct": 20.7547,
        "maxPct": 75
       },
       {
        "day": "2026-12-24",
-       "n": 28,
+       "n": 29,
        "exact": 1,
-       "conflict": 25,
+       "conflict": 26,
        "medianPct": 25,
-       "maxPct": 44
+       "maxPct": 56.5217
       }
      ]
     }
