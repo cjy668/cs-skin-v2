@@ -3,8 +3,8 @@
  "thresholdPct": 5,
  "sections": {
   "daily_verify": {
-   "at": 1798201381876,
-   "atText": "2026/12/25 20:23:01",
+   "at": 1798211908930,
+   "atText": "2026/12/25 23:18:28",
    "level": "warn",
    "caliber": "p × intraday_agg × 可比点（≥20:00）",
    "eveningHour": 20,
@@ -721,8 +721,8 @@
    "note": "⚠️ 自建日线与 csqaq 官方有 6 个品差异 >5%（主口径（p × intraday_agg × 可比点）：376 个 (gid×日)、130 个 gid 可比，完全相等 63.5638%，中位 0%，>5% 的品 6/130 个（4.6154%）），请确认口径；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：4587 个 (gid×日)、1533 个 gid，中位 0.1093%，>5% 的品 286/1533 个（18.6562%）；其中同日 ≥20:00 的可比子集 3766 个、>5% 的品 112；不可比点 844 个（sample_before_20h=752、sample_not_same_day=92）已单列"
   },
   "merge_junction": {
-   "at": 1798201374383,
-   "atText": "2026/12/25 20:22:54",
+   "at": 1798211902182,
+   "atText": "2026/12/25 23:18:22",
    "level": "bad",
    "officialLatestLabel": "2026-12-23",
    "officialLatestTrueDay": "2026-12-24",
@@ -975,8 +975,8 @@
    "note": "⚠️ 交界处差异超过 5%（p 中位 0%，>5% 占 0.6692%），请确认口径"
   },
   "intraday_calibration": {
-   "at": 1798201352453,
-   "atText": "2026/12/25 20:22:32",
+   "at": 1798211881850,
+   "atText": "2026/12/25 23:18:01",
    "level": "bad",
    "compared": 10609,
    "gids": 229,
@@ -1154,22 +1154,22 @@
    "note": "⚠️ 分时聚合与官方日线中位差异 0%，超过 5% 门槛，请人工确认口径后再用"
   },
   "rt_snapshot_vs_intraday": {
-   "at": 1798201374765,
-   "atText": "2026/12/25 20:22:54",
-   "level": "ok",
+   "at": 1798211902475,
+   "atText": "2026/12/25 23:18:22",
+   "level": "warn",
    "compared": 118,
    "medianPct": 0,
-   "p90Pct": 1.5965,
-   "maxPct": 8.6957,
-   "over5PctShare": 2.5424,
-   "conflictGidCount": 3,
+   "p90Pct": 2.4024,
+   "maxPct": 12.963,
+   "over5PctShare": 3.3898,
+   "conflictGidCount": 4,
    "conflictGids": [],
    "note": "同一天实时快照 vs 分时聚合（两边都是自建，用于判断快照时刻是否偏早/偏晚）"
   }
  },
  "level": "bad",
- "at": 1798201381876,
- "atText": "2026/12/25 20:23:01",
+ "at": 1798211908930,
+ "atText": "2026/12/25 23:18:28",
  "conflictGids": [
   {
    "gid": 11,
