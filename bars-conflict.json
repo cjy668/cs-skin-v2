@@ -3,29 +3,29 @@
  "thresholdPct": 5,
  "sections": {
   "daily_verify": {
-   "at": 1798118898265,
-   "atText": "2026/12/24 21:28:18",
+   "at": 1798163288690,
+   "atText": "2026/12/25 09:48:08",
    "level": "ok",
    "caliber": "p × intraday_agg × 可比点（≥20:00）",
    "eveningHour": 20,
-   "compared": 380,
-   "gids": 130,
+   "compared": 383,
+   "gids": 131,
    "medianPct": 0,
-   "p90Pct": 0.6349,
+   "p90Pct": 0.5805,
    "maxPct": 7.1171,
-   "over5PctShare": 0.7895,
+   "over5PctShare": 0.7833,
    "conflictGidCount": 3,
-   "conflictShare": 2.3077,
+   "conflictShare": 2.2901,
    "conflictGids": [
     14733,
     20354,
     20517
    ],
    "snapshotLevel": "warn",
-   "snapshotCompared": 3291,
+   "snapshotCompared": 3408,
    "snapshotMedianPct": 0,
-   "snapshotConflictGidCount": 56,
-   "snapshotConflictShare": 3.653,
+   "snapshotConflictGidCount": 60,
+   "snapshotConflictShare": 3.9164,
    "snapshotConflictGids": [
     185,
     214,
@@ -50,6 +50,8 @@
     8194,
     8520,
     9540,
+    9552,
+    9600,
     10353,
     10359,
     10364,
@@ -66,6 +68,7 @@
     13488,
     13720,
     14378,
+    15494,
     16338,
     16339,
     16361,
@@ -80,6 +83,7 @@
     19355,
     19554,
     20410,
+    20420,
     20466,
     21728,
     25090
@@ -206,6 +210,16 @@
      "diffPct": 20.4893,
      "src": "rt_snapshot",
      "atText": "2026/12/21 23:18:07"
+    },
+    {
+     "gid": 15494,
+     "trueDay": "2026-12-23",
+     "officialLabel": "2026-12-22",
+     "ours": 3.81,
+     "official": 4.79,
+     "diffPct": 20.4593,
+     "src": "rt_snapshot",
+     "atText": "2026/12/23 22:54:03"
     },
     {
      "gid": 6398,
@@ -376,16 +390,6 @@
      "diffPct": 9.6,
      "src": "rt_snapshot",
      "atText": "2026/12/21 22:38:58"
-    },
-    {
-     "gid": 10364,
-     "trueDay": "2026-12-21",
-     "officialLabel": "2026-12-20",
-     "ours": 39.99,
-     "official": 44.2,
-     "diffPct": 9.5249,
-     "src": "rt_snapshot",
-     "atText": "2026/12/21 23:18:07"
     }
    ],
    "window": [
@@ -393,21 +397,21 @@
     "2026-12-22",
     "2026-12-23"
    ],
-   "note": "主口径（p × intraday_agg × 可比点）：380 个 (gid×日)、130 个 gid 可比，完全相等 78.9474%，中位 0%，>5% 的品 3/130 个（2.3077%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：3291 个 (gid×日)、1533 个 gid，中位 0%，>5% 的品 56/1533 个（3.653%）；其中同日 ≥20:00 的可比子集 3288 个、>5% 的品 55；不可比点 13 个（sample_before_20h=13）已单列"
+   "note": "主口径（p × intraday_agg × 可比点）：383 个 (gid×日)、131 个 gid 可比，完全相等 79.1123%，中位 0%，>5% 的品 3/131 个（2.2901%） → 口径一致；另报 rt_snapshot 口径（采样时刻与官方收盘不同，不计入主指标）：3408 个 (gid×日)、1532 个 gid，中位 0%，>5% 的品 60/1532 个（3.9164%）；其中同日 ≥20:00 的可比子集 3405 个、>5% 的品 59；不可比点 13 个（sample_before_20h=13）已单列"
   },
   "merge_junction": {
-   "at": 1798118893357,
-   "atText": "2026/12/24 21:28:13",
+   "at": 1798163283240,
+   "atText": "2026/12/25 09:48:03",
    "level": "bad",
    "officialLatestLabel": "2026-12-22",
    "officialLatestTrueDay": "2026-12-23",
    "overlapDays": 72,
-   "appendedDays": 1,
-   "compared": 10466,
+   "appendedDays": 2,
+   "compared": 10472,
    "medianPct": 0,
-   "p90Pct": 0.1842,
+   "p90Pct": 0.1832,
    "maxPct": 50,
-   "over5PctShare": 0.6019,
+   "over5PctShare": 0.6016,
    "conflictGidCount": 50,
    "conflictShare": 21.9298,
    "conflictGids": [
@@ -644,18 +648,18 @@
      "diffPct": 16.8803
     }
    ],
-   "note": "⚠️ 交界处差异超过 5%（p 中位 0%，>5% 占 0.6019%），请确认口径"
+   "note": "⚠️ 交界处差异超过 5%（p 中位 0%，>5% 占 0.6016%），请确认口径"
   },
   "intraday_calibration": {
-   "at": 1798118878760,
-   "atText": "2026/12/24 21:27:58",
+   "at": 1798163268277,
+   "atText": "2026/12/25 09:47:48",
    "level": "bad",
-   "compared": 10466,
+   "compared": 10472,
    "gids": 228,
    "medianPct": 0,
    "maxPct": 50,
-   "p90Pct": 0.1842,
-   "over5PctShare": 0.6019,
+   "p90Pct": 0.1832,
+   "over5PctShare": 0.6016,
    "conflictGidCount": 50,
    "conflictShare": 21.9298,
    "conflictGids": [
@@ -823,22 +827,22 @@
    "note": "⚠️ 分时聚合与官方日线中位差异 0%，超过 5% 门槛，请人工确认口径后再用"
   },
   "rt_snapshot_vs_intraday": {
-   "at": 1798118893591,
-   "atText": "2026/12/24 21:28:13",
+   "at": 1798163283501,
+   "atText": "2026/12/25 09:48:03",
    "level": "bad",
-   "compared": 121,
+   "compared": 103,
    "medianPct": 0,
-   "p90Pct": 5.9499,
-   "maxPct": 27.5862,
-   "over5PctShare": 11.5702,
-   "conflictGidCount": 14,
+   "p90Pct": 7.2012,
+   "maxPct": 31.1538,
+   "over5PctShare": 16.5049,
+   "conflictGidCount": 17,
    "conflictGids": [],
    "note": "同一天实时快照 vs 分时聚合（两边都是自建，用于判断快照时刻是否偏早/偏晚）"
   }
  },
  "level": "bad",
- "at": 1798118898266,
- "atText": "2026/12/24 21:28:18",
+ "at": 1798163288690,
+ "atText": "2026/12/25 09:48:08",
  "conflictGids": [
   {
    "gid": 11,
