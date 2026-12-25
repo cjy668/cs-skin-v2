@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-25T06:27:07.757Z",
+ "at": "2026-12-25T09:27:20.022Z",
  "atText": "2026-12-25",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -87,22 +87,22 @@
  "counts": {
   "pool": 1073,
   "series": 1073,
-  "obs": 245296,
-  "liquidObs": 128246,
+  "obs": 245431,
+  "liquidObs": 128247,
   "currentItems": 6,
-  "currentLiquid": 680,
+  "currentLiquid": 681,
   "excludedFired": 39,
   "A": 6,
   "B": 0,
   "C": 0
  },
  "baseline": {
-  "nObs": 113659,
+  "nObs": 113669,
   "doubleRate": 0.2104,
   "fwd120Gain": {
    "p25": 0.0884,
    "p50": 0.2773,
-   "p75": 0.7986
+   "p75": 0.7985
   },
   "note": "全池所有抽样观察点（不含匹配、不看信号）= 「随便挑一天」的对照"
  },
@@ -113,18 +113,18 @@
    "passNegative": false,
    "direction": "positive",
    "did": 0.0913,
-   "didMed": 0.0814,
+   "didMed": 0.0813,
    "didRate": 0.0372,
    "p": 0.005,
    "nTreatedCells": 3298,
    "nControlCells": 4191,
    "nStrata": 224,
-   "treatedDoubleRate": 0.2251,
+   "treatedDoubleRate": 0.2252,
    "controlDoubleRate": 0.2165,
    "treatedRet120": {
     "p25": -0.3125,
     "p50": 0.0184,
-    "p75": 0.3415
+    "p75": 0.3419
    },
    "fwd120Gain": {
     "p25": 0.1034,
@@ -162,8 +162,8 @@
    "pass": false,
    "passNegative": false,
    "direction": "positive",
-   "did": 0.0155,
-   "didMed": 0.0104,
+   "did": 0.0154,
+   "didMed": 0.0103,
    "didRate": 0.0049,
    "p": 0.3085,
    "nTreatedCells": 4289,
@@ -190,7 +190,7 @@
    "did": -0.0274,
    "didMed": -0.0579,
    "didRate": 0.0021,
-   "p": 0.1095,
+   "p": 0.1045,
    "nTreatedCells": 2950,
    "nControlCells": 4610,
    "nStrata": 233,
@@ -198,7 +198,7 @@
    "controlDoubleRate": 0.2428,
    "treatedRet120": {
     "p25": -0.1904,
-    "p50": -0.0049,
+    "p50": -0.0048,
     "p75": 0.2078
    },
    "fwd120Gain": {
@@ -262,8 +262,8 @@
    "pass": false,
    "passNegative": false,
    "direction": "negative",
-   "did": -0.0389,
-   "didMed": -0.0545,
+   "did": -0.0388,
+   "didMed": -0.0546,
    "didRate": 0.0022,
    "p": 0.0597,
    "nTreatedCells": 1059,
@@ -273,12 +273,12 @@
    "controlDoubleRate": 0.2185,
    "treatedRet120": {
     "p25": -0.1874,
-    "p50": 0.0025,
+    "p50": 0.0029,
     "p75": 0.2317
    },
    "fwd120Gain": {
     "p25": 0.0574,
-    "p50": 0.1919,
+    "p50": 0.192,
     "p75": 0.5108
    }
   },
@@ -287,7 +287,7 @@
    "pass": false,
    "passNegative": true,
    "direction": "negative",
-   "did": -0.0856,
+   "did": -0.0857,
    "didMed": -0.0706,
    "didRate": -0.0132,
    "p": 0.005,
@@ -314,7 +314,7 @@
    "value": 0.1,
    "kind": "A",
    "nTreatedCells": 4342,
-   "did": 0.0785,
+   "did": 0.0784,
    "p": 0.005,
    "didRate": 0.0251,
    "treatedDoubleRate": 0.2072,
@@ -330,7 +330,7 @@
    "did": 0.0834,
    "p": 0.005,
    "didRate": 0.0283,
-   "treatedDoubleRate": 0.2147,
+   "treatedDoubleRate": 0.2148,
    "controlDoubleRate": 0.2249,
    "pass": true,
    "passNegative": false
@@ -343,7 +343,7 @@
    "did": 0.0913,
    "p": 0.005,
    "didRate": 0.0372,
-   "treatedDoubleRate": 0.2251,
+   "treatedDoubleRate": 0.2252,
    "controlDoubleRate": 0.2165,
    "pass": true,
    "passNegative": false
@@ -366,7 +366,7 @@
    "value": -0.4,
    "kind": "A",
    "nTreatedCells": 3671,
-   "did": 0.1101,
+   "did": 0.11,
    "p": 0.005,
    "didRate": 0.0395,
    "treatedDoubleRate": 0.2395,
@@ -395,7 +395,7 @@
    "did": 0.0913,
    "p": 0.005,
    "didRate": 0.0372,
-   "treatedDoubleRate": 0.2251,
+   "treatedDoubleRate": 0.2252,
    "controlDoubleRate": 0.2165,
    "pass": true,
    "passNegative": false
@@ -405,7 +405,7 @@
    "value": 0.1,
    "kind": "A2",
    "nTreatedCells": 5427,
-   "did": 0.0583,
+   "did": 0.0582,
    "p": 0.01,
    "didRate": 0.0083,
    "treatedDoubleRate": 0.2054,
@@ -431,7 +431,7 @@
    "value": 0.3,
    "kind": "A2",
    "nTreatedCells": 4456,
-   "did": 0.045,
+   "did": 0.0449,
    "p": 0.005,
    "didRate": 0.0174,
    "treatedDoubleRate": 0.2159,
@@ -448,7 +448,7 @@
    "p": 0.8507,
    "didRate": 0.0049,
    "treatedDoubleRate": 0.2082,
-   "controlDoubleRate": 0.2233,
+   "controlDoubleRate": 0.2234,
    "pass": false,
    "passNegative": false
   },
@@ -458,7 +458,7 @@
    "kind": "B",
    "nTreatedCells": 4384,
    "did": -0.0123,
-   "p": 0.5174,
+   "p": 0.5124,
    "didRate": 0.0045,
    "treatedDoubleRate": 0.1892,
    "controlDoubleRate": 0.24,
@@ -471,7 +471,7 @@
    "kind": "B",
    "nTreatedCells": 2950,
    "did": -0.0274,
-   "p": 0.1095,
+   "p": 0.1045,
    "didRate": 0.0021,
    "treatedDoubleRate": 0.1504,
    "controlDoubleRate": 0.2428,
@@ -496,7 +496,7 @@
    "value": 0.2,
    "kind": "B3",
    "nTreatedCells": 2461,
-   "did": -0.1122,
+   "did": -0.1123,
    "p": 0.005,
    "didRate": -0.0466,
    "treatedDoubleRate": 0.0934,
@@ -1148,7 +1148,7 @@
    "listedDropFromHigh": -0.08,
    "buySurge": 0.2353,
    "buyLevel": 21,
-   "buyPctile": 0.1212,
+   "buyPctile": 0.1215,
    "price": 31.99,
    "listed": 345,
    "inTierBuyP90": false,
@@ -1159,7 +1159,7 @@
     "同期价格 +9.6%（没涨）",
     "在售距 60 日高 -8.0%",
     "求购 30 日中位比前段 +23.5%（21.0 单 vs 前段 17.0 单）",
-    "同 tier 求购 p90 = 156.0 单"
+    "同 tier 求购 p90 = 155.5 单"
    ],
    "staleDays": 0,
    "asOf": "2026-12-23"
@@ -1208,7 +1208,7 @@
    "listedDropFromHigh": -0.2429,
    "buySurge": 0.1667,
    "buyLevel": 7,
-   "buyPctile": 0.0404,
+   "buyPctile": 0.0405,
    "price": 28.21,
    "listed": 53,
    "inTierBuyP90": false,
@@ -1219,7 +1219,7 @@
     "同期价格 -39.7%（没涨）",
     "在售距 60 日高 -24.3%",
     "求购 30 日中位比前段 +16.7%（7.0 单 vs 前段 6.0 单）",
-    "同 tier 求购 p90 = 156.0 单"
+    "同 tier 求购 p90 = 155.5 单"
    ],
    "staleDays": 0,
    "asOf": "2026-12-23"
@@ -1238,7 +1238,7 @@
    "listedDropFromHigh": -0.1538,
    "buySurge": 0.8,
    "buyLevel": 9,
-   "buyPctile": 0.0261,
+   "buyPctile": 0.0262,
    "price": 6.45,
    "listed": 77,
    "inTierBuyP90": false,
@@ -1249,7 +1249,7 @@
     "同期价格 -33.5%（没涨）",
     "在售距 60 日高 -15.4%",
     "求购 30 日中位比前段 +80.0%（9.0 单 vs 前段 5.0 单）",
-    "同 tier 求购 p90 = 310.5 单"
+    "同 tier 求购 p90 = 308.7 单"
    ],
    "staleDays": 0,
    "asOf": "2026-12-23"
