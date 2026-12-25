@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798129506128,
- "atText": "2026/12/25 00:25:06",
+ "at": 1798164211990,
+ "atText": "2026/12/25 10:03:31",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -126,10 +126,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
-  "latestTrueDay": "2026-12-24",
-  "latestLabel": "2026-12-23",
+  "latestTrueDay": "2026-12-25",
+  "latestLabel": "2026-12-24",
   "coverByDay": {
    "2026-10-13": {
     "p": 119,
@@ -528,61 +529,71 @@
     "bp": 0
    },
    "2026-12-18": {
-    "p": 138,
-    "n": 138,
+    "p": 139,
+    "n": 139,
     "b": 0,
     "bp": 0
    },
    "2026-12-19": {
-    "p": 133,
-    "n": 133,
+    "p": 134,
+    "n": 134,
     "b": 0,
     "bp": 0
    },
    "2026-12-20": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-21": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-22": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-23": {
-    "p": 125,
-    "n": 125,
+    "p": 126,
+    "n": 126,
     "b": 0,
     "bp": 0
    },
    "2026-12-24": {
-    "p": 121,
-    "n": 121,
+    "p": 122,
+    "n": 122,
+    "b": 0,
+    "bp": 0
+   },
+   "2026-12-25": {
+    "p": 103,
+    "n": 103,
     "b": 0,
     "bp": 0
    }
   },
-  "latestDayGids": 121,
+  "latestDayGids": 103,
   "latestPartial": false,
   "byKey": {
-   "p": 10587,
-   "n": 10211,
+   "p": 10697,
+   "n": 10321,
    "b": 96,
    "bp": 96
   },
-  "points": 10683,
+  "points": 10793,
   "appendedDays": [
    {
     "trueDay": "2026-12-24",
     "label": "2026-12-23"
+   },
+   {
+    "trueDay": "2026-12-25",
+    "label": "2026-12-24"
    }
   ],
   "snapshotDays": [
@@ -648,15 +659,16 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "snapshotByKey": {
-   "p": 134547,
+   "p": 136657,
    "n": 0,
-   "b": 2108,
-   "bp": 2108
+   "b": 2142,
+   "bp": 2142
   },
-  "snapshotPoints": 134547,
+  "snapshotPoints": 136657,
   "buyLive": {
    "atText": "2026/10/21 00:09:26",
    "b": 34,
@@ -738,10 +750,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
-  "latestTrueDay": "2026-12-24",
-  "latestDayGids": 121,
+  "latestTrueDay": "2026-12-25",
+  "latestDayGids": 103,
   "latestPartial": false,
   "coverByDay": {
    "2026-10-13": {
@@ -1141,55 +1154,61 @@
     "bp": 0
    },
    "2026-12-18": {
-    "p": 138,
-    "n": 138,
+    "p": 139,
+    "n": 139,
     "b": 0,
     "bp": 0
    },
    "2026-12-19": {
-    "p": 133,
-    "n": 133,
+    "p": 134,
+    "n": 134,
     "b": 0,
     "bp": 0
    },
    "2026-12-20": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-21": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-22": {
-    "p": 130,
-    "n": 130,
+    "p": 131,
+    "n": 131,
     "b": 0,
     "bp": 0
    },
    "2026-12-23": {
-    "p": 125,
-    "n": 125,
+    "p": 126,
+    "n": 126,
     "b": 0,
     "bp": 0
    },
    "2026-12-24": {
-    "p": 121,
-    "n": 121,
+    "p": 122,
+    "n": 122,
+    "b": 0,
+    "bp": 0
+   },
+   "2026-12-25": {
+    "p": 103,
+    "n": 103,
     "b": 0,
     "bp": 0
    }
   },
   "byKey": {
-   "p": 10587,
-   "n": 10211,
+   "p": 10697,
+   "n": 10321,
    "b": 96,
    "bp": 96
   },
-  "points": 10683,
+  "points": 10793,
   "snapshotDays": [
    "2026-10-20",
    "2026-10-21",
@@ -1253,31 +1272,32 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
-  "coversLatest": false,
-  "coversDays": 1
+  "coversLatest": true,
+  "coversDays": 2
  },
  "effective": {
-  "latestLabel": "2026-12-23",
-  "latestTrueDay": "2026-12-24",
+  "latestLabel": "2026-12-24",
+  "latestTrueDay": "2026-12-25",
   "sourceNote": "历史 = csqaq 官方日线；最新 = 自建（分时/实时快照）。两者标签口径一致（见 spec.note）"
  },
  "live": {
-  "date": "2026-12-24",
-  "atText": "2026/12/24 22:18:12",
-  "n": 2116
+  "date": "2026-12-25",
+  "atText": "2026/12/25 10:02:48",
+  "n": 2110
  },
  "lagDays": 1,
  "extraLagDays": 0,
- "lagDaysTrue": 1,
+ "lagDaysTrue": 0,
  "extraLagTrue": 0,
  "level": "ok",
  "timeLevel": "ok",
  "conflictLevel": "bad",
  "levelBasis": "extraLagDays",
  "levelNote": "自建日线与官方差异台账 level=bad（50 个品 >5%，这是口径/数据质量维度，不影响时效判定）",
- "expectedBarsLatest": "2026-12-22",
+ "expectedBarsLatest": "2026-12-23",
  "expectedBarsTrueDay": "2026-12-24",
  "downstreamStale": true,
  "staleFiles": [
@@ -1291,21 +1311,21 @@
   {
    "file": "replenish-points.json",
    "label": "回调补仓点",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "via": "asOf",
-   "asOfDate": "2026-12-23",
-   "generatedAt": "2026/12/24 21:45:51",
-   "basedOnBars": "2026-12-23",
+   "asOfDate": "2026-12-24",
+   "generatedAt": "2026/12/25 10:00:45",
+   "basedOnBars": "2026-12-24",
    "staleVsBars": false
   },
   {
    "file": "watchlist-status.json",
    "label": "监控清单",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "via": "asOfSeries",
-   "asOfDate": "2026-12-23",
-   "generatedAt": "2026/12/24 22:17:41",
-   "basedOnBars": "2026-12-23",
+   "asOfDate": "2026-12-24",
+   "generatedAt": "2026/12/25 10:02:18",
+   "basedOnBars": "2026-12-24",
    "staleVsBars": false
   },
   {
@@ -1314,7 +1334,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:45:51",
+   "generatedAt": "2026/12/25 10:00:46",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
@@ -1324,27 +1344,27 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:45:21",
+   "generatedAt": "2026/12/25 10:00:17",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
   {
    "file": "unified-stage.json",
    "label": "统一阶段层",
-   "asOf": "2026/12/24 21:41:31",
+   "asOf": "2026/12/25 09:57:32",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:41:31",
+   "generatedAt": "2026/12/25 09:57:32",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
   {
    "file": "dealer-stage-board.json",
    "label": "做盘阶段看板",
-   "asOf": "2026/12/24 21:34:18",
+   "asOf": "2026/12/25 09:53:15",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:34:18",
+   "generatedAt": "2026/12/25 09:53:15",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
@@ -1354,7 +1374,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:28:59",
+   "generatedAt": "2026/12/25 09:48:54",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
@@ -1384,7 +1404,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:31:03",
+   "generatedAt": "2026/12/25 09:50:56",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   },
@@ -1394,7 +1414,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/24 21:44:55",
+   "generatedAt": "2026/12/25 09:59:51",
    "basedOnBars": "2026-12-22",
    "staleVsBars": null
   }
@@ -1408,44 +1428,44 @@
    {
     "section": "daily_verify",
     "level": "ok",
-    "compared": 380,
+    "compared": 383,
     "medianPct": 0,
     "conflictGidCount": 3,
-    "atText": "2026/12/24 21:28:18"
+    "atText": "2026/12/25 09:48:08"
    },
    {
     "section": "merge_junction",
     "level": "bad",
-    "compared": 10466,
+    "compared": 10472,
     "medianPct": 0,
     "conflictGidCount": 50,
-    "atText": "2026/12/24 21:28:13"
+    "atText": "2026/12/25 09:48:03"
    },
    {
     "section": "intraday_calibration",
     "level": "bad",
-    "compared": 10466,
+    "compared": 10472,
     "medianPct": 0,
     "conflictGidCount": 50,
-    "atText": "2026/12/24 21:27:58"
+    "atText": "2026/12/25 09:47:48"
    },
    {
     "section": "rt_snapshot_vs_intraday",
     "level": "bad",
-    "compared": 121,
+    "compared": 103,
     "medianPct": 0,
-    "conflictGidCount": 14,
-    "atText": "2026/12/24 21:28:13"
+    "conflictGidCount": 17,
+    "atText": "2026/12/25 09:48:03"
    }
   ],
-  "atText": "2026/12/24 21:28:18"
+  "atText": "2026/12/25 09:48:08"
  },
- "message": "官方日线标签 2026-12-22（= UTC+8 交易日 2026-12-23） → 生效最新 2026-12-23 = UTC+8 交易日 2026-12-24；自建日线覆盖 73 天（已补到 2026-12-24，追加 1 天）；⚠️ 自建日线与官方差异台账 level=bad（50 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
+ "message": "官方日线标签 2026-12-22（= UTC+8 交易日 2026-12-23） → 生效最新 2026-12-24 = UTC+8 交易日 2026-12-25；自建日线覆盖 74 天（已补到 2026-12-25，追加 2 天）；⚠️ 自建日线与官方差异台账 level=bad（50 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
  "conflictText": "⚠️ 自建日线与 csqaq 官方有 50 个品差异 >5%，请确认口径",
  "alarm": {
   "level": "bad",
   "text": "⚠️ 自建日线与 csqaq 官方有 50 个品差异 >5%，请确认口径",
   "detail": "⚠️ 自建日线与 csqaq 官方有 50 个品差异 >5%，请确认口径",
-  "since": "2026/12/24 21:28:18"
+  "since": "2026/12/25 09:48:08"
  }
 }
