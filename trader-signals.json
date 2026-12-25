@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-25T12:30:43.567Z",
+ "at": "2026-12-25T15:26:36.818Z",
  "atText": "2026-12-25",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -91,7 +91,7 @@
   "liquidObs": 128247,
   "currentItems": 6,
   "currentLiquid": 681,
-  "excludedFired": 39,
+  "excludedFired": 41,
   "A": 6,
   "B": 0,
   "C": 0
@@ -792,6 +792,13 @@
  },
  "excludedFired": [
   {
+   "gid": "1814",
+   "name": "P250 | 铠甲 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
    "gid": "28",
    "name": "FN57 | 霸意大名 (崭新出厂)",
    "fired": [
@@ -1003,6 +1010,13 @@
   {
    "gid": "9616",
    "name": "P90 | 设施系列·底片图 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
+   "gid": "11638",
+   "name": "双持贝瑞塔 | 翡翠色调 (崭新出厂)",
    "fired": [
     "B"
    ]
