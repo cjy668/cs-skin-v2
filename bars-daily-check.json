@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798287847954,
- "atText": "2026/12/26 20:24:07",
+ "at": 1798298500921,
+ "atText": "2026/12/26 23:21:40",
  "script": "verify_bars_daily.cjs",
  "purpose": "任务④：每天和 csqaq 官方核对一次自建日线，差异 >5% 记入 conflict 并报警（只报不改）；★ 2026-11-17 起 intraday_agg / rt_snapshot 两口径分开统计，主指标只算可比点",
  "caliber": {
@@ -509,16 +509,16 @@
    ]
   },
   "b": {
-   "n": 87,
+   "n": 90,
    "gids": 30,
    "exact": 4,
-   "exactPct": 4.5977,
-   "medianPct": 19.4444,
-   "p75Pct": 33.3333,
-   "p90Pct": 44,
+   "exactPct": 4.4444,
+   "medianPct": 20,
+   "p75Pct": 33.6634,
+   "p90Pct": 46.6667,
    "p99Pct": 75,
    "maxPct": 75,
-   "over5Pct": 85.0575,
+   "over5Pct": 85.5556,
    "conflictGidCount": 30,
    "conflictShare": 100,
    "conflictGids": [
@@ -572,10 +572,10 @@
     },
     {
      "day": "2026-12-25",
-     "n": 27,
+     "n": 30,
      "exact": 3,
-     "conflict": 22,
-     "medianPct": 15.3846,
+     "conflict": 25,
+     "medianPct": 16.6667,
      "maxPct": 72.4138
     }
    ]
@@ -1376,16 +1376,16 @@
    },
    "rt_snapshot": {
     "raw": {
-     "n": 87,
+     "n": 90,
      "gids": 30,
      "exact": 4,
-     "exactPct": 4.5977,
-     "medianPct": 19.4444,
-     "p75Pct": 33.3333,
-     "p90Pct": 44,
+     "exactPct": 4.4444,
+     "medianPct": 20,
+     "p75Pct": 33.6634,
+     "p90Pct": 46.6667,
      "p99Pct": 75,
      "maxPct": 75,
-     "over5Pct": 85.0575,
+     "over5Pct": 85.5556,
      "conflictGidCount": 30,
      "conflictShare": 100,
      "conflictGids": [
@@ -1439,25 +1439,25 @@
       },
       {
        "day": "2026-12-25",
-       "n": 27,
+       "n": 30,
        "exact": 3,
-       "conflict": 22,
-       "medianPct": 15.3846,
+       "conflict": 25,
+       "medianPct": 16.6667,
        "maxPct": 72.4138
       }
      ]
     },
     "comparable": {
-     "n": 86,
+     "n": 89,
      "gids": 30,
      "exact": 4,
-     "exactPct": 4.6512,
+     "exactPct": 4.4944,
      "medianPct": 20,
-     "p75Pct": 33.3333,
-     "p90Pct": 44,
+     "p75Pct": 33.6634,
+     "p90Pct": 46.6667,
      "p99Pct": 75,
      "maxPct": 75,
-     "over5Pct": 86.0465,
+     "over5Pct": 86.5169,
      "conflictGidCount": 30,
      "conflictShare": 100,
      "conflictGids": [
@@ -1511,10 +1511,10 @@
       },
       {
        "day": "2026-12-25",
-       "n": 27,
+       "n": 30,
        "exact": 3,
-       "conflict": 22,
-       "medianPct": 15.3846,
+       "conflict": 25,
+       "medianPct": 16.6667,
        "maxPct": 72.4138
       }
      ]
