@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-26T12:30:12.068Z",
+ "at": "2026-12-26T15:28:02.584Z",
  "atText": "2026-12-26",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -91,7 +91,7 @@
   "liquidObs": 128270,
   "currentItems": 8,
   "currentLiquid": 681,
-  "excludedFired": 38,
+  "excludedFired": 37,
   "A": 8,
   "B": 0,
   "C": 0
@@ -853,14 +853,6 @@
    "name": "Tec-9 | 安全网 (崭新出厂)",
    "fired": [
     "B"
-   ]
-  },
-  {
-   "gid": "13838",
-   "name": "法玛斯 | ZX81 彩色 (崭新出厂)",
-   "fired": [
-    "B",
-    "B3"
    ]
   },
   {
