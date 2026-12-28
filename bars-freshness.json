@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798447963942,
- "atText": "2026/12/28 16:52:43",
+ "at": 1798450381420,
+ "atText": "2026/12/28 17:33:01",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -687,12 +687,12 @@
    "2026-12-28"
   ],
   "snapshotByKey": {
-   "p": 143084,
+   "p": 143087,
    "n": 0,
    "b": 2244,
    "bp": 2244
   },
-  "snapshotPoints": 143084,
+  "snapshotPoints": 143087,
   "buyLive": {
    "atText": "2026/10/21 00:09:26",
    "b": 34,
@@ -1333,8 +1333,8 @@
  },
  "live": {
   "date": "2026-12-28",
-  "atText": "2026/12/28 16:50:49",
-  "n": 2121
+  "atText": "2026/12/28 17:32:50",
+  "n": 2113
  },
  "lagDays": 1,
  "extraLagDays": 0,
@@ -1362,7 +1362,7 @@
    "asOf": "2026-12-27",
    "via": "asOf",
    "asOfDate": "2026-12-27",
-   "generatedAt": "2026/12/28 14:32:16",
+   "generatedAt": "2026/12/28 17:30:18",
    "basedOnBars": "2026-12-27",
    "staleVsBars": false
   },
@@ -1372,7 +1372,7 @@
    "asOf": "2026-12-27",
    "via": "asOfSeries",
    "asOfDate": "2026-12-27",
-   "generatedAt": "2026/12/28 16:50:19",
+   "generatedAt": "2026/12/28 17:32:18",
    "basedOnBars": "2026-12-27",
    "staleVsBars": false
   },
@@ -1382,7 +1382,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:32:16",
+   "generatedAt": "2026/12/28 17:30:18",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
@@ -1392,27 +1392,27 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:31:47",
+   "generatedAt": "2026/12/28 17:29:47",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
   {
    "file": "unified-stage.json",
    "label": "统一阶段层",
-   "asOf": "2026/12/28 14:29:07",
+   "asOf": "2026/12/28 17:27:07",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:29:07",
+   "generatedAt": "2026/12/28 17:27:07",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
   {
    "file": "dealer-stage-board.json",
    "label": "做盘阶段看板",
-   "asOf": "2026/12/28 14:24:09",
+   "asOf": "2026/12/28 17:22:31",
    "via": "atText",
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:24:09",
+   "generatedAt": "2026/12/28 17:22:31",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
@@ -1422,7 +1422,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:20:08",
+   "generatedAt": "2026/12/28 17:18:30",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
@@ -1452,7 +1452,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:21:59",
+   "generatedAt": "2026/12/28 17:20:22",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   },
@@ -1462,7 +1462,7 @@
    "asOf": null,
    "via": null,
    "asOfDate": null,
-   "generatedAt": "2026/12/28 14:31:23",
+   "generatedAt": "2026/12/28 17:29:22",
    "basedOnBars": "2026-12-26",
    "staleVsBars": null
   }
@@ -1479,7 +1479,7 @@
     "compared": 365,
     "medianPct": 0,
     "conflictGidCount": 1,
-    "atText": "2026/12/28 14:19:34"
+    "atText": "2026/12/28 17:17:56"
    },
    {
     "section": "merge_junction",
@@ -1487,7 +1487,7 @@
     "compared": 11019,
     "medianPct": 0,
     "conflictGidCount": 56,
-    "atText": "2026/12/28 14:19:30"
+    "atText": "2026/12/28 17:17:51"
    },
    {
     "section": "intraday_calibration",
@@ -1495,18 +1495,18 @@
     "compared": 11019,
     "medianPct": 0,
     "conflictGidCount": 56,
-    "atText": "2026/12/28 14:19:15"
+    "atText": "2026/12/28 17:17:37"
    },
    {
     "section": "rt_snapshot_vs_intraday",
-    "level": "ok",
+    "level": "warn",
     "compared": 115,
     "medianPct": 0,
-    "conflictGidCount": 1,
-    "atText": "2026/12/28 14:19:30"
+    "conflictGidCount": 4,
+    "atText": "2026/12/28 17:17:52"
    }
   ],
-  "atText": "2026/12/28 14:19:34"
+  "atText": "2026/12/28 17:17:56"
  },
  "message": "官方日线标签 2026-12-26（= UTC+8 交易日 2026-12-27） → 生效最新 2026-12-27 = UTC+8 交易日 2026-12-28；自建日线覆盖 77 天（已补到 2026-12-28，追加 1 天）；⚠️ 自建日线与官方差异台账 level=bad（56 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
  "conflictText": "⚠️ 自建日线与 csqaq 官方有 56 个品差异 >5%，请确认口径",
@@ -1514,6 +1514,6 @@
   "level": "bad",
   "text": "⚠️ 自建日线与 csqaq 官方有 56 个品差异 >5%，请确认口径",
   "detail": "⚠️ 自建日线与 csqaq 官方有 56 个品差异 >5%，请确认口径",
-  "since": "2026/12/28 14:19:34"
+  "since": "2026/12/28 17:17:56"
  }
 }
