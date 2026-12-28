@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-28T06:24:30.634Z",
+ "at": "2026-12-28T09:22:53.723Z",
  "atText": "2026-12-28",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -87,17 +87,17 @@
  "counts": {
   "pool": 1073,
   "series": 1073,
-  "obs": 245659,
-  "liquidObs": 128348,
-  "currentItems": 10,
-  "currentLiquid": 686,
+  "obs": 245667,
+  "liquidObs": 128354,
+  "currentItems": 9,
+  "currentLiquid": 678,
   "excludedFired": 53,
-  "A": 10,
+  "A": 9,
   "B": 0,
   "C": 0
  },
  "baseline": {
-  "nObs": 113766,
+  "nObs": 113768,
   "doubleRate": 0.2102,
   "fwd120Gain": {
    "p25": 0.0886,
@@ -122,9 +122,9 @@
    "treatedDoubleRate": 0.225,
    "controlDoubleRate": 0.2166,
    "treatedRet120": {
-    "p25": -0.315,
-    "p50": 0.0186,
-    "p75": 0.3417
+    "p25": -0.3152,
+    "p50": 0.0185,
+    "p75": 0.3405
    },
    "fwd120Gain": {
     "p25": 0.1036,
@@ -137,8 +137,8 @@
    "pass": false,
    "passNegative": false,
    "direction": "positive",
-   "did": 0.0438,
-   "didMed": 0.0273,
+   "did": 0.0437,
+   "didMed": 0.0272,
    "didRate": 0.0143,
    "p": 0.005,
    "nTreatedCells": 5062,
@@ -147,8 +147,8 @@
    "treatedDoubleRate": 0.211,
    "controlDoubleRate": 0.2302,
    "treatedRet120": {
-    "p25": -0.2418,
-    "p50": 0.0279,
+    "p25": -0.2434,
+    "p50": 0.0281,
     "p75": 0.3239
    },
    "fwd120Gain": {
@@ -172,7 +172,7 @@
    "treatedDoubleRate": 0.2065,
    "controlDoubleRate": 0.2219,
    "treatedRet120": {
-    "p25": -0.253,
+    "p25": -0.2532,
     "p50": 0.0194,
     "p75": 0.2989
    },
@@ -187,7 +187,7 @@
    "pass": false,
    "passNegative": false,
    "direction": "negative",
-   "did": -0.0278,
+   "did": -0.0277,
    "didMed": -0.0582,
    "didRate": 0.0021,
    "p": 0.1045,
@@ -236,9 +236,9 @@
    "kind": "C",
    "pass": false,
    "passNegative": false,
-   "direction": "negative",
-   "did": 0,
-   "didMed": 0.0018,
+   "direction": "positive",
+   "did": 0.0001,
+   "didMed": 0.0019,
    "didRate": 0.0115,
    "p": 1,
    "nTreatedCells": 544,
@@ -247,7 +247,7 @@
    "treatedDoubleRate": 0.1252,
    "controlDoubleRate": 0.2129,
    "treatedRet120": {
-    "p25": -0.1755,
+    "p25": -0.1779,
     "p50": 0.0394,
     "p75": 0.2318
    },
@@ -262,7 +262,7 @@
    "pass": false,
    "passNegative": false,
    "direction": "negative",
-   "did": -0.0391,
+   "did": -0.039,
    "didMed": -0.0545,
    "didRate": 0.0021,
    "p": 0.0597,
@@ -273,7 +273,7 @@
    "controlDoubleRate": 0.2186,
    "treatedRet120": {
     "p25": -0.1874,
-    "p50": 0.0025,
+    "p50": 0.0029,
     "p75": 0.2317
    },
    "fwd120Gain": {
@@ -287,8 +287,8 @@
    "pass": false,
    "passNegative": true,
    "direction": "negative",
-   "did": -0.0861,
-   "didMed": -0.0704,
+   "did": -0.086,
+   "didMed": -0.0703,
    "didRate": -0.0132,
    "p": 0.005,
    "nTreatedCells": 381,
@@ -353,7 +353,7 @@
    "value": 0.3,
    "kind": "A",
    "nTreatedCells": 2515,
-   "did": 0.1048,
+   "did": 0.105,
    "p": 0.005,
    "didRate": 0.0459,
    "treatedDoubleRate": 0.2417,
@@ -378,11 +378,11 @@
    "param": "A.dropFromHighLo",
    "value": -0.3,
    "kind": "A",
-   "nTreatedCells": 3462,
-   "did": 0.092,
+   "nTreatedCells": 3463,
+   "did": 0.0921,
    "p": 0.005,
    "didRate": 0.0376,
-   "treatedDoubleRate": 0.2295,
+   "treatedDoubleRate": 0.2294,
    "controlDoubleRate": 0.2135,
    "pass": true,
    "passNegative": false
@@ -405,7 +405,7 @@
    "value": 0.1,
    "kind": "A2",
    "nTreatedCells": 5427,
-   "did": 0.0579,
+   "did": 0.0577,
    "p": 0.01,
    "didRate": 0.0082,
    "treatedDoubleRate": 0.2055,
@@ -418,7 +418,7 @@
    "value": 0.2,
    "kind": "A2",
    "nTreatedCells": 5062,
-   "did": 0.0438,
+   "did": 0.0437,
    "p": 0.005,
    "didRate": 0.0143,
    "treatedDoubleRate": 0.211,
@@ -458,7 +458,7 @@
    "kind": "B",
    "nTreatedCells": 4384,
    "did": -0.0128,
-   "p": 0.5025,
+   "p": 0.5075,
    "didRate": 0.0045,
    "treatedDoubleRate": 0.1892,
    "controlDoubleRate": 0.24,
@@ -470,7 +470,7 @@
    "value": 0.5,
    "kind": "B",
    "nTreatedCells": 2950,
-   "did": -0.0278,
+   "did": -0.0277,
    "p": 0.1045,
    "didRate": 0.0021,
    "treatedDoubleRate": 0.1504,
@@ -878,15 +878,16 @@
    ]
   },
   {
-   "gid": "9725",
-   "name": "沙漠之鹰 | 机械工业 (崭新出厂)",
+   "gid": "901",
+   "name": "FN57 | 三位一体 (崭新出厂)",
    "fired": [
-    "B"
+    "B",
+    "B3"
    ]
   },
   {
-   "gid": "9780",
-   "name": "UMP-45 | 动量 (崭新出厂)",
+   "gid": "9725",
+   "name": "沙漠之鹰 | 机械工业 (崭新出厂)",
    "fired": [
     "B"
    ]
@@ -934,6 +935,13 @@
    ]
   },
   {
+   "gid": "917",
+   "name": "G3SG1 | 碧蓝斑纹 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
    "gid": "12659",
    "name": "M4A4 | 全球攻势 (崭新出厂)",
    "fired": [
@@ -946,14 +954,6 @@
    "name": "沙漠之鹰 | 古铜密码 (崭新出厂)",
    "fired": [
     "A2"
-   ]
-  },
-  {
-   "gid": "12526",
-   "name": "双持贝瑞塔 | 暗网总机 (崭新出厂)",
-   "fired": [
-    "B",
-    "B3"
    ]
   },
   {
@@ -1001,6 +1001,13 @@
   {
    "gid": "1834",
    "name": "P250 | 死亡轮回 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
+   "gid": "1873",
+   "name": "P250 | 暗潮 (崭新出厂)",
    "fired": [
     "B"
    ]
@@ -1126,13 +1133,6 @@
    "name": "MAC-10 | 棕榈色 (崭新出厂)",
    "fired": [
     "A2"
-   ]
-  },
-  {
-   "gid": "8082",
-   "name": "M4A4 | 咆哮 (崭新出厂)",
-   "fired": [
-    "A3"
    ]
   },
   {
@@ -1414,36 +1414,6 @@
    "asOf": "2026-12-26"
   },
   {
-   "gid": "2297",
-   "name": "SSG 08 | 巨铁 (崭新出厂)",
-   "tier": "mid",
-   "kinds": [
-    "A"
-   ],
-   "listedSurge": 0.2797,
-   "listedSlope60": 0.341,
-   "priceChg60": 0.196,
-   "priceChg30": 0.2643,
-   "listedDropFromHigh": -0.093,
-   "buySurge": 0,
-   "buyLevel": 9,
-   "buyPctile": 0.089,
-   "price": 177,
-   "listed": 78,
-   "inTierBuyP90": false,
-   "score": 3.63,
-   "verdict": "在售激增·挂单接货",
-   "evidence": [
-    "在售 60 日中位比前 60 日 +28.0%（对数斜率 +34.1%）",
-    "同期价格 +19.6%（没涨）",
-    "在售距 60 日高 -9.3%",
-    "求购 30 日中位比前段 0.0%（9.0 单 vs 前段 9.0 单）",
-    "同 tier 求购 p90 = 91.0 单"
-   ],
-   "staleDays": 1,
-   "asOf": "2026-12-25"
-  },
-  {
    "gid": "6480",
    "name": "UMP-45 | 硝烟 (崭新出厂)",
    "tier": "micro",
@@ -1451,8 +1421,8 @@
     "A"
    ],
    "listedSurge": 1.3143,
-   "listedSlope60": 1.06,
-   "priceChg60": -0.1152,
+   "listedSlope60": 0.9369,
+   "priceChg60": -0.099,
    "priceChg30": -0.0366,
    "listedDropFromHigh": -0.1648,
    "buySurge": 1,
@@ -1464,14 +1434,14 @@
    "score": 3.63,
    "verdict": "在售激增·挂单接货",
    "evidence": [
-    "在售 60 日中位比前 60 日 +131.4%（对数斜率 +106.0%）",
-    "同期价格 -11.5%（没涨）",
+    "在售 60 日中位比前 60 日 +131.4%（对数斜率 +93.7%）",
+    "同期价格 -9.9%（没涨）",
     "在售距 60 日高 -16.5%",
     "求购 30 日中位比前段 +100.0%（10.0 单 vs 前段 5.0 单）",
     "同 tier 求购 p90 = 306.0 单"
    ],
-   "staleDays": 1,
-   "asOf": "2026-12-25"
+   "staleDays": 0,
+   "asOf": "2026-12-26"
   }
  ]
 }
