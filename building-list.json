@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": 1798450250220,
- "atText": "2026-12-28 17:30:50",
+ "at": 1798461504209,
+ "atText": "2026-12-28 20:38:24",
  "refDate": "2026-12-26",
  "script": "cs-quant/building_list.cjs",
  "purpose": "「正在建的」统一列表：只收通过历史验证的类型（|DiD| ≥ 5pp 且 p ≤ 0.05 且方向为正）；没通过的如实排除并写明原因。",
@@ -1724,14 +1724,14 @@
    "deadVerdict": "alive",
    "stockType": "控盘型",
    "distribute": "low",
-   "roomGainMed": 1.7063,
+   "roomGainMed": 1.7141,
    "roomPairs": 3,
    "dying": false,
-   "score": 70.37,
+   "score": 70.45,
    "scoreParts": {
     "strength": 0.6236,
     "liquidity": 0.7185,
-    "room": 0.8532,
+    "room": 0.8571,
     "dyingPenalty": 1
    },
    "verdict": "在售 7 日激增 · 价格未涨",
