@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798450381420,
- "atText": "2026/12/28 17:33:01",
+ "at": 1798457531140,
+ "atText": "2026/12/28 19:32:11",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -14,32 +14,28 @@
  },
  "bars": {
   "latest": "2026-12-26",
-  "gidsAtLatest": 1007,
+  "gidsAtLatest": 1576,
   "gids": 1658,
   "noSeries": 0,
   "tailDist": [
    {
     "date": "2026-12-26",
-    "gids": 1007
-   },
-   {
-    "date": "2026-12-25",
-    "gids": 427
+    "gids": 1576
    },
    {
     "date": "2026-12-24",
-    "gids": 224
+    "gids": 82
    }
   ],
   "byKey": {
    "p": {
     "date": "2026-12-26",
-    "gids": 1007,
+    "gids": 1576,
     "trueDay": "2026-12-27"
    },
    "n": {
     "date": "2026-12-26",
-    "gids": 1007,
+    "gids": 1576,
     "trueDay": "2026-12-27"
    },
    "b": {
@@ -1333,7 +1329,7 @@
  },
  "live": {
   "date": "2026-12-28",
-  "atText": "2026/12/28 17:32:50",
+  "atText": "2026/12/28 19:29:59",
   "n": 2113
  },
  "lagDays": 1,
@@ -1372,7 +1368,7 @@
    "asOf": "2026-12-27",
    "via": "asOfSeries",
    "asOfDate": "2026-12-27",
-   "generatedAt": "2026/12/28 17:32:18",
+   "generatedAt": "2026/12/28 19:29:25",
    "basedOnBars": "2026-12-27",
    "staleVsBars": false
   },
