@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": 1798525931173,
- "atText": "2026-12-29 14:32:11",
+ "at": 1798536683533,
+ "atText": "2026-12-29 17:31:23",
  "script": "cs-quant/building_signals.cjs",
  "purpose": "「正在建的」三个子形态（B 真吸筹 / C 挂货未成交 / A 挂单接货）的历史验证 + D 负面对照。全参数扫参表照报，不挑最优。",
  "discipline": [
@@ -137,7 +137,7 @@
  "sample": {
   "pool": 1073,
   "series": 1073,
-  "obs": 245678,
+  "obs": 245687,
   "liquidObs": 128356,
   "cells": 8007,
   "currentLiquid": 683,
@@ -147,7 +147,7 @@
   ],
   "winsor120": [
    -0.648,
-   3.505
+   3.5049
   ]
  },
  "decisionRule": {
@@ -2086,7 +2086,7 @@
     "controlDrop120": 0.4556,
     "didDrop120": -0.0635,
     "treatedDrop60": 0,
-    "controlDrop60": 0.3565,
+    "controlDrop60": 0.3566,
     "treatedP50_60": 0.3095,
     "treatedP25_60": 0.201,
     "treatedP75_60": 0.3756,
@@ -2608,7 +2608,7 @@
     "nTreatedCells": 3332,
     "nControlCells": 4675,
     "nStrata": 224,
-    "treatedObs": 14253,
+    "treatedObs": 14254,
     "did60": 0.055,
     "did60Med": -0.0249,
     "p60": 0.005,
@@ -2645,7 +2645,7 @@
     "nTreatedCells": 3332,
     "nControlCells": 4675,
     "nStrata": 224,
-    "treatedObs": 14253,
+    "treatedObs": 14254,
     "did60": 0.0462,
     "did60Med": -0.0249,
     "p60": 0.005,
@@ -2793,7 +2793,7 @@
     "nTreatedCells": 6439,
     "nControlCells": 1568,
     "nStrata": 213,
-    "treatedObs": 29375,
+    "treatedObs": 29376,
     "did60": 0.0796,
     "did60Med": 0.0433,
     "p60": 0.005,
@@ -2851,7 +2851,7 @@
     "controlDrop120": 0.3802,
     "didDrop120": 0.1412,
     "treatedDrop60": 0.5077,
-    "controlDrop60": 0.2936,
+    "controlDrop60": 0.2937,
     "treatedP50_60": -0.0483,
     "treatedP25_60": -0.2217,
     "treatedP75_60": 0.1877,
@@ -2988,7 +2988,7 @@
   },
   {
    "days": 1,
-   "n": 29720,
+   "n": 29721,
    "share": 0.2599
   },
   {
@@ -3110,7 +3110,7 @@
     "nTreatedCells": 3332,
     "nControlCells": 4675,
     "nStrata": 224,
-    "treatedObs": 14253,
+    "treatedObs": 14254,
     "did60": 0.055,
     "did60Med": -0.0249,
     "p60": 0.005,
@@ -3315,7 +3315,7 @@
     "controlDrop120": 0.3802,
     "didDrop120": 0.1412,
     "treatedDrop60": 0.5077,
-    "controlDrop60": 0.2936,
+    "controlDrop60": 0.2937,
     "treatedP50_60": -0.0483,
     "treatedP25_60": -0.2217,
     "treatedP75_60": 0.1877,
