@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-29T06:23:35.266Z",
+ "at": "2026-12-29T09:22:31.604Z",
  "atText": "2026-12-29",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
@@ -87,7 +87,7 @@
  "counts": {
   "pool": 1073,
   "series": 1073,
-  "obs": 245678,
+  "obs": 245687,
   "liquidObs": 128356,
   "currentItems": 8,
   "currentLiquid": 683,
@@ -97,12 +97,12 @@
   "C": 0
  },
  "baseline": {
-  "nObs": 114373,
+  "nObs": 114374,
   "doubleRate": 0.2093,
   "fwd120Gain": {
    "p25": 0.088,
    "p50": 0.2758,
-   "p75": 0.7934
+   "p75": 0.7933
   },
   "note": "全池所有抽样观察点（不含匹配、不看信号）= 「随便挑一天」的对照"
  },
@@ -122,7 +122,7 @@
    "treatedDoubleRate": 0.2244,
    "controlDoubleRate": 0.217,
    "treatedRet120": {
-    "p25": -0.3059,
+    "p25": -0.3057,
     "p50": 0.0185,
     "p75": 0.3395
    },
@@ -443,12 +443,12 @@
    "param": "B.buySurgeMin",
    "value": 0.2,
    "kind": "B",
-   "nTreatedCells": 5161,
+   "nTreatedCells": 5162,
    "did": -0.0048,
-   "p": 0.791,
+   "p": 0.806,
    "didRate": 0.0049,
    "treatedDoubleRate": 0.208,
-   "controlDoubleRate": 0.2239,
+   "controlDoubleRate": 0.224,
    "pass": false,
    "passNegative": false
   },
@@ -456,12 +456,12 @@
    "param": "B.buySurgeMin",
    "value": 0.3,
    "kind": "B",
-   "nTreatedCells": 4388,
+   "nTreatedCells": 4389,
    "did": -0.0137,
-   "p": 0.4677,
+   "p": 0.4876,
    "didRate": 0.0044,
-   "treatedDoubleRate": 0.1891,
-   "controlDoubleRate": 0.2403,
+   "treatedDoubleRate": 0.189,
+   "controlDoubleRate": 0.2404,
    "pass": false,
    "passNegative": false
   },
@@ -1392,7 +1392,7 @@
    "listedDropFromHigh": -0.1758,
    "buySurge": 1,
    "buyLevel": 10,
-   "buyPctile": 0.0294,
+   "buyPctile": 0.0295,
    "price": 7.37,
    "listed": 75,
    "inTierBuyP90": false,
@@ -1403,7 +1403,7 @@
     "同期价格 -5.3%（没涨）",
     "在售距 60 日高 -17.6%",
     "求购 30 日中位比前段 +100.0%（10.0 单 vs 前段 5.0 单）",
-    "同 tier 求购 p90 = 305.8 单"
+    "同 tier 求购 p90 = 305.5 单"
    ],
    "staleDays": 0,
    "asOf": "2026-12-27"
