@@ -1,7 +1,7 @@
 {
  "v": 1,
- "at": "2026-12-29T09:22:31.604Z",
- "atText": "2026-12-29",
+ "at": "2026-12-30T07:44:57.972Z",
+ "atText": "2026-12-30",
  "script": "cs-quant/trader_signals.cjs",
  "purpose": "做盘启动信号（在售激增 A / 求购激增 B / 双激增 C）+ 历史翻倍率 + 配对对照 DiD + 置换 p。给不给结论取决于验证有没有过。",
  "discipline": [
@@ -91,7 +91,7 @@
   "liquidObs": 128356,
   "currentItems": 8,
   "currentLiquid": 683,
-  "excludedFired": 52,
+  "excludedFired": 53,
   "A": 8,
   "B": 0,
   "C": 0
@@ -900,6 +900,13 @@
    ]
   },
   {
+   "gid": "9729",
+   "name": "USP 消音版 | 闪回 (崭新出厂)",
+   "fired": [
+    "B"
+   ]
+  },
+  {
    "gid": "11217",
    "name": "Tec-9 | 闪光舞步 (崭新出厂)",
    "fired": [
@@ -1180,9 +1187,9 @@
    "priceChg60": 0.1282,
    "priceChg30": -0.0657,
    "listedDropFromHigh": -0.0726,
-   "buySurge": 0.0167,
-   "buyLevel": 30.5,
-   "buyPctile": 0.3016,
+   "buySurge": 0.0333,
+   "buyLevel": 31,
+   "buyPctile": 0.3066,
    "price": 11.09,
    "listed": 1610,
    "inTierBuyP90": false,
@@ -1192,7 +1199,7 @@
     "在售 60 日中位比前 60 日 +21.3%（对数斜率 +63.1%）",
     "同期价格 +12.8%（没涨）",
     "在售距 60 日高 -7.3%",
-    "求购 30 日中位比前段 +1.7%（30.5 单 vs 前段 30.0 单）",
+    "求购 30 日中位比前段 +3.3%（31.0 单 vs 前段 30.0 单）",
     "同 tier 求购 p90 = 91.0 单"
    ],
    "staleDays": 0,
