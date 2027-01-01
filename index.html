@@ -11938,7 +11938,7 @@ function psBind(){
     psDisc = Math.min(1, Math.max(0.85, v / 100));
     setText('ps-disc-val', Math.round(psDisc * 100) + '%');
     psLimit = 10;
-    renderSpread();
+    renderPlatformSpread();
   });
   const dir = $('ps-dir');
   if (dir) dir.addEventListener('click', function(e){
@@ -11949,7 +11949,7 @@ function psBind(){
       x.classList.toggle('on', x === b);
     });
     psLimit = 10; psOpen = '';
-    renderSpread();
+    renderPlatformSpread();
   });
   const liq = $('ps-liq');
   if (liq) liq.addEventListener('click', function(e){
@@ -11960,13 +11960,13 @@ function psBind(){
       x.classList.toggle('on', x === b);
     });
     psLimit = 10; psOpen = '';
-    renderSpread();
+    renderPlatformSpread();
   });
   const sort = $('ps-sort');
   if (sort) sort.addEventListener('change', function(){
     psSort = sort.value || 'rate';
     psLimit = 10; psOpen = '';
-    renderSpread();
+    renderPlatformSpread();
   });
   const box = $('ps-box');
   if (box) {
@@ -11976,12 +11976,12 @@ function psBind(){
       const retry = t.closest('[data-ps-retry]');
       if (retry){ psKick = false; psState = 'loading'; psData = null; ensureSpread(); return; }
       const more = t.closest('[data-ps-more]');
-      if (more){ psLimit += 20; renderSpread(); return; }
+      if (more){ psLimit += 20; renderPlatformSpread(); return; }
       const row = t.closest('.ps-row');
       if (row){
         const key = row.getAttribute('data-key') || '';
         psOpen = psOpen === key ? '' : key;
-        renderSpread();
+        renderPlatformSpread();
       }
     });
     box.addEventListener('keydown', function(e){
@@ -11990,7 +11990,7 @@ function psBind(){
       if (!row) return;
       e.preventDefault();
       psOpen = psOpen === row.getAttribute('data-key') ? '' : row.getAttribute('data-key');
-      renderSpread();
+      renderPlatformSpread();
     });
   }
 }
@@ -11999,15 +11999,15 @@ function ensureSpread(){
   if (psKick) return;
   psKick = true;
   psBind();
-  if (!psData){ psState = 'loading'; renderSpread(); }
+  if (!psData){ psState = 'loading'; renderPlatformSpread(); }
   loadSpread();
 }
 async function loadSpread(){
-  if (!psData){ psState = 'loading'; renderSpread(); }
+  if (!psData){ psState = 'loading'; renderPlatformSpread(); }
   const j = await fetchJSON('./platform-spread.json');
   if (!j || !Array.isArray(j.dirA) || !Array.isArray(j.dirB) || !j.params){
     psState = 'fail';
-    renderSpread();
+    renderPlatformSpread();
     return;
   }
   psData = j;
@@ -12021,8 +12021,8 @@ async function loadSpread(){
     if (disc) disc.value = String(Math.round(psDisc * 100));
     setText('ps-disc-val', Math.round(psDisc * 100) + '%');
   }
-  renderSpread();
-  renderSnowball();
+  renderPlatformSpread();
+  renderPlatformSnowball();
 }
 
 function psFilters(){
@@ -12111,7 +12111,7 @@ function psDetailHTML(p, r){
   return h;
 }
 
-function renderSpread(){
+function renderPlatformSpread(){
   const nums = $('ps-nums'), box = $('ps-box');
   if (!box) return;
   if (psState === 'loading' && !psData){
@@ -12190,7 +12190,7 @@ function renderSpread(){
   if (note && psData.note) note.textContent = String(psData.note);
 }
 
-function renderSnowball(){
+function renderPlatformSnowball(){
   const box = $('ps-snow');
   if (!box || !psData) return;
   const sb = psData.snowball;
