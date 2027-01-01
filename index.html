@@ -2133,6 +2133,92 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
   .wh-pane{padding:8px}
 }
 #segcal-card{overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* ============================================================================
+   ★★ 跨平台价差（Steam ↔ 悠悠）· 2027-01-02
+   页面卡 #sec-spread 专用样式。数据源 platform-spread.json（cs-quant/platform_spread.cjs）。
+   纪律：手续费/冷却/成交率/余额折价的免责永远在卡顶；不写「稳赚」。
+   ============================================================================ */
+.ps-live{font-size:10.5px;font-weight:700;color:var(--yellow);border:1px solid rgba(255,197,49,.4);
+  background:rgba(255,197,49,.1);border-radius:7px;padding:1px 6px;margin-left:4px;vertical-align:middle;white-space:nowrap}
+.ps-warn{font-size:12.5px;line-height:1.7;color:#ffd9a8;background:rgba(255,197,49,.075);
+  border:1px solid rgba(255,197,49,.34);border-radius:10px;padding:8px 10px;margin:0 0 10px;overflow-wrap:anywhere}
+.ps-warn b{color:var(--yellow)}
+.ps-ctl{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:9px 10px;margin:0 0 10px;min-width:0}
+.ps-ctlrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;min-width:0}
+.ps-ctlrow+.ps-ctlrow{margin-top:8px}
+.ps-ck{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.ps-ck b{color:var(--cyan);font-variant-numeric:tabular-nums}
+.ps-slider{flex:1 1 160px;min-width:110px;accent-color:var(--cyan);height:28px}
+.ps-hint{font-size:11.5px;color:var(--dim);line-height:1.55;flex:1 1 210px;min-width:0;overflow-wrap:anywhere}
+.ps-seg{display:flex;flex-wrap:wrap;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;min-width:0}
+.ps-seg button{-webkit-appearance:none;appearance:none;border:0;background:transparent;color:var(--muted);
+  font:inherit;font-size:12px;font-weight:700;line-height:1.35;border-radius:8px;padding:7px 9px;min-height:36px;cursor:pointer;white-space:normal}
+.ps-seg button.on{background:var(--cyan);color:#0b1017;font-weight:800}
+.ps-seg.dir{flex:1 1 330px}
+.ps-seg.liq{flex:0 1 auto;margin-left:auto}
+.ps-sel{-webkit-appearance:none;appearance:none;background:var(--card);color:var(--text);border:1px solid var(--line);
+  border-radius:10px;padding:7px 10px;font:inherit;font-size:12px;min-height:36px;max-width:100%}
+.ps-nums{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 9px;min-width:0}
+.ps-pill{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:5px 8px;
+  font-size:11.5px;color:var(--muted);line-height:1.5;min-width:0;overflow-wrap:anywhere}
+.ps-pill b{color:var(--text);font-variant-numeric:tabular-nums}
+.ps-pill.good b{color:var(--green)}
+.ps-head,.ps-row{display:grid;grid-template-columns:26px minmax(0,1fr) 74px 74px 72px 82px 84px;gap:6px;align-items:center;min-width:0}
+.ps-head{font-size:11px;color:var(--dim);padding:5px 6px;border-bottom:1px solid var(--line);text-align:right}
+.ps-head>div:first-child,.ps-head>div:nth-child(2){text-align:left}
+.ps-row{width:100%;border:0;border-bottom:1px solid rgba(35,48,66,.75);border-radius:0;background:transparent;
+  padding:8px 6px;color:var(--text);font:inherit;text-align:right;cursor:pointer;min-width:0}
+.ps-row:hover{background:rgba(34,211,238,.055)}
+.ps-row:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+.ps-row .rk{font-size:11.5px;color:var(--dim);text-align:left;font-variant-numeric:tabular-nums}
+.ps-row .nm{text-align:left;font-size:12.5px;font-weight:650;line-height:1.4;min-width:0;overflow-wrap:anywhere}
+.ps-row .nm em{display:block;font-style:normal;font-weight:400;font-size:10.5px;color:var(--dim);margin-top:2px;line-height:1.45}
+.ps-row .c{font-size:12px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ps-row .c-rate{font-weight:800}
+.ps-row .c-liq{font-size:10.5px;color:var(--dim);white-space:normal;line-height:1.35}
+.ps-row .c-liq b{color:var(--muted);font-weight:600}
+.ps-px{display:none}
+.ps-det{border-bottom:1px solid rgba(35,48,66,.75);background:rgba(13,20,28,.6);padding:0 6px 10px;min-width:0}
+.ps-detgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;min-width:0}
+.ps-detbox{background:var(--field);border:1px solid var(--line);border-radius:9px;padding:7px 8px;
+  font-size:11px;color:var(--muted);line-height:1.6;min-width:0;overflow-wrap:anywhere}
+.ps-detbox b{color:var(--text)}
+.ps-detbox .t{display:block;font-size:11.5px;font-weight:800;color:var(--text);margin-bottom:2px}
+.ps-math{font-size:11px;color:var(--dim);line-height:1.7;background:var(--field);border:1px solid var(--line);
+  border-radius:9px;padding:7px 8px;margin-top:7px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ps-math b{color:var(--muted)}
+.ps-empty{text-align:center;padding:20px 10px;color:var(--muted);font-size:13px;line-height:1.7}
+.ps-more{margin:9px 0 0;width:100%;min-height:38px;border:1px solid var(--line);border-radius:10px;background:var(--card2);
+  color:var(--cyan);font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.ps-snow{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;min-width:0}
+.ps-snow h3{font-size:13px;margin:0 0 5px;color:var(--text)}
+.ps-snow p{font-size:12px;line-height:1.7;color:var(--muted);margin:4px 0;overflow-wrap:anywhere}
+.ps-snow p b{color:var(--text)}
+.ps-snow .bad{color:#ffb4a8}
+.ps-snow details{margin-top:7px;border:1px solid var(--line);border-radius:10px;background:var(--field);padding:7px 9px}
+.ps-snow summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--yellow);line-height:1.6;min-height:28px;overflow-wrap:anywhere}
+.ps-snow details p{font-size:11.5px}
+.ps-snow ol.ps-ass{margin:5px 0 0 18px;padding:0;color:var(--muted);font-size:11.5px;line-height:1.7}
+.ps-snow ol.ps-ass li{overflow-wrap:anywhere;margin:2px 0}
+.ps-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;min-width:0}
+.ps-tbl{width:100%;border-collapse:collapse;font-size:11.5px;font-variant-numeric:tabular-nums;min-width:340px}
+.ps-tbl th,.ps-tbl td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.ps-tbl th:first-child,.ps-tbl td:first-child{text-align:left;white-space:normal}
+.ps-tbl td:last-child,.ps-tbl th:last-child{text-align:left;white-space:normal}
+.ps-tbl thead th{color:var(--dim);font-weight:600}
+.ps-foot{font-size:11.5px;color:var(--dim);line-height:1.65;margin:8px 0 0;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .ps-head{display:none}
+  .ps-row{grid-template-columns:22px minmax(0,1fr) 66px 78px;gap:4px 6px;padding:7px 4px}
+  .ps-row .c-yy,.ps-row .c-st,.ps-row .c-pf{display:none}
+  .ps-row .c-rate{font-size:12px}
+  .ps-px{display:block;font-size:10.5px;color:var(--dim);font-weight:400;margin-top:2px;white-space:normal;line-height:1.45}
+  .ps-detgrid{grid-template-columns:1fr}
+  .ps-seg.dir,.ps-seg.liq{flex-basis:100%;margin-left:0}
+  .ps-seg button{flex:1 1 0;padding:7px 5px;font-size:11.5px}
+  .ps-sel{flex:1 1 100%}
+  .ps-snow table{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -2265,6 +2351,69 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
             <div class="bld-nums" id="bld-nums"></div>
             <div id="bld-box" class="bld-box"><div class="skel"><i></i>正在建的加载中…（building-list.json）</div></div>
             <p class="bld-note" id="bld-note">—</p>
+          </div>
+
+          <!-- ================= ★★★ 跨平台价差（Steam ↔ 悠悠）· 2027-01-02 新增 =================
+               用户原话：「这个可以做在网站里面，我可以通过在两个平台倒余额赚差价，不断滚大雪球」
+               位置：大盘页（首页）第二张卡（「正在建的」之后、大盘总览之前）——用户的核心战场。
+               ★ 两个方向（成本币种不同，卡顶写死）：
+                 方向 A 悠悠买 → Steam 卖：
+                   成本 = 悠悠价（买入 0 手续费）；收入 = Steam价 × (1−13.04%)（Steam 余额，面值）
+                   netRate A = Steam价 × 0.8696 / 悠悠价 − 1
+                   （折成现金再乘余额折价率；展开行同时给出）
+                 方向 B Steam 余额买 → 悠悠卖：
+                   成本 = Steam价（余额）× 余额折价率（折成人民币）；收入 = 悠悠价 × (1−1.00%)
+                   netRate B = 悠悠价 × 0.99 / (Steam价 × 折价率) − 1
+               ★ 硬纪律（不靠自觉）：
+                 1) 手续费必须扣（Steam 13.04% + 悠悠 1.00% 提现）；免责必须在卡顶、不折叠；
+                 2) 余额折价率 85%~100% 可调，B 实时重算；A 主口径=余额面值，折现口径在展开行；
+                 3) 只收净收益>0；没有就显示 0，不硬凑；
+                 4) 7 天冷却 / 成交概率 / 价格波动未扣，必须写；
+                 5) 不写「稳赚」；复利外推只做算术演示，并写清 5 条假设。
+               数据源：cs-quant/platform_spread.cjs → platform-spread.json（daily [2.1/10] 产出）
+               降级链：拿不到 → 只空这一张卡，其他卡/页签照常。
+               ============================================================ -->
+          <div class="card span-all" id="sec-spread">
+            <div class="sec-head">
+              <h2>跨平台价差（Steam ↔ 悠悠） <span class="ps-live">已扣手续费</span></h2>
+              <span class="sec-sub">方向 A 悠悠买 → Steam 卖 · 方向 B Steam 余额买 → 悠悠卖 · 余额折价率 / 流动性 / 排序可调</span>
+              <span class="r" id="ps-time">加载中…</span>
+            </div>
+            <div class="ps-warn" id="ps-warn">
+              <b>⚠️ 已扣手续费，但这不是「能赚这么多」。</b>
+              已扣 Steam 卖 13.04%（实收 86.96%）+ 悠悠卖 0% + 提现 1.00%（实收 99.00%）。
+              <b>★ 未扣：7 天交易冷却、成交概率、价格波动、滑点、平台风控。</b>
+              <b>★ Steam 余额 ≠ 现金</b>（折价率可调；B 已按折价率折算成本，A 主口径是余额面值，折现金额在展开行里）。
+              <b>★ 这是算术价差，不是保证能成交，更不是稳赚。</b>
+            </div>
+            <div class="ps-ctl" id="ps-ctl">
+              <div class="ps-ctlrow">
+                <label class="ps-ck" for="ps-disc">余额折价率 <b id="ps-disc-val">88%</b></label>
+                <input class="ps-slider" id="ps-disc" type="range" min="85" max="100" step="1" value="88" aria-label="Steam 余额折价率（百分比）">
+                <span class="ps-hint">Steam 余额 1 元 ≈ 现金多少元。调低 = 余额更便宜（B 的折算成本更低）；85%~100%。</span>
+              </div>
+              <div class="ps-ctlrow">
+                <div class="ps-seg dir" id="ps-dir">
+                  <button type="button" data-dir="A" class="on">方向 A：悠悠买 → Steam 卖</button>
+                  <button type="button" data-dir="B">方向 B：Steam 余额买 → 悠悠卖</button>
+                </div>
+                <div class="ps-seg liq" id="ps-liq">
+                  <button type="button" data-liq="loose" class="on">松 ≥50/¥5</button>
+                  <button type="button" data-liq="mid">中 ≥100/¥8</button>
+                  <button type="button" data-liq="strict">严 ≥200/¥10</button>
+                </div>
+                <select class="ps-sel" id="ps-sort" aria-label="排序方式">
+                  <option value="rate">按净收益率</option>
+                  <option value="profit">按单件净赚</option>
+                  <option value="liq">按流动性</option>
+                </select>
+              </div>
+            </div>
+            <p class="ps-hint" style="margin:0 0 8px">公式：<b>A</b> = Steam价 × (1−13.04%) ÷ 悠悠价 − 1（Steam 余额面值）；<b>B</b> = 悠悠价 × (1−1.00%) ÷ (Steam价 × 余额折价率) − 1（人民币）。点任意一行展开三平台价、在售、比值与手续费明细。</p>
+            <div class="ps-nums" id="ps-nums"></div>
+            <div id="ps-box"><div class="skel"><i></i>跨平台价差加载中…（platform-spread.json）</div></div>
+            <p class="ps-foot" id="ps-note">—</p>
+            <div class="ps-snow" id="ps-snow"></div>
           </div>
 
           <!-- ============================================================
@@ -4308,7 +4457,7 @@ function showPage(id){
      它是首页第一张卡，但仍然是懒加载 + 异步 —— 不阻塞首屏其他数字（见 init 里的 setTimeout）。 */
 /* ★ 2026-11-03「系统在学什么」：learning-report.json 只有几 KB，和今日异常同一批下。
    它不参与首屏任何数字，拿不到只空这一块。 */
-  if (pid === 'market'){ ensureBuild(); ensureAnomalies(); ensurePreRally(); ensureLearning(); }
+  if (pid === 'market'){ ensureBuild(); ensureAnomalies(); ensurePreRally(); ensureLearning(); ensureSpread(); }
   /* ★ 2026-10-21 台账 B3：切到「工具」页才下 cs2-news-watch.json（几 KB），首屏不拉 */
   if (pid === 'tools'){ ensureNewsWatch(); }
   /* ★ M15：工具页「段集口径」卡用已加载的 prcData.segmentCaliber 重画一次（不发新请求） */
@@ -11749,6 +11898,344 @@ function renderRentVsSell(){
   box.innerHTML = h || emptyBox('出租 vs 卖出这轮没有可用结论。');
 }
 
+/* ============================================================================
+   ★★ 跨平台价差（Steam ↔ 悠悠）—— 2027-01-02
+   数据源：cs-quant/platform_spread.cjs → platform-spread.json
+   ★ 口径（卡顶/公式行/展开行三处都写死，不靠记忆）：
+       A：悠悠买 → Steam卖；netRate = Steam×(1−13.04%)/悠悠 − 1（Steam 余额面值）；
+          余额折成现金 = 上述收入 × 折价率（展开行显示 netRateCash）。
+       B：Steam余额买 → 悠悠卖；netRate = 悠悠×(1−1.00%)/(Steam×折价率) − 1（人民币）。
+   ★ 实时重算：
+       A 用 dirA（A 主口径=面值，不随折价率变）；
+       B 用 dirB + bExtra（bExtra 是 <88% 才转正的 69 条候选），按当前折价率/门槛重算。
+   ★ 只显示净收益>0；空就是空。未扣 7 天冷却、成交概率、价格波动；不是稳赚。
+   ============================================================================ */
+let psData = null, psState = 'loading', psKick = false, psBound = false, psInit = false;
+let psDir = 'A', psLiq = 'loose', psSort = 'rate', psDisc = 0.88, psLimit = 10, psOpen = '';
+
+function psFeePct(v){ return (v * 100).toFixed(2) + '%'; }
+function psPct(v){
+  if (!Number.isFinite(v)) return '—';
+  return (v >= 0 ? '+' : '') + (v * 100).toFixed(1) + '%';
+}
+function psDistText(d){
+  if (!d || !Number.isFinite(d.p25)) return '—';
+  return 'p25 ' + psPct(d.p25) + ' / 中位 ' + psPct(d.median) + ' / p75 ' + psPct(d.p75);
+}
+function psMedian(arr){
+  const a = arr.filter(Number.isFinite).slice().sort(function(x, y){ return x - y; });
+  if (!a.length) return null;
+  return a[Math.floor(a.length / 2)];
+}
+function psSameItemLoss(fees){ return (1 - fees.s) * (1 - fees.y) - 1; }
+
+function psBind(){
+  if (psBound) return; psBound = true;
+  const disc = $('ps-disc');
+  if (disc) disc.addEventListener('input', function(){
+    const v = Number(disc.value);
+    if (!Number.isFinite(v)) return;
+    psDisc = Math.min(1, Math.max(0.85, v / 100));
+    setText('ps-disc-val', Math.round(psDisc * 100) + '%');
+    psLimit = 10;
+    renderSpread();
+  });
+  const dir = $('ps-dir');
+  if (dir) dir.addEventListener('click', function(e){
+    const b = e.target && e.target.closest ? e.target.closest('button[data-dir]') : null;
+    if (!b) return;
+    psDir = b.getAttribute('data-dir') === 'B' ? 'B' : 'A';
+    Array.prototype.forEach.call(dir.querySelectorAll('button[data-dir]'), function(x){
+      x.classList.toggle('on', x === b);
+    });
+    psLimit = 10; psOpen = '';
+    renderSpread();
+  });
+  const liq = $('ps-liq');
+  if (liq) liq.addEventListener('click', function(e){
+    const b = e.target && e.target.closest ? e.target.closest('button[data-liq]') : null;
+    if (!b) return;
+    psLiq = b.getAttribute('data-liq') || 'loose';
+    Array.prototype.forEach.call(liq.querySelectorAll('button[data-liq]'), function(x){
+      x.classList.toggle('on', x === b);
+    });
+    psLimit = 10; psOpen = '';
+    renderSpread();
+  });
+  const sort = $('ps-sort');
+  if (sort) sort.addEventListener('change', function(){
+    psSort = sort.value || 'rate';
+    psLimit = 10; psOpen = '';
+    renderSpread();
+  });
+  const box = $('ps-box');
+  if (box) {
+    box.addEventListener('click', function(e){
+      const t = e.target;
+      if (!t || !t.closest) return;
+      const retry = t.closest('[data-ps-retry]');
+      if (retry){ psKick = false; psState = 'loading'; psData = null; ensureSpread(); return; }
+      const more = t.closest('[data-ps-more]');
+      if (more){ psLimit += 20; renderSpread(); return; }
+      const row = t.closest('.ps-row');
+      if (row){
+        const key = row.getAttribute('data-key') || '';
+        psOpen = psOpen === key ? '' : key;
+        renderSpread();
+      }
+    });
+    box.addEventListener('keydown', function(e){
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const row = e.target && e.target.closest ? e.target.closest('.ps-row') : null;
+      if (!row) return;
+      e.preventDefault();
+      psOpen = psOpen === row.getAttribute('data-key') ? '' : row.getAttribute('data-key');
+      renderSpread();
+    });
+  }
+}
+
+function ensureSpread(){
+  if (psKick) return;
+  psKick = true;
+  psBind();
+  if (!psData){ psState = 'loading'; renderSpread(); }
+  loadSpread();
+}
+async function loadSpread(){
+  if (!psData){ psState = 'loading'; renderSpread(); }
+  const j = await fetchJSON('./platform-spread.json');
+  if (!j || !Array.isArray(j.dirA) || !Array.isArray(j.dirB) || !j.params){
+    psState = 'fail';
+    renderSpread();
+    return;
+  }
+  psData = j;
+  psState = 'ok';
+  if (!psInit){
+    psInit = true;
+    const p = j.params;
+    if (Number.isFinite(+p.balanceDiscount)) psDisc = +p.balanceDiscount;
+    if (p.defaultLiquidity && (p.filters || {})[p.defaultLiquidity]) psLiq = p.defaultLiquidity;
+    const disc = $('ps-disc');
+    if (disc) disc.value = String(Math.round(psDisc * 100));
+    setText('ps-disc-val', Math.round(psDisc * 100) + '%');
+  }
+  renderSpread();
+  renderSnowball();
+}
+
+function psFilters(){
+  const f = (psData && psData.params && psData.params.filters) || {};
+  return {
+    loose:  f.loose  || { key: 'loose',  label: '松', minListed: 50,  minPrice: 5 },
+    mid:    f.mid    || { key: 'mid',    label: '中', minListed: 100, minPrice: 8 },
+    strict: f.strict || { key: 'strict', label: '严', minListed: 200, minPrice: 10 }
+  };
+}
+function psFees(){
+  const p = (psData && psData.params) || {};
+  return {
+    s: isNum(p.steamFee) ? p.steamFee : 0.1304,
+    y: isNum(p.yyFee) ? p.yyFee : 0.01
+  };
+}
+function psRateOf(p, dir, d){
+  const fees = psFees();
+  if (dir === 'A'){
+    const face = p.steam.price * (1 - fees.s) / p.yyyp.price - 1;
+    const cash = p.steam.price * (1 - fees.s) * d / p.yyyp.price - 1;
+    return { face: face, cash: cash, rate: face, unitProfit: p.steam.price * (1 - fees.s) - p.yyyp.price };
+  }
+  const face = p.yyyp.price * (1 - fees.y) / p.steam.price - 1;
+  const cash = p.yyyp.price * (1 - fees.y) / (p.steam.price * d) - 1;
+  return { face: face, cash: cash, rate: cash, unitProfit: p.yyyp.price * (1 - fees.y) - p.steam.price * d };
+}
+function psKey(p){ return String(p.gid) + '|' + String(p.name); }
+function psRows(dir){
+  const f = psFilters()[psLiq] || psFilters().loose;
+  const src = dir === 'A'
+    ? (psData.dirA || [])
+    : ((psData.dirB || []).concat(psData.bExtra || []));
+  const out = [];
+  for (let i = 0; i < src.length; i++){
+    const p = src[i];
+    if (!p || !p.yyyp || !p.steam) continue;
+    if (!(p.yyyp.listed >= f.minListed && p.steam.listed >= f.minListed &&
+          p.yyyp.price >= f.minPrice && p.steam.price >= f.minPrice)) continue;
+    const r = psRateOf(p, dir, psDisc);
+    if (!(r.rate > 0)) continue;
+    out.push({ p: p, r: r });
+  }
+  out.sort(function(a, b){
+    if (psSort === 'profit') return (b.r.unitProfit - a.r.unitProfit) || (b.r.rate - a.r.rate);
+    if (psSort === 'liq') return ((b.p.liquidity || 0) - (a.p.liquidity || 0)) || (b.r.rate - a.r.rate);
+    return (b.r.rate - a.r.rate) || (b.r.unitProfit - a.r.unitProfit);
+  });
+  return out;
+}
+
+function psDetailHTML(p, r){
+  const fees = psFees(), isA = psDir === 'A';
+  const yy = p.yyyp, st = p.steam, bf = p.buff || {};
+  const dPct = Math.round(psDisc * 100) + '%';
+  const ratio = isNum(p.ratio) ? p.ratio : st.price / yy.price;
+  const pct = isNum(p.ratioPct) ? Math.round(p.ratioPct * 100) + '%' : '—';
+  const same = psSameItemLoss(fees);
+  let h = '<div class="ps-det"><div class="ps-detgrid">';
+  h += '<div class="ps-detbox"><span class="t">三平台（在售 / 累计在售）</span>' +
+    'BUFF ' + (isNum(bf.price) ? money(bf.price) : '—') + ' / ' + (isNum(bf.listed) ? bf.listed : '—') + '<br>' +
+    '悠悠 ' + money(yy.price) + ' / ' + yy.listed + '<br>' +
+    'Steam ' + money(st.price) + ' / ' + st.listed + '</div>';
+  h += '<div class="ps-detbox"><span class="t">成本 / 收入（单件）</span>' +
+    (isA
+      ? '成本：悠悠 ' + money(yy.price) + '（买入 0 手续费）<br>' +
+        '收入：Steam ' + money(st.price) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(st.price * (1 - fees.s)) + ' Steam 余额<br>' +
+        '折成现金：× ' + dPct + ' = ' + money(st.price * (1 - fees.s) * psDisc)
+      : '成本：Steam ' + money(st.price) + ' 余额 × ' + dPct + ' = ' + money(st.price * psDisc) + ' 人民币<br>' +
+        '收入：悠悠 ' + money(yy.price) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(yy.price * (1 - fees.y)) + ' 人民币') +
+    '</div>';
+  h += '<div class="ps-detbox"><span class="t">价差与估值</span>' +
+    'Steam/悠悠 比值 <b>' + ratio.toFixed(3) + '</b>（全池分位 ' + pct + '）<br>' +
+    '悠悠在售市值 <b>' + money0(yy.price * yy.listed) + '</b><br>' +
+    (isA
+      ? '净收益（余额面值）<b class="pos">' + psPct(r.rate) + '</b>；折现金额 <b>' + psPct(r.cash) + '</b><br>'
+      : '净收益（人民币）<b class="pos">' + psPct(r.rate) + '</b>；余额面值 <b>' + psPct(r.face) + '</b><br>') +
+    '单件净赚 <b>' + money(r.unitProfit, true) + '</b>' + (isA ? '（Steam 余额）' : '（人民币）') +
+    '</div></div>';
+  h += '<div class="ps-math">' + (isA
+    ? '公式：成本 = 悠悠 ' + money(yy.price) + '；收入 = Steam ' + money(st.price) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(st.price * (1 - fees.s)) + '（Steam 余额面值）；净收益 = 收入 ÷ 成本 − 1 = ' + psPct(r.rate) + '。折现 = 收入 × ' + dPct + ' = ' + money(st.price * (1 - fees.s) * psDisc) + '。'
+    : '公式：成本 = Steam ' + money(st.price) + ' × 余额折价率 ' + dPct + ' = ' + money(st.price * psDisc) + '（人民币）；收入 = 悠悠 ' + money(yy.price) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(yy.price * (1 - fees.y)) + '；净收益 = 收入 ÷ 成本 − 1 = ' + psPct(r.rate) + '。'
+  ) + '<br>★ 未扣：7 天交易冷却、成交概率、价格波动、滑点。★ 同品 A→B 来回倒 = ' + psPct(same) +
+    '（余额折价率约掉）；正收益必须靠「高比值 A × 低比值 B」的不同品配对。</div></div>';
+  return h;
+}
+
+function renderSpread(){
+  const nums = $('ps-nums'), box = $('ps-box');
+  if (!box) return;
+  if (psState === 'loading' && !psData){
+    if (nums) nums.innerHTML = '';
+    box.innerHTML = skelBox('跨平台价差加载中…（platform-spread.json）');
+    return;
+  }
+  if (psState === 'fail' || !psData){
+    if (nums) nums.innerHTML = '';
+    setText('ps-time', '未生成 / 拉取失败');
+    box.innerHTML = emptyBox('platform-spread.json 还没生成（或线上还没发布）。<br>电脑上跑 <code>node cs-quant/platform_spread.cjs</code> 产出；其他卡片 / 页签不受影响。') +
+      '<div style="margin-top:8px"><button type="button" class="ps-more" data-ps-retry="1">重新拉取 platform-spread.json</button></div>';
+    return;
+  }
+
+  const src = psData.source || {};
+  setText('ps-time', '行情 ' + (src.updatedAtText || '—') + ' · 生成 ' + (psData.atText || '—'));
+  const fees = psFees();
+  const liq = psFilters()[psLiq] || psFilters().loose;
+  const rows = psRows(psDir);
+  const total = rows.length;
+  const show = Math.min(psLimit, total);
+  const med = psMedian(rows.map(function(x){ return x.r.rate; }));
+  const summary = psData.summary || {};
+  const byLiq = (summary.byLiquidity || {})[psLiq] || {};
+  const poolN = isNum(byLiq.pool) ? byLiq.pool : (isNum(summary.poolCount) ? summary.poolCount : null);
+  const ratioMed = isNum(summary.medianRatio) ? summary.medianRatio : null;
+  const dPct = Math.round(psDisc * 100) + '%';
+
+  if (nums){
+    nums.innerHTML =
+      '<span class="ps-pill good">当前方向盈利 <b>' + total + '</b> 品</span>' +
+      '<span class="ps-pill">流动性池 <b>' + (poolN == null ? '—' : poolN) + '</b> 品（' + esc(liq.label || psLiq) + '：在售≥' + liq.minListed + ' / 价≥¥' + liq.minPrice + '）</span>' +
+      '<span class="ps-pill">净收益中位（当前筛选）<b>' + (med == null ? '—' : psPct(med)) + '</b></span>' +
+      '<span class="ps-pill">Steam/悠悠 中位比值 <b>' + (ratioMed == null ? '—' : ratioMed.toFixed(3)) + '</b></span>' +
+      '<span class="ps-pill">折价率 <b>' + dPct + '</b></span>' +
+      '<span class="ps-pill">口径 <b>' + (psDir === 'A' ? 'Steam 余额面值' : '人民币（余额已折价）') + '</b></span>';
+  }
+
+  let h = '';
+  h += '<div class="ps-hint" style="margin:0 0 7px"><b>方向 ' + psDir + '：</b>' +
+    (psDir === 'A'
+      ? '悠悠买 → Steam 卖；净收益 = Steam 余额面值（折现 × ' + dPct + ' 见展开行）。'
+      : 'Steam 余额买 → 悠悠卖；净收益 = 人民币（成本已把 Steam 余额按 ' + dPct + ' 折价）。') +
+    ' 按当前参数实时重算。</div>';
+  if (!total){
+    h += '<div class="ps-empty">当前流动性门槛与折价率下，<b>没有净收益 &gt; 0 的品</b>（不硬凑、不拿负收益充数）。<br>' +
+      '把折价率调低 / 流动性调到「松」再试；或等下一轮行情。</div>';
+    box.innerHTML = h;
+    return;
+  }
+  h += '<div class="ps-head"><div>#</div><div>品名</div><div>悠悠</div><div>Steam</div><div>净收益</div><div>' +
+    (psDir === 'A' ? '单件净赚（余）' : '单件净赚（CNY）') + '</div><div>在售 悠/S</div></div>';
+  for (let i = 0; i < show; i++){
+    const x = rows[i], p = x.p, r = x.r, key = psKey(p);
+    const open = psOpen === key;
+    h += '<div class="ps-row" role="button" tabindex="0" data-key="' + esc(key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+      '<div class="rk">' + (i + 1) + '</div>' +
+      '<div class="nm">' + esc(String(p.name || '—')) +
+        '<span class="ps-px">悠 ' + money(p.yyyp.price) + ' · S ' + money(p.steam.price) +
+        ' · 净赚 ' + money(r.unitProfit, true) + '</span></div>' +
+      '<div class="c c-yy">' + money(p.yyyp.price) + '</div>' +
+      '<div class="c c-st">' + money(p.steam.price) + '</div>' +
+      '<div class="c c-rate pos">' + psPct(r.rate) + '</div>' +
+      '<div class="c c-pf">' + money(r.unitProfit, true) + '</div>' +
+      '<div class="c c-liq">' + p.yyyp.listed + ' / ' + p.steam.listed + '</div>' +
+      '</div>';
+    if (open) h += psDetailHTML(p, r);
+  }
+  if (total > show){
+    h += '<button type="button" class="ps-more" data-ps-more="1">再显示 ' + Math.min(20, total - show) + ' 条（当前共 ' + total + ' 条）</button>';
+  }
+  box.innerHTML = h;
+  const note = $('ps-note');
+  if (note && psData.note) note.textContent = String(psData.note);
+}
+
+function renderSnowball(){
+  const box = $('ps-snow');
+  if (!box || !psData) return;
+  const sb = psData.snowball;
+  if (!sb || !sb.singleLeg || !sb.fullCycle) { box.innerHTML = ''; return; }
+  const A = sb.singleLeg.A || {}, B = sb.singleLeg.B || {};
+  const fc = sb.fullCycle, cp = sb.compounding || {};
+  const same = isNum(fc.sameItem) ? fc.sameItem : -0.139;
+  let h = '<h3>滚动雪球：先看单轮分布，不要直接看复利</h3>';
+  h += '<p><b>单边一轮（一次买入→卖出，7 天冷却）净收益分布</b>（默认折价率 88% 的快照，已扣手续费）：<br>' +
+    'A（Steam 余额面值）：' + psDistText(A.all) + '（全池）；正收益品：' + psDistText(A.positive) + '<br>' +
+    'B（人民币，余额已折价）：' + psDistText(B.all) + '（全池）；正收益品：' + psDistText(B.positive) + '</p>';
+  h += '<p><b>完整 A→B 往返 = 2 个 7 天冷却 = 14 天，一年最多 26 轮</b>（52 是单边轮次，币种一半余额一半人民币，不能直接拿单边收益率复利）。' +
+    '<span class="bad">同品来回倒固定为 ' + psPct(same) + '</span>（比值和余额折价率都约掉），正收益只能来自「高比值 A × 低比值 B」的不同品配对。</p>';
+  const md = fc.medianAll || {};
+  if (isNum(md.cycle)){
+    h += '<p>全池中位配对（仅算术）：A 面值中位 ' + psPct(md.aFaceMedian) + ' × B 面值中位 ' + psPct(md.bFaceMedian) +
+      ' → 往返 <b class="bad">' + psPct(md.cycle) + '</b>。' + esc(String(md.note || '')) + '</p>';
+  }
+  if (isNum(fc.sameItem)){
+    h += '<p>' + esc(String(fc.discountNote || '')) + '</p>';
+  }
+  const assumptions = Array.isArray(cp.assumptions) ? cp.assumptions : [];
+  const scenarios = Array.isArray(cp.scenarios) ? cp.scenarios : [];
+  h += '<details><summary>复利外推（纯算术演示，不是收益预测；点开看 5 条假设）</summary>';
+  if (cp.warning) h += '<p class="bad">' + esc(String(cp.warning)) + '</p>';
+  if (assumptions.length){
+    h += '<ol class="ps-ass">' + assumptions.map(function(x){ return '<li>' + esc(String(x)) + '</li>'; }).join('') + '</ol>';
+  }
+  if (scenarios.length){
+    const cols = scenarios[0].cycles || [];
+    h += '<div class="ps-scroll" style="margin-top:8px"><table class="ps-tbl"><thead><tr><th>假设每【完整往返】净收益</th>' +
+      cols.map(function(c){ return '<th>' + c.cycles + ' 轮后</th>'; }).join('') + '</tr></thead><tbody>';
+    scenarios.forEach(function(s){
+      h += '<tr><td>' + psPct(s.assumedCycleNetRate) + '</td>' +
+        (s.cycles || []).map(function(c){
+          return '<td>×' + Number(c.multiple).toFixed(2) + '（' + psPct(c.net) + '）</td>';
+        }).join('') + '</tr>';
+    });
+    h += '</tbody></table></div>';
+    h += '<p>按完整往返（14 天）一年最多 26 轮计，4 轮≈2 个月、13 轮≈半年、26 轮≈一年。轮数越多、假设收益率越高，数字越大也越不可信。</p>';
+  }
+  if (cp.note) h += '<p>' + esc(String(cp.note)) + '</p>';
+  h += '</details>';
+  box.innerHTML = h;
+}
+
 /* =====================================================================
    12) 初始化
    ===================================================================== */
@@ -11928,7 +12415,7 @@ initHealthBadge();                /* 数据新鲜度徽标：读 health.json，�
      再异步拉它。这样"包体不拖首屏"与"落地页零点击可见"两条同时成立。
      只有本次会话就停在大盘页时才自动拉；停在其他页签时等切过去（showPage 里触发）。 */
   if (((state && state.settings && state.settings.tab) || 'market') === 'market'){
-    setTimeout(function(){ ensureBuild(); ensureAnomalies(); ensurePreRally(); ensureLearning(); }, 60);
+    setTimeout(function(){ ensureBuild(); ensureAnomalies(); ensurePreRally(); ensureLearning(); ensureSpread(); }, 60);
   }
 
   /* 行情库懒加载：只有「本次会话已经下过一次」才从 IndexedDB 装回来（0 下载、瞬时可用）。
