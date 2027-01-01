@@ -12145,7 +12145,7 @@ function renderSpread(){
     nums.innerHTML =
       '<span class="ps-pill good">当前方向盈利 <b>' + total + '</b> 品</span>' +
       '<span class="ps-pill">流动性池 <b>' + (poolN == null ? '—' : poolN) + '</b> 品（' + esc(liq.label || psLiq) + '：在售≥' + liq.minListed + ' / 价≥¥' + liq.minPrice + '）</span>' +
-      '<span class="ps-pill">净收益中位（当前筛选）<b>' + (med == null ? '—' : psPct(med)) + '</b></span>' +
+      '<span class="ps-pill">正收益品净收益中位 <b>' + (med == null ? '—' : psPct(med)) + '</b></span>' +
       '<span class="ps-pill">Steam/悠悠 中位比值（松门槛池）<b>' + (ratioMed == null ? '—' : ratioMed.toFixed(3)) + '</b>' +
         (isNum(summary.medianRatioAll) ? ' · 全池 ' + summary.medianRatioAll.toFixed(3) : '') + '</span>' +
       '<span class="ps-pill">折价率 <b>' + dPct + '</b></span>' +
