@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798648342016,
- "atText": "2026/12/31 00:32:22",
+ "at": 1798801692083,
+ "atText": "2027/1/1 19:08:12",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -1359,21 +1359,21 @@
   "sourceNote": "历史 = csqaq 官方日线；最新 = 自建（分时/实时快照）。两者标签口径一致（见 spec.note）"
  },
  "live": {
-  "date": "2026-12-30",
-  "atText": "2026/12/31 00:30:03",
-  "n": 2112
+  "date": "2027-01-01",
+  "atText": "2027/1/1 19:05:49",
+  "n": 2110
  },
- "lagDays": 1,
- "extraLagDays": 0,
- "lagDaysTrue": 1,
- "extraLagTrue": 0,
- "level": "ok",
- "timeLevel": "ok",
+ "lagDays": 3,
+ "extraLagDays": 1,
+ "lagDaysTrue": 2,
+ "extraLagTrue": 1,
+ "level": "warn",
+ "timeLevel": "warn",
  "conflictLevel": "bad",
  "levelBasis": "extraLagDays",
  "levelNote": "自建日线与官方差异台账 level=bad（56 个品 >5%，这是口径/数据质量维度，不影响时效判定）",
- "expectedBarsLatest": "2026-12-28",
- "expectedBarsTrueDay": "2026-12-30",
+ "expectedBarsLatest": "2026-12-30",
+ "expectedBarsTrueDay": "2026-12-31",
  "downstreamStale": true,
  "staleFiles": [
   {
@@ -1399,7 +1399,7 @@
    "asOf": "2026-12-29",
    "via": "asOfSeries",
    "asOfDate": "2026-12-29",
-   "generatedAt": "2026/12/31 00:32:20",
+   "generatedAt": "2027/1/1 19:05:19",
    "basedOnBars": "2026-12-29",
    "staleVsBars": false
   },
@@ -1535,7 +1535,7 @@
   ],
   "atText": "2026/12/30 22:45:31"
  },
- "message": "官方日线标签 2026-12-29（= UTC+8 交易日 2026-12-30） → 生效最新 2026-12-29 = UTC+8 交易日 2026-12-30；自建日线覆盖 79 天（已补到 2026-12-30，追加 0 天）；⚠️ 自建日线与官方差异台账 level=bad（56 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
+ "message": "⚠️ 数据只到 2026-12-30，比源端能给的（2026-12-31）落后 1 天；另有 1 份结论文件仍用更旧的日线；自建日线覆盖 79 天（已补到 2026-12-30，追加 0 天）；自建日线与官方差异台账 level=bad（56 个品 >5%，这是口径/数据质量维度，不影响时效判定），请勿据此下单",
  "conflictText": "⚠️ 自建日线与 csqaq 官方有 56 个品差异 >5%，请确认口径",
  "alarm": {
   "level": "bad",
