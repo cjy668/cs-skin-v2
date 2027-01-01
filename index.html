@@ -2143,6 +2143,20 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
 .ps-warn{font-size:12.5px;line-height:1.7;color:#ffd9a8;background:rgba(255,197,49,.075);
   border:1px solid rgba(255,197,49,.34);border-radius:10px;padding:8px 10px;margin:0 0 10px;overflow-wrap:anywhere}
 .ps-warn b{color:var(--yellow)}
+/* ★ 2027-01-02：复核区（用户点名的品，不按盈利门槛过滤） */
+.ps-focus{margin:0 0 9px;border:1px solid var(--line);border-radius:10px;background:var(--field);padding:8px 10px;
+  font-size:11.5px;color:var(--muted);line-height:1.65;overflow-wrap:anywhere}
+.ps-focus h4{margin:0 0 4px;font-size:12px;color:var(--text)}
+.ps-focus .frow{padding:5px 0;border-top:1px dashed var(--line)}
+.ps-focus .frow:first-of-type{border-top:0}
+.ps-focus b{color:var(--text)}
+.ps-focus .fneg{color:#ffb4a8}
+.ps-focus .fpos{color:var(--green)}
+.ps-focus em{display:block;font-style:normal;color:var(--dim);font-size:11px;margin-top:1px}
+/* ★ 2027-01-02：价格时效条（卡顶，数据时间 >30 分钟黄 / >2 小时红）。不折叠。 */
+.ps-stale{font-size:12.5px;line-height:1.65;border-radius:10px;padding:8px 10px;margin:0 0 10px;overflow-wrap:anywhere;font-weight:700}
+.ps-stale.warn{color:#ffe08a;background:rgba(255,197,49,.13);border:1px solid rgba(255,197,49,.55)}
+.ps-stale.bad{color:#ffc2b8;background:rgba(255,86,86,.16);border:1px solid rgba(255,86,86,.6)}
 .ps-ctl{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:9px 10px;margin:0 0 10px;min-width:0}
 .ps-ctlrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;min-width:0}
 .ps-ctlrow+.ps-ctlrow{margin-top:8px}
@@ -2370,7 +2384,8 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
                  3) 只收净收益>0；没有就显示 0，不硬凑；
                  4) 7 天冷却 / 成交概率 / 价格波动未扣，必须写；
                  5) 不写「稳赚」；复利外推只做算术演示，并写清 5 条假设。
-               数据源：cs-quant/platform_spread.cjs → platform-spread.json（daily [2.1/10] 产出）
+               数据源：cs-quant/platform_spread.cjs → platform-spread.json（daily [2.1/10] 产出，
+                       ★ 2027-01-02 起价格来自 spread-live.json：fast_refresh 每 3 分钟刷三平台价）
                降级链：拿不到 → 只空这一张卡，其他卡/页签照常。
                ============================================================ -->
           <div class="card span-all" id="sec-spread">
@@ -2379,6 +2394,8 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
               <span class="sec-sub">方向 A 悠悠买 → Steam 卖 · 方向 B Steam 余额买 → 悠悠卖 · 余额折价率 / 流动性 / 排序可调</span>
               <span class="r" id="ps-time">加载中…</span>
             </div>
+            <!-- ★ 2027-01-02：数据时间 + 过时警告（>30 分钟黄 / >2 小时红）。空/正常时 hidden，不占高度。 -->
+            <div class="ps-stale" id="ps-stale" hidden></div>
             <div class="ps-warn" id="ps-warn">
               <b>⚠️ 已扣手续费，但这不是「能赚这么多」。</b>
               已扣 Steam 卖 13.04%（实收 86.96%）+ 悠悠卖 0% + 提现 1.00%（实收 99.00%）。
@@ -2411,6 +2428,8 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
             </div>
             <p class="ps-hint" style="margin:0 0 8px">公式：<b>A</b> = Steam价 × (1−13.04%) ÷ 悠悠价 − 1（Steam 余额面值）；<b>B</b> = 悠悠价 × (1−1.00%) ÷ (Steam价 × 余额折价率) − 1（人民币）。点任意一行展开三平台价、在售、比值与手续费明细。</p>
             <div class="ps-nums" id="ps-nums"></div>
+            <!-- ★ 2027-01-02 复核区：用户点名的品（data/_spread-focus.json），按同一份实时价重算、不按盈利门槛过滤 -->
+            <div class="ps-focus" id="ps-focus" hidden></div>
             <div id="ps-box"><div class="skel"><i></i>跨平台价差加载中…（platform-spread.json）</div></div>
             <p class="ps-foot" id="ps-note">—</p>
             <div class="ps-snow" id="ps-snow"></div>
@@ -11901,6 +11920,8 @@ function renderRentVsSell(){
 /* ============================================================================
    ★★ 跨平台价差（Steam ↔ 悠悠）—— 2027-01-02
    数据源：cs-quant/platform_spread.cjs → platform-spread.json
+          ★ 价格来自 spread-live.json（fast_refresh 每 3 分钟刷三平台在售价/在售量）；
+            卡顶显示「数据时间 + 距今 X 分钟」，>30 分钟黄、>2 小时红（见 psApplyAge）。
    ★ 口径（卡顶/公式行/展开行三处都写死，不靠记忆）：
        A：悠悠买 → Steam卖；netRate = Steam×(1−13.04%)/悠悠 − 1（Steam 余额面值）；
           余额折成现金 = 上述收入 × 折价率（展开行显示 netRateCash）。
@@ -11912,6 +11933,7 @@ function renderRentVsSell(){
    ============================================================================ */
 let psData = null, psState = 'loading', psKick = false, psBound = false, psInit = false;
 let psDir = 'A', psLiq = 'loose', psSort = 'rate', psDisc = 0.88, psLimit = 10, psOpen = '';
+let psAgeTimer = 0;   /* 每分钟刷新一次「距今 X 分钟」与过时警告（不重绘表格） */
 
 function psFeePct(v){ return (v * 100).toFixed(2) + '%'; }
 function psPct(v){
@@ -11931,6 +11953,7 @@ function psSameItemLoss(fees){ return (1 - fees.s) * (1 - fees.y) - 1; }
 
 function psBind(){
   if (psBound) return; psBound = true;
+  if (!psAgeTimer) psAgeTimer = setInterval(function(){ if (psData) psApplyAge(); }, 60000);
   const disc = $('ps-disc');
   if (disc) disc.addEventListener('input', function(){
     const v = Number(disc.value);
@@ -12096,7 +12119,7 @@ function psDetailHTML(p, r){
         '收入：悠悠 ' + money(yy.price) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(yy.price * (1 - fees.y)) + ' 人民币') +
     '</div>';
   h += '<div class="ps-detbox"><span class="t">价差与估值</span>' +
-    'Steam/悠悠 比值 <b>' + ratio.toFixed(3) + '</b>（全池分位 ' + pct + '）<br>' +
+    'Steam/悠悠 比值 <b>' + ratio.toFixed(3) + '</b>（刷新池分位 ' + pct + '）<br>' +
     '悠悠在售市值 <b>' + money0(yy.price * yy.listed) + '</b><br>' +
     (isA
       ? '净收益（余额面值）<b class="pos">' + psPct(r.rate) + '</b>；折现金额 <b>' + psPct(r.cash) + '</b><br>'
@@ -12108,6 +12131,81 @@ function psDetailHTML(p, r){
     : '公式：成本 = Steam ' + money(st.price) + ' × 余额折价率 ' + dPct + ' = ' + money(st.price * psDisc) + '（人民币）；收入 = 悠悠 ' + money(yy.price) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(yy.price * (1 - fees.y)) + '；净收益 = 收入 ÷ 成本 − 1 = ' + psPct(r.rate) + '。'
   ) + '<br>★ 未扣：7 天交易冷却、成交概率、价格波动、滑点。★ 同品 A→B 来回倒 = ' + psPct(same) +
     '（余额折价率约掉）；正收益必须靠「高比值 A × 低比值 B」的不同品配对。</div></div>';
+  return h;
+}
+
+/* ★★ 2027-01-02 价格时效：数据时间取自 source.updatedAt（= 参与出结论的价格里最旧一行的取价时刻）。
+   卡顶显示「数据时间：YYYY-MM-DD HH:mm:ss（X 分钟前）」；>30 分钟黄、>2 小时红。
+   阈值从 platform-spread.json 的 params/freshness 读，前端不另写死。 */
+function psAgeText(t){
+  if (!Number.isFinite(t) || t <= 0) return '时间未知';
+  const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+  if (m < 1) return '刚刚';
+  if (m < 60) return m + ' 分钟前';
+  const h = Math.floor(m / 60), r = m % 60;
+  return h + ' 小时' + (r ? (' ' + r + ' 分钟') : '') + '前';
+}
+function psDataAt(){
+  if (!psData) return 0;
+  const s = psData.source || {}, f = psData.freshness || {};
+  const t = Number(s.updatedAt || f.dataAt || psData.at || 0);
+  return t > 0 ? t : 0;
+}
+function psApplyAge(){
+  const bar = $('ps-stale'), tm = $('ps-time');
+  if (!psData){ if (bar){ bar.hidden = true; bar.textContent = ''; } return; }
+  const s = psData.source || {}, f = psData.freshness || {}, p = psData.params || {};
+  const t = psDataAt();
+  const label = s.updatedAtText || f.dataAtText || psData.atText || '—';
+  if (tm) tm.textContent = '数据时间 ' + label + (t ? '（' + psAgeText(t) + '）' : '（时间未知）');
+  if (!bar) return;
+  if (!t){ bar.hidden = true; bar.textContent = ''; return; }
+  const mins = (Date.now() - t) / 60000;
+  const warnN = Number(p.staleWarnMin || f.warnAfterMin || 30);
+  const badN = Number(p.staleBadMin || f.badAfterMin || 120);
+  if (mins > badN){
+    bar.hidden = false;
+    bar.className = 'ps-stale bad';
+    bar.textContent = '⚠️ 数据严重过时：数据时间 ' + label + '（距今 ' + psAgeText(t) + '），请勿据此操作。';
+  } else if (mins > warnN){
+    bar.hidden = false;
+    bar.className = 'ps-stale warn';
+    bar.textContent = '⚠️ 价格可能已过时：数据时间 ' + label + '（距今 ' + psAgeText(t) + '）。';
+  } else {
+    bar.hidden = true;
+    bar.textContent = '';
+  }
+}
+
+/* ★ 复核区：用户点名的品。用同一份实时价 + 当前折价率实时重算，并写清为什么没进盈利榜。 */
+function psFocusHTML(){
+  const list = (psData && psData.focus) || [];
+  if (!list.length) return '';
+  let h = '<h4>复核（不按盈利门槛 · 同一份实时价）</h4>';
+  for (let i = 0; i < list.length; i++){
+    const f = list[i];
+    if (!f || !f.found){
+      h += '<div class="frow"><b>gid ' + esc(String((f && f.gid) || '?')) + '</b><em>' + esc(String((f && f.reason) || '未找到')) + '</em></div>';
+      continue;
+    }
+    const rA = psRateOf(f, 'A', psDisc), rB = psRateOf(f, 'B', psDisc);
+    const thr = f.liquidityPass || {};
+    const why = [];
+    if (!thr.loose) why.push('未过松门槛：悠悠在售 ' + f.yyyp.listed + ' / Steam 在售 ' + f.steam.listed + '（要求两边都 ≥50）');
+    if (f.inDirA) why.push('在方向 A 盈利榜内');
+    if (f.inDirB) why.push('在方向 B 盈利榜内');
+    if (!f.inDirA && !f.inDirB){
+      if (rA.rate <= 0 && rB.rate <= 0) why.push('当前折价率下 A / B 净收益都 ≤0');
+      else if (!thr.loose) why.push('净收益虽为正，流动性不达标 → 不入盈利榜');
+      else why.push('当前折价率下不在 B 的 85% 候选内');
+    }
+    h += '<div class="frow"><b>' + esc(String(f.name || '—')) + '</b> · 悠 ' + money(f.yyyp.price) + ' / Steam ' + money(f.steam.price) +
+      (f.buff && isNum(f.buff.price) ? ' / BUFF ' + money(f.buff.price) : '') +
+      (f.steamBuy && isNum(f.steamBuy.price) ? ' · Steam 求购 ' + money(f.steamBuy.price) + '（' + esc(String(f.steamBuy.atText || '时间未知')) + '）' : '') +
+      ' · <span class="' + (rA.rate > 0 ? 'fpos' : 'fneg') + '">A ' + psPct(rA.rate) + '</span>' +
+      ' · <span class="' + (rB.rate > 0 ? 'fpos' : 'fneg') + '">B(' + Math.round(psDisc * 100) + '%) ' + psPct(rB.rate) + '</span>' +
+      '<em>' + esc(why.join('；')) + '</em></div>';
+  }
   return h;
 }
 
@@ -12128,7 +12226,8 @@ function renderPlatformSpread(){
   }
 
   const src = psData.source || {};
-  setText('ps-time', '行情 ' + (src.updatedAtText || '—') + ' · 生成 ' + (psData.atText || '—'));
+  const cov = src.coverage || {};
+  psApplyAge();   /* ★ 卡顶「数据时间 + 距今 X 分钟」+ 过时警告（>30 分钟黄 / >2 小时红） */
   const fees = psFees();
   const liq = psFilters()[psLiq] || psFilters().loose;
   const rows = psRows(psDir);
@@ -12149,7 +12248,19 @@ function renderPlatformSpread(){
       '<span class="ps-pill">Steam/悠悠 中位比值（松门槛池）<b>' + (ratioMed == null ? '—' : ratioMed.toFixed(3)) + '</b>' +
         (isNum(summary.medianRatioAll) ? ' · 全池 ' + summary.medianRatioAll.toFixed(3) : '') + '</span>' +
       '<span class="ps-pill">折价率 <b>' + dPct + '</b></span>' +
-      '<span class="ps-pill">口径 <b>' + (psDir === 'A' ? 'Steam 余额面值' : '人民币（余额已折价）') + '</b></span>';
+      '<span class="ps-pill">口径 <b>' + (psDir === 'A' ? 'Steam 余额面值' : '人民币（余额已折价）') + '</b></span>' +
+      '<span class="ps-pill">价格来源 <b>' + (src.priceSource === 'spread-live' ? '3 分钟实时刷' : '全量快照（非实时）') + '</b>' +
+        (cov.pool != null ? (' · 入表 <b>' + cov.pool + '</b> 品') : '') +
+        (cov.staleSkipped ? (' · 剔除过期 <b>' + cov.staleSkipped + '</b>') : '') +
+        (cov.noTimestampSkipped ? (' · 无时间 <b>' + cov.noTimestampSkipped + '</b>') : '') + '</span>';
+  }
+
+  /* ★ 复核区（用户点名的品）：即使没有盈利品也要显示，所以放在 !total 早退之前 */
+  const fbox = $('ps-focus');
+  if (fbox){
+    const fh = psFocusHTML();
+    fbox.innerHTML = fh;
+    fbox.hidden = !fh;
   }
 
   let h = '';
