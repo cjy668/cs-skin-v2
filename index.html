@@ -2169,6 +2169,7 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
   font:inherit;font-size:12px;font-weight:700;line-height:1.35;border-radius:8px;padding:7px 9px;min-height:36px;cursor:pointer;white-space:normal}
 .ps-seg button.on{background:var(--cyan);color:#0b1017;font-weight:800}
 .ps-seg.dir{flex:1 1 330px}
+.ps-seg.mode{flex:1 1 100%}
 .ps-seg.liq{flex:0 1 auto;margin-left:auto}
 .ps-sel{-webkit-appearance:none;appearance:none;background:var(--card);color:var(--text);border:1px solid var(--line);
   border-radius:10px;padding:7px 10px;font:inherit;font-size:12px;min-height:36px;max-width:100%}
@@ -2228,7 +2229,7 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
   .ps-row .c-rate{font-size:12px}
   .ps-px{display:block;font-size:10.5px;color:var(--dim);font-weight:400;margin-top:2px;white-space:normal;line-height:1.45}
   .ps-detgrid{grid-template-columns:1fr}
-  .ps-seg.dir,.ps-seg.liq{flex-basis:100%;margin-left:0}
+  .ps-seg.dir,.ps-seg.liq,.ps-seg.mode{flex-basis:100%;margin-left:0}
   .ps-seg button{flex:1 1 0;padding:7px 5px;font-size:11.5px}
   .ps-sel{flex:1 1 100%}
   .ps-snow table{font-size:11px}
@@ -2391,7 +2392,7 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
           <div class="card span-all" id="sec-spread">
             <div class="sec-head">
               <h2>跨平台价差（Steam ↔ 悠悠） <span class="ps-live">已扣手续费</span></h2>
-              <span class="sec-sub">方向 A 悠悠买 → Steam 卖 · 方向 B Steam 余额买 → 悠悠卖 · 余额折价率 / 流动性 / 排序可调</span>
+              <span class="sec-sub">★ 默认现实口径（买在售 → 砸求购，立刻成交） · 可切挂单口径（等在售价）对比 · 余额折价率 / 流动性 / 排序可调</span>
               <span class="r" id="ps-time">加载中…</span>
             </div>
             <!-- ★ 2027-01-02：数据时间 + 过时警告（>30 分钟黄 / >2 小时红）。空/正常时 hidden，不占高度。 -->
@@ -2410,6 +2411,13 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
                 <span class="ps-hint">Steam 余额 1 元 ≈ 现金多少元。调低 = 余额更便宜（B 的折算成本更低）；85%~100%。</span>
               </div>
               <div class="ps-ctlrow">
+                <div class="ps-seg mode" id="ps-mode">
+                  <button type="button" data-mode="bid" class="on">现实口径：砸求购（几秒成交）</button>
+                  <button type="button" data-mode="ask">挂单口径：等在售价（可能几天不成交）</button>
+                </div>
+                <span class="ps-hint"><b>口径区别：</b>挂单口径 = 挂在在售价等别人买（可能几天不成交）；现实口径（砸求购）= 直接砸对方求购单（几秒成交，但价更差）。</span>
+              </div>
+              <div class="ps-ctlrow">
                 <div class="ps-seg dir" id="ps-dir">
                   <button type="button" data-dir="A" class="on">方向 A：悠悠买 → Steam 卖</button>
                   <button type="button" data-dir="B">方向 B：Steam 余额买 → 悠悠卖</button>
@@ -2426,7 +2434,7 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
                 </select>
               </div>
             </div>
-            <p class="ps-hint" style="margin:0 0 8px">公式：<b>A</b> = Steam价 × (1−13.04%) ÷ 悠悠价 − 1（Steam 余额面值）；<b>B</b> = 悠悠价 × (1−1.00%) ÷ (Steam价 × 余额折价率) − 1（人民币）。点任意一行展开三平台价、在售、比值与手续费明细。</p>
+            <p class="ps-hint" style="margin:0 0 8px"><b>现实口径（默认）：</b><b>A</b> = Steam求购价 × (1−13.04%) ÷ 悠悠在售价 − 1；<b>B</b> = 悠悠求购价 × (1−1.00%) ÷ (Steam在售价 × 余额折价率) − 1。<br><b>挂单口径（旧）：</b>A = Steam在售价 × (1−13.04%) ÷ 悠悠在售价 − 1；B = 悠悠在售价 × (1−1.00%) ÷ (Steam在售价 × 余额折价率) − 1。点任意一行展开成本（ask）/ 收入（bid）/ 手续费 / 数据时间。</p>
             <div class="ps-nums" id="ps-nums"></div>
             <!-- ★ 2027-01-02 复核区：用户点名的品（data/_spread-focus.json），按同一份实时价重算、不按盈利门槛过滤 -->
             <div class="ps-focus" id="ps-focus" hidden></div>
@@ -11933,6 +11941,7 @@ function renderRentVsSell(){
    ============================================================================ */
 let psData = null, psState = 'loading', psKick = false, psBound = false, psInit = false;
 let psDir = 'A', psLiq = 'loose', psSort = 'rate', psDisc = 0.88, psLimit = 10, psOpen = '';
+let psMode = 'bid';   /* ★ 2027-01-02：bid = 现实口径（砸求购，立刻成交，默认）；ask = 挂单口径（等在售价） */
 let psAgeTimer = 0;   /* 每分钟刷新一次「距今 X 分钟」与过时警告（不重绘表格） */
 
 function psFeePct(v){ return (v * 100).toFixed(2) + '%'; }
@@ -11962,6 +11971,18 @@ function psBind(){
     setText('ps-disc-val', Math.round(psDisc * 100) + '%');
     psLimit = 10;
     renderPlatformSpread();
+  });
+  const mode = $('ps-mode');
+  if (mode) mode.addEventListener('click', function(e){
+    const b = e.target && e.target.closest ? e.target.closest('button[data-mode]') : null;
+    if (!b) return;
+    psMode = b.getAttribute('data-mode') === 'ask' ? 'ask' : 'bid';
+    Array.prototype.forEach.call(mode.querySelectorAll('button[data-mode]'), function(x){
+      x.classList.toggle('on', x === b);
+    });
+    psLimit = 10; psOpen = '';
+    renderPlatformSpread();
+    renderPlatformSnowball();
   });
   const dir = $('ps-dir');
   if (dir) dir.addEventListener('click', function(e){
@@ -12040,9 +12061,14 @@ async function loadSpread(){
     const p = j.params;
     if (Number.isFinite(+p.balanceDiscount)) psDisc = +p.balanceDiscount;
     if (p.defaultLiquidity && (p.filters || {})[p.defaultLiquidity]) psLiq = p.defaultLiquidity;
+    if (p.calibers && p.calibers.default) psMode = p.calibers.default === 'ask' ? 'ask' : 'bid';
     const disc = $('ps-disc');
     if (disc) disc.value = String(Math.round(psDisc * 100));
     setText('ps-disc-val', Math.round(psDisc * 100) + '%');
+    const mseg = $('ps-mode');
+    if (mseg) Array.prototype.forEach.call(mseg.querySelectorAll('button[data-mode]'), function(x){
+      x.classList.toggle('on', x.getAttribute('data-mode') === psMode);
+    });
   }
   renderPlatformSpread();
   renderPlatformSnowball();
@@ -12074,20 +12100,45 @@ function psRateOf(p, dir, d){
   const cash = p.yyyp.price * (1 - fees.y) / (p.steam.price * d) - 1;
   return { face: face, cash: cash, rate: cash, unitProfit: p.yyyp.price * (1 - fees.y) - p.steam.price * d };
 }
+/* ★ 2027-01-02 现实口径（砸求购）：成本 = 买入平台在售价；收入 = 卖出平台（或对方平台）求购价 × 手续费 */
+function psRealRateOf(p, dir){
+  const fees = psFees();
+  if (!p) return null;
+  if (dir === 'A'){
+    const b = p.steamBid;
+    if (!b || !isNum(b.price) || !(b.price > 0)) return null;
+    const cost = p.yyyp.price;
+    const income = b.price * (1 - fees.s);
+    const face = income / cost - 1;
+    const cash = income * psDisc / cost - 1;
+    return { cost: cost, income: income, rate: face, face: face, cash: cash, unitProfit: income - cost };
+  }
+  const b = p.yyypBid;
+  if (!b || !isNum(b.price) || !(b.price > 0)) return null;
+  const cost = p.steam.price * psDisc;
+  const income = b.price * (1 - fees.y);
+  const rate = income / cost - 1;
+  return { cost: cost, income: income, rate: rate, face: income / p.steam.price - 1, unitProfit: income - cost };
+}
 function psKey(p){ return String(p.gid) + '|' + String(p.name); }
 function psRows(dir){
   const f = psFilters()[psLiq] || psFilters().loose;
-  const src = dir === 'A'
-    ? (psData.dirA || [])
-    : ((psData.dirB || []).concat(psData.bExtra || []));
+  const real = psMode === 'bid';
+  const src = real
+    ? (dir === 'A'
+      ? (psData.dirAR || [])
+      : ((psData.dirBR || []).concat(psData.brExtra || [])))
+    : (dir === 'A'
+      ? (psData.dirA || [])
+      : ((psData.dirB || []).concat(psData.bExtra || [])));
   const out = [];
   for (let i = 0; i < src.length; i++){
     const p = src[i];
     if (!p || !p.yyyp || !p.steam) continue;
     if (!(p.yyyp.listed >= f.minListed && p.steam.listed >= f.minListed &&
           p.yyyp.price >= f.minPrice && p.steam.price >= f.minPrice)) continue;
-    const r = psRateOf(p, dir, psDisc);
-    if (!(r.rate > 0)) continue;
+    const r = real ? psRealRateOf(p, dir) : psRateOf(p, dir, psDisc);
+    if (!r || !(r.rate > 0)) continue;
     out.push({ p: p, r: r });
   }
   out.sort(function(a, b){
@@ -12098,7 +12149,46 @@ function psRows(dir){
   return out;
 }
 
+/* ★ 2027-01-02 现实口径（砸求购）展开行：成本 ask / 收入 bid / 手续费 / 数据时间 */
+function psRealDetailHTML(p, r){
+  const fees = psFees(), isA = psDir === 'A';
+  const yy = p.yyyp, st = p.steam, bf = p.buff || {};
+  const sb = p.steamBid || null, yb = p.yyypBid || null;
+  const dPct = Math.round(psDisc * 100) + '%';
+  const ratio = isNum(p.ratio) ? p.ratio : st.price / yy.price;
+  const same = psSameItemLoss(fees);
+  const tgt = isA ? sb : yb;
+  let h = '<div class="ps-det"><div class="ps-detgrid">';
+  h += '<div class="ps-detbox"><span class="t">盘口（在售 / 求购）</span>' +
+    'BUFF 在售 ' + (isNum(bf.price) ? money(bf.price) : '—') + ' / ' + (isNum(bf.listed) ? bf.listed : '—') + '<br>' +
+    '悠悠 在售 ' + money(yy.price) + ' / ' + yy.listed + ' · 求购 ' + (yb ? money(yb.price) : '—') + ' / ' + (yb ? yb.qty : '—') + '<br>' +
+    'Steam 在售 ' + money(st.price) + ' / ' + st.listed + ' · 求购 ' + (sb ? money(sb.price) : '—') + ' / ' + (sb ? sb.qty : '—') +
+    '</div>';
+  h += '<div class="ps-detbox"><span class="t">成本（ask）/ 收入（bid）</span>' +
+    (isA
+      ? '成本：悠悠在售 ' + money(r.cost || yy.price) + '（买入 0 手续费）<br>' +
+        '收入：Steam求购 ' + money(sb ? sb.price : NaN) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(r.income) + ' Steam 余额<br>' +
+        '折成现金：× ' + dPct + ' = ' + money(r.income * psDisc)
+      : '成本：Steam在售 ' + money(st.price) + ' × ' + dPct + ' = ' + money(r.cost) + ' 人民币<br>' +
+        '收入：悠悠求购 ' + money(yb ? yb.price : NaN) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(r.income) + ' 人民币') +
+    '</div>';
+  h += '<div class="ps-detbox"><span class="t">价差与数据时间</span>' +
+    '净收益 <b class="' + (r.rate > 0 ? 'pos' : 'neg') + '">' + psPct(r.rate) + '</b> · 单件净赚 <b>' + money(r.unitProfit, true) + '</b><br>' +
+    '目标求购量（立刻可砸） <b>' + (tgt ? tgt.qty : '—') + '</b> 件<br>' +
+    'ask 时间：' + (p.askAt ? esc(new Date(p.askAt).toLocaleString('zh-CN')) : '—') + '<br>' +
+    'bid 时间：' + (tgt ? esc(tgt.atText || '—') : '—') + '<br>' +
+    'Steam/悠悠 在售比值 <b>' + ratio.toFixed(3) + '</b>' +
+    '</div></div>';
+  h += '<div class="ps-math">' + (isA
+    ? '★ 现实口径 A：成本 = 悠悠在售 ' + money(yy.price) + '；收入 = Steam求购 ' + money(sb ? sb.price : NaN) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(r.income) + '；净收益 = ' + psPct(r.rate) + '。直接砸 Steam 求购单，几秒成交（以当时有买盘为限）。'
+    : '★ 现实口径 B：成本 = Steam在售 ' + money(st.price) + ' × 余额折价率 ' + dPct + ' = ' + money(r.cost) + '；收入 = 悠悠求购 ' + money(yb ? yb.price : NaN) + ' × (1 − ' + psFeePct(fees.y) + ') = ' + money(r.income) + '；净收益 = ' + psPct(r.rate) + '。直接砸悠悠求购单，几秒成交。') +
+    '<br>★ 手续费已扣；未扣 7 天交易冷却、成交概率、价格波动、滑点。★ 同品 A→B 来回倒 = ' + psPct(same) + '。' +
+    '求购价来自 csqaq 官方接口，拿不到不显示（不估算）。</div></div>';
+  return h;
+}
+
 function psDetailHTML(p, r){
+  if (psMode === 'bid') return psRealDetailHTML(p, r);
   const fees = psFees(), isA = psDir === 'A';
   const yy = p.yyyp, st = p.steam, bf = p.buff || {};
   const dPct = Math.round(psDisc * 100) + '%';
@@ -12147,6 +12237,13 @@ function psAgeText(t){
 }
 function psDataAt(){
   if (!psData) return 0;
+  if (psMode === 'bid'){
+    const r = psData.real || {};
+    const rs = r.source || {}, rf = r.freshness || {};
+    const rt = Number(rs.updatedAt || rf.dataAt || 0);
+    if (rt > 0) return rt;
+    return 0;   /* 现实口径缺数据时间就显示「时间未知」，绝不拿挂单口径的时间冒充 */
+  }
   const s = psData.source || {}, f = psData.freshness || {};
   const t = Number(s.updatedAt || f.dataAt || psData.at || 0);
   return t > 0 ? t : 0;
@@ -12154,10 +12251,15 @@ function psDataAt(){
 function psApplyAge(){
   const bar = $('ps-stale'), tm = $('ps-time');
   if (!psData){ if (bar){ bar.hidden = true; bar.textContent = ''; } return; }
-  const s = psData.source || {}, f = psData.freshness || {}, p = psData.params || {};
+  const realMode = psMode === 'bid';
+  const p = psData.params || {};
+  const real = psData.real || {};
+  const s = realMode ? (real.source || {}) : (psData.source || {});
+  const f = realMode ? (real.freshness || {}) : (psData.freshness || {});
   const t = psDataAt();
-  const label = s.updatedAtText || f.dataAtText || psData.atText || '—';
-  if (tm) tm.textContent = '数据时间 ' + label + (t ? '（' + psAgeText(t) + '）' : '（时间未知）');
+  const label = s.updatedAtText || f.dataAtText || (realMode ? '—' : (psData.atText || '—'));
+  const prefix = realMode ? '现实口径（砸求购）数据时间 ' : '挂单口径数据时间 ';
+  if (tm) tm.textContent = prefix + label + (t ? '（' + psAgeText(t) + '）' : '（时间未知）');
   if (!bar) return;
   if (!t){ bar.hidden = true; bar.textContent = ''; return; }
   const mins = (Date.now() - t) / 60000;
@@ -12166,11 +12268,11 @@ function psApplyAge(){
   if (mins > badN){
     bar.hidden = false;
     bar.className = 'ps-stale bad';
-    bar.textContent = '⚠️ 数据严重过时：数据时间 ' + label + '（距今 ' + psAgeText(t) + '），请勿据此操作。';
+    bar.textContent = '⚠️ 数据严重过时：' + prefix + label + '（距今 ' + psAgeText(t) + '），请勿据此操作。';
   } else if (mins > warnN){
     bar.hidden = false;
     bar.className = 'ps-stale warn';
-    bar.textContent = '⚠️ 价格可能已过时：数据时间 ' + label + '（距今 ' + psAgeText(t) + '）。';
+    bar.textContent = '⚠️ 价格可能已过时：' + prefix + label + '（距今 ' + psAgeText(t) + '）。';
   } else {
     bar.hidden = true;
     bar.textContent = '';
@@ -12181,7 +12283,7 @@ function psApplyAge(){
 function psFocusHTML(){
   const list = (psData && psData.focus) || [];
   if (!list.length) return '';
-  let h = '<h4>复核（不按盈利门槛 · 同一份实时价）</h4>';
+  let h = '<h4>复核（不按盈利门槛 · 同一份实时价 · 含现实口径砸求购）</h4>';
   for (let i = 0; i < list.length; i++){
     const f = list[i];
     if (!f || !f.found){
@@ -12199,11 +12301,17 @@ function psFocusHTML(){
       else if (!thr.loose) why.push('净收益虽为正，流动性不达标 → 不入盈利榜');
       else why.push('当前折价率下不在 B 的 85% 候选内');
     }
+    const realA = isNum(f.netRateAR) ? f.netRateAR : null;
+    const realB = isNum(f.netRateBR) ? f.netRateBR : null;
     h += '<div class="frow"><b>' + esc(String(f.name || '—')) + '</b> · 悠 ' + money(f.yyyp.price) + ' / Steam ' + money(f.steam.price) +
       (f.buff && isNum(f.buff.price) ? ' / BUFF ' + money(f.buff.price) : '') +
-      (f.steamBuy && isNum(f.steamBuy.price) ? ' · Steam 求购 ' + money(f.steamBuy.price) + '（' + esc(String(f.steamBuy.atText || '时间未知')) + '）' : '') +
-      ' · <span class="' + (rA.rate > 0 ? 'fpos' : 'fneg') + '">A ' + psPct(rA.rate) + '</span>' +
-      ' · <span class="' + (rB.rate > 0 ? 'fpos' : 'fneg') + '">B(' + Math.round(psDisc * 100) + '%) ' + psPct(rB.rate) + '</span>' +
+      ' · 求购：悠 ' + (f.yyypBid && isNum(f.yyypBid.price) ? money(f.yyypBid.price) : '—') +
+      ' / Steam ' + (f.steamBid && isNum(f.steamBid.price) ? money(f.steamBid.price) : (f.steamBuy && isNum(f.steamBuy.price) ? money(f.steamBuy.price) : '—')) +
+      (f.realDataAtText ? ('（' + esc(String(f.realDataAtText)) + '）') : '') +
+      ' · <span class="' + (rA.rate > 0 ? 'fpos' : 'fneg') + '">挂单A ' + psPct(rA.rate) + '</span>' +
+      ' · <span class="' + (rB.rate > 0 ? 'fpos' : 'fneg') + '">挂单B(' + Math.round(psDisc * 100) + '%) ' + psPct(rB.rate) + '</span>' +
+      ' · <span class="' + (realA > 0 ? 'fpos' : 'fneg') + '">现实A ' + (realA == null ? '—' : psPct(realA)) + '</span>' +
+      ' · <span class="' + (realB > 0 ? 'fpos' : 'fneg') + '">现实B(' + Math.round(psDisc * 100) + '%) ' + (realB == null ? '—' : psPct(realB)) + '</span>' +
       '<em>' + esc(why.join('；')) + '</em></div>';
   }
   return h;
@@ -12240,19 +12348,35 @@ function renderPlatformSpread(){
   const ratioMed = isNum(summary.medianRatio) ? summary.medianRatio : null;
   const dPct = Math.round(psDisc * 100) + '%';
 
+  const realMode = psMode === 'bid';
+  const realMeta = psData.real || {};
+  const realCov = realMeta.coverage || {};
+  const cmp = realMeta.compare || {};
   if (nums){
-    nums.innerHTML =
-      '<span class="ps-pill good">当前方向盈利 <b>' + total + '</b> 品</span>' +
+    let pill = '<span class="ps-pill good">当前方向盈利 <b>' + total + '</b> 品</span>' +
       '<span class="ps-pill">流动性池 <b>' + (poolN == null ? '—' : poolN) + '</b> 品（' + esc(liq.label || psLiq) + '：在售≥' + liq.minListed + ' / 价≥¥' + liq.minPrice + '）</span>' +
       '<span class="ps-pill">正收益品净收益中位 <b>' + (med == null ? '—' : psPct(med)) + '</b></span>' +
       '<span class="ps-pill">Steam/悠悠 中位比值（松门槛池）<b>' + (ratioMed == null ? '—' : ratioMed.toFixed(3)) + '</b>' +
         (isNum(summary.medianRatioAll) ? ' · 全池 ' + summary.medianRatioAll.toFixed(3) : '') + '</span>' +
       '<span class="ps-pill">折价率 <b>' + dPct + '</b></span>' +
-      '<span class="ps-pill">口径 <b>' + (psDir === 'A' ? 'Steam 余额面值' : '人民币（余额已折价）') + '</b></span>' +
-      '<span class="ps-pill">价格来源 <b>' + (src.priceSource === 'spread-live' ? '3 分钟实时刷' : '全量快照（非实时）') + '</b>' +
+      '<span class="ps-pill">口径 <b>' + (realMode ? '现实（砸求购，立刻成交）' : '挂单（等在售价）') + '</b></span>';
+    if (realMode){
+      pill += '<span class="ps-pill">求购价覆盖 <b>' + (realCov.bidWithinAge == null ? '—' : realCov.bidWithinAge) + '/' +
+        (realCov.pool == null ? '—' : realCov.pool) + '</b> 池' +
+        ((realCov.steamBidExcludedDirty || realCov.yyypBidExcludedDirty)
+          ? (' · 坏腿剔除 S' + realCov.steamBidExcludedDirty + '/Y' + realCov.yyypBidExcludedDirty) : '') + '</span>';
+      pill += '<span class="ps-pill">bid 数据时间 <b>' + esc(String((realMeta.dataTime && realMeta.dataTime.bidUpdatedAtText) || '—')) + '</b></span>';
+      const c = psDir === 'A' ? cmp.A : cmp.B;
+      if (psLiq === 'loose' && c){
+        pill += '<span class="ps-pill">挂单 ' + psDir + ' → 现实 ' + psDir + ' <b>' + c.oldPositive + ' → ' + c.newPositive + '</b> 品（松门槛）</span>';
+      }
+    }
+    pill += '<span class="ps-pill">价格来源 <b>' +
+      (realMode ? ('在售 ' + (src.priceSource === 'spread-live' ? '3 分钟实时' : '全量快照') + ' · 求购 批量榜单') : (src.priceSource === 'spread-live' ? '3 分钟实时刷' : '全量快照（非实时）')) + '</b>' +
         (cov.pool != null ? (' · 入表 <b>' + cov.pool + '</b> 品') : '') +
         (cov.staleSkipped ? (' · 剔除过期 <b>' + cov.staleSkipped + '</b>') : '') +
         (cov.noTimestampSkipped ? (' · 无时间 <b>' + cov.noTimestampSkipped + '</b>') : '') + '</span>';
+    nums.innerHTML = pill;
   }
 
   /* ★ 复核区（用户点名的品）：即使没有盈利品也要显示，所以放在 !total 早退之前 */
@@ -12264,32 +12388,44 @@ function renderPlatformSpread(){
   }
 
   let h = '';
-  h += '<div class="ps-hint" style="margin:0 0 7px"><b>方向 ' + psDir + '：</b>' +
-    (psDir === 'A'
-      ? '悠悠买 → Steam 卖；净收益 = Steam 余额面值（折现 × ' + dPct + ' 见展开行）。'
-      : 'Steam 余额买 → 悠悠卖；净收益 = 人民币（成本已把 Steam 余额按 ' + dPct + ' 折价）。') +
+  h += '<div class="ps-hint" style="margin:0 0 7px"><b>' + (realMode ? '现实口径（砸求购）' : '挂单口径（等在售价）') + ' 方向 ' + psDir + '：</b>' +
+    (realMode
+      ? (psDir === 'A'
+        ? '悠悠买在售 → Steam 砸求购；成本 = 悠悠在售价，收入 = Steam求购价 × (1−13.04%)（余额面值，折现 × ' + dPct + ' 见展开行）。'
+        : 'Steam 买在售 → 悠悠砸求购；成本 = Steam在售价 × ' + dPct + '，收入 = 悠悠求购价 × (1−1.00%)。')
+      : (psDir === 'A'
+        ? '悠悠买 → Steam 卖（挂在在售价，等别人买）；净收益 = Steam 余额面值（折现 × ' + dPct + ' 见展开行）。'
+        : 'Steam 余额买 → 悠悠卖（挂在在售价，等别人买）；净收益 = 人民币（成本已把 Steam 余额按 ' + dPct + ' 折价）。')) +
     ' 按当前参数实时重算。</div>';
   if (!total){
-    h += '<div class="ps-empty">当前流动性门槛与折价率下，<b>没有净收益 &gt; 0 的品</b>（不硬凑、不拿负收益充数）。<br>' +
-      '把折价率调低 / 流动性调到「松」再试；或等下一轮行情。</div>';
+    h += '<div class="ps-empty">' + (realMode
+      ? '当前门槛与折价率下，现实口径（砸求购）<b>没有净收益 &gt; 0 的品</b>（不硬凑；求购价取不到或被同平台 bid&gt;ask 脏数据剔除的品不列入）。<br>可切到「挂单口径」看旧口径对比；或把折价率调低 / 流动性调到「松」再试。'
+      : '当前流动性门槛与折价率下，<b>没有净收益 &gt; 0 的品</b>（不硬凑、不拿负收益充数）。<br>把折价率调低 / 流动性调到「松」再试；或等下一轮行情。') +
+      '</div>';
     box.innerHTML = h;
     return;
   }
-  h += '<div class="ps-head"><div>#</div><div>品名</div><div>悠悠</div><div>Steam</div><div>净收益</div><div>' +
+  const col1 = realMode ? (psDir === 'A' ? '悠悠在售(成本)' : 'Steam在售(成本)') : '悠悠';
+  const col2 = realMode ? (psDir === 'A' ? 'Steam求购(收入)' : '悠悠求购(收入)') : 'Steam';
+  h += '<div class="ps-head"><div>#</div><div>品名</div><div>' + col1 + '</div><div>' + col2 + '</div><div>净收益</div><div>' +
     (psDir === 'A' ? '单件净赚（余）' : '单件净赚（CNY）') + '</div><div>在售 悠/S</div></div>';
   for (let i = 0; i < show; i++){
     const x = rows[i], p = x.p, r = x.r, key = psKey(p);
     const open = psOpen === key;
+    const targetBid = realMode ? (psDir === 'A' ? p.steamBid : p.yyypBid) : null;
+    const c1 = realMode ? (psDir === 'A' ? p.yyyp.price : p.steam.price) : p.yyyp.price;
+    const c2 = realMode ? (targetBid ? targetBid.price : NaN) : p.steam.price;
     h += '<div class="ps-row" role="button" tabindex="0" data-key="' + esc(key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
       '<div class="rk">' + (i + 1) + '</div>' +
       '<div class="nm">' + esc(String(p.name || '—')) +
-        '<span class="ps-px">悠 ' + money(p.yyyp.price) + ' · S ' + money(p.steam.price) +
-        ' · 净赚 ' + money(r.unitProfit, true) + '</span></div>' +
-      '<div class="c c-yy">' + money(p.yyyp.price) + '</div>' +
-      '<div class="c c-st">' + money(p.steam.price) + '</div>' +
+        '<span class="ps-px">' + (realMode
+          ? ('成本 ' + money(c1) + ' · 收入 ' + money(c2) + ' · 净赚 ' + money(r.unitProfit, true) + ' · 买盘 ' + (targetBid ? targetBid.qty : '—'))
+          : ('悠 ' + money(p.yyyp.price) + ' · S ' + money(p.steam.price) + ' · 净赚 ' + money(r.unitProfit, true))) + '</span></div>' +
+      '<div class="c c-yy">' + money(c1) + '</div>' +
+      '<div class="c c-st">' + money(c2) + '</div>' +
       '<div class="c c-rate pos">' + psPct(r.rate) + '</div>' +
       '<div class="c c-pf">' + money(r.unitProfit, true) + '</div>' +
-      '<div class="c c-liq">' + p.yyyp.listed + ' / ' + p.steam.listed + '</div>' +
+      '<div class="c c-liq">' + p.yyyp.listed + ' / ' + p.steam.listed + (realMode ? ('<br>买盘 ' + (targetBid ? targetBid.qty : '—')) : '') + '</div>' +
       '</div>';
     if (open) h += psDetailHTML(p, r);
   }
@@ -12309,7 +12445,9 @@ function renderPlatformSnowball(){
   const A = sb.singleLeg.A || {}, B = sb.singleLeg.B || {};
   const fc = sb.fullCycle, cp = sb.compounding || {};
   const same = isNum(fc.sameItem) ? fc.sameItem : -0.139;
-  let h = '<h3>滚动雪球：先看单轮分布，不要直接看复利</h3>';
+  let h = '<h3>滚动雪球：先看单轮分布，不要直接看复利</h3>' +
+    '<p class="ps-hint"><b>★ 这一块是【挂单口径】（等在售价）的算术演示，不是现实口径（砸求购）。</b>' +
+    '现实口径（买在售 → 砸求购）利润更少，见上方切到「现实口径」的榜单；不要把两套口径的收益率混着复利。</p>';
   h += '<p><b>单边一轮（一次买入→卖出，7 天冷却）净收益分布</b>（默认折价率 88% 的快照，已扣手续费）：<br>' +
     'A（Steam 余额面值）：' + psDistText(A.all) + '（全池）；正收益品：' + psDistText(A.positive) + '<br>' +
     'B（人民币，余额已折价）：' + psDistText(B.all) + '（全池）；正收益品：' + psDistText(B.positive) + '</p>';
