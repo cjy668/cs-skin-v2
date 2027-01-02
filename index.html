@@ -12220,7 +12220,7 @@ function renderFullB(){
     '★ 总可赚是【按当前最优一口价全额成交】的算术上界，不是稳赚；未扣 7 天交易冷却、成交概率、价格波动、滑点、平台风控。' +
     '量能不足的品仍按算术值展示，但可能买不到/卖不掉。</p>';
   h += '<p class="ps-hint">数据时间 ' + esc(String(j.atText || '—')) + ' · 全量名单 = market.json ' + fmtNum(s.universe, 0) +
-    ' 品 · 求购价 = rank-buy-full（全站 53 页，未编造）· 复核 = A/B 榜前 10 + 复核品 + 本榜前 10（单品接口）。' +
+    ' 品 · 求购价 = rank-buy-full（全站 53 页，未编造）· 复核 = A/B 榜前 10 + 复核品（必做）· 本榜前 10（尽力，429 限流时可能不完整），均走单品接口。' +
     ' 本区块按 ' + Math.round(((j.params && j.params.discount) || 0.88) * 100) + '% 折价率快照（不随上方滑块变化；换折价率要重跑 spread_full_b.cjs --discount=...）。' +
     (cmp.oldRealBList != null ? ' 对比：旧现实口径 B 榜（松门槛两平台在售≥50）当前 ' + cmp.oldRealBList + ' 个。' : '') + '</p>';
   box.innerHTML = h;
