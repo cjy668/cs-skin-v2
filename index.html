@@ -2222,6 +2222,22 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
 .ps-tbl td:last-child,.ps-tbl th:last-child{text-align:left;white-space:normal}
 .ps-tbl thead th{color:var(--dim);font-weight:600}
 .ps-foot{font-size:11.5px;color:var(--dim);line-height:1.65;margin:8px 0 0;overflow-wrap:anywhere}
+/* ★ 2027-01-02 任务①：求购价复核徽章（单品接口 vs 榜单） */
+.ps-vf{display:inline-block;font-size:10px;font-weight:800;line-height:1.55;border-radius:6px;padding:0 5px;margin-left:4px;vertical-align:middle;white-space:nowrap}
+.ps-vf.ok{color:#8ef0c0;background:rgba(46,204,113,.12);border:1px solid rgba(46,204,113,.45)}
+.ps-vf.bad{color:#ffc2b8;background:rgba(255,86,86,.14);border:1px solid rgba(255,86,86,.55)}
+.ps-vf.na{color:#9aa7b4;background:rgba(154,167,180,.1);border:1px solid rgba(154,167,180,.35)}
+/* ★ 2027-01-02 任务②：全量 B 搜索区块（22,248 品） */
+.ps-fullb{margin:12px 0 0;border-top:1px dashed var(--line);padding-top:10px;min-width:0}
+.ps-fullb h3{font-size:13px;margin:0 0 5px;color:var(--text)}
+.ps-fullb .ps-hint{margin:4px 0}
+.fb-sum{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 8px;min-width:0}
+.fb-tbl{min-width:720px}
+.fb-tbl td:nth-child(2){text-align:left;white-space:normal;min-width:160px}
+.fb-tbl .fb-sub{display:block;color:var(--dim);font-size:10.5px;font-weight:400;line-height:1.4;margin-top:1px;white-space:normal}
+.fb-tbl .pos{color:var(--green)}
+.fb-tbl .neg{color:#ffb4a8}
+.fb-flag{display:inline-block;margin-left:4px;font-size:10px;font-weight:800;color:#ffd58a;background:rgba(255,197,49,.12);border:1px solid rgba(255,197,49,.45);border-radius:6px;padding:0 5px;white-space:nowrap}
 @media(max-width:760px){
   .ps-head{display:none}
   .ps-row{grid-template-columns:22px minmax(0,1fr) 66px 78px;gap:4px 6px;padding:7px 4px}
@@ -2439,6 +2455,8 @@ details.tcard>summary.tsum .tr{margin-left:auto;font-size:12px;color:var(--dim);
             <!-- ★ 2027-01-02 复核区：用户点名的品（data/_spread-focus.json），按同一份实时价重算、不按盈利门槛过滤 -->
             <div class="ps-focus" id="ps-focus" hidden></div>
             <div id="ps-box"><div class="skel"><i></i>跨平台价差加载中…（platform-spread.json）</div></div>
+            <!-- ★ 2027-01-02 任务②：全量 B 搜索（22,248 品）· 数据源 spread-full-b.json -->
+            <div class="ps-fullb" id="ps-fullb"><div class="skel"><i></i>全量 B 搜索加载中…（spread-full-b.json）</div></div>
             <p class="ps-foot" id="ps-note">—</p>
             <div class="ps-snow" id="ps-snow"></div>
           </div>
@@ -11943,11 +11961,48 @@ let psData = null, psState = 'loading', psKick = false, psBound = false, psInit 
 let psDir = 'A', psLiq = 'loose', psSort = 'rate', psDisc = 0.88, psLimit = 10, psOpen = '';
 let psMode = 'bid';   /* ★ 2027-01-02：bid = 现实口径（砸求购，立刻成交，默认）；ask = 挂单口径（等在售价） */
 let psAgeTimer = 0;   /* 每分钟刷新一次「距今 X 分钟」与过时警告（不重绘表格） */
+/* ★ 2027-01-02 任务②：全量 B 搜索（22,248 品，spread-full-b.json） */
+let psFullB = null, psFbState = 'idle', psFbSort = 'total';
 
 function psFeePct(v){ return (v * 100).toFixed(2) + '%'; }
 function psPct(v){
   if (!Number.isFinite(v)) return '—';
   return (v >= 0 ? '+' : '') + (v * 100).toFixed(1) + '%';
+}
+/* ★ 2027-01-02 任务①：求购价复核徽章/说明（platform-spread.json 的 bidVerify / spread-full-b.json 的 bidVerify） */
+function psVerifyBadge(v){
+  if (!v) return '';
+  const rs = Number.isFinite(v.rankBid) ? money(v.rankBid) : '—';
+  const vs = Number.isFinite(v.verifiedBid) ? money(v.verifiedBid) : '—';
+  const dp = Number.isFinite(v.diffPct) ? (Number(v.diffPct).toFixed(2) + '%') : '—';
+  const tm = v.verifiedAtText ? (' · 单品时间 ' + v.verifiedAtText) : '';
+  if (v.verdict === '一致'){
+    return '<span class="ps-vf ok" title="求购价复核：榜单 ' + esc(rs) + ' / 单品 ' + esc(vs) +
+      '，差 ' + esc(dp) + '（≤5%，一致）' + esc(tm) + '">已复核</span>';
+  }
+  if (v.verdict === '已复核'){
+    return '<span class="ps-vf bad" title="求购价复核：榜单 ' + esc(rs) + ' → 单品 ' + esc(vs) +
+      '，差 ' + esc(dp) + '（>5%，已以单品接口为准）' + esc(tm) + '">已复核·不一致</span>';
+  }
+  if (v.verdict === '未取到'){
+    return '<span class="ps-vf na" title="单品接口没取到，保留榜单值' + esc(tm) + '">复核未取到</span>';
+  }
+  if (v.verdict === '仅单品'){
+    return '<span class="ps-vf na" title="榜单没有求购价，单品接口 ' + esc(vs) + '">仅单品</span>';
+  }
+  return '';
+}
+function psVerifyNote(v){
+  if (!v) return '';
+  const rs = Number.isFinite(v.rankBid) ? money(v.rankBid) : '—';
+  const vs = Number.isFinite(v.verifiedBid) ? money(v.verifiedBid) : '—';
+  const dp = Number.isFinite(v.diffPct) ? (Number(v.diffPct).toFixed(2) + '%') : '—';
+  const tm = v.verifiedAtText ? ('，单品时间 ' + v.verifiedAtText) : '';
+  if (v.verdict === '一致') return '<span class="ps-vf ok">已复核</span> 榜单 ' + rs + ' / 单品 ' + vs + '，差 ' + dp + '（≤5%）' + tm;
+  if (v.verdict === '已复核') return '<span class="ps-vf bad">已复核·不一致</span> 榜单 ' + rs + ' → 单品 ' + vs + '，差 ' + dp + '（>5%，已以单品接口为准）' + tm;
+  if (v.verdict === '未取到') return '<span class="ps-vf na">复核未取到</span> 单品接口没返回有效末点，保留榜单值' + tm;
+  if (v.verdict === '仅单品') return '<span class="ps-vf na">仅单品</span> 榜单没有求购价，单品接口 ' + vs;
+  return '';
 }
 function psDistText(d){
   if (!d || !Number.isFinite(d.p25)) return '—';
@@ -12037,6 +12092,16 @@ function psBind(){
       renderPlatformSpread();
     });
   }
+  /* ★ 全量 B 搜索：排序切换 + 失败重试（事件委托，不随重绘丢绑定） */
+  const fbbox = $('ps-fullb');
+  if (fbbox) fbbox.addEventListener('click', function(e){
+    const t = e.target;
+    if (!t || !t.closest) return;
+    const sbtn = t.closest('button[data-fb-sort]');
+    if (sbtn){ psFbSort = sbtn.getAttribute('data-fb-sort') || 'total'; renderFullB(); return; }
+    const rbtn = t.closest('[data-fb-retry]');
+    if (rbtn){ psFbState = 'idle'; psFullB = null; loadFullB(); }
+  });
 }
 
 function ensureSpread(){
@@ -12045,6 +12110,7 @@ function ensureSpread(){
   psBind();
   if (!psData){ psState = 'loading'; renderPlatformSpread(); }
   loadSpread();
+  ensureFullB();
 }
 async function loadSpread(){
   if (!psData){ psState = 'loading'; renderPlatformSpread(); }
@@ -12072,6 +12138,91 @@ async function loadSpread(){
   }
   renderPlatformSpread();
   renderPlatformSnowball();
+}
+
+/* ============================================================================
+   ★ 2027-01-02 任务②：全量 B 搜索（22,248 品）· 数据源 spread-full-b.json
+   - 每行显示 Steam在售量 / 悠悠求购量 / 可成交量 / 单件净赚 / 总可赚 / 净收益率；
+   - 量能不足（Steam在售<5 或 悠悠求购<5）单独标徽章；
+   - 按总可赚 / 按单件净收益率 / 按可成交量 三种排序；只显示 Top15。
+   ============================================================================ */
+async function loadFullB(){
+  if (psFbState === 'loading') return;
+  psFbState = 'loading';
+  renderFullB();
+  const j = await fetchJSON('./spread-full-b.json');
+  if (!j || !Array.isArray(j.topByTotal) || !j.summary){
+    psFbState = 'fail'; psFullB = null; renderFullB(); return;
+  }
+  psFullB = j; psFbState = 'ok';
+  renderFullB();
+}
+function ensureFullB(){
+  if (psFbState === 'idle' || psFbState === 'fail') loadFullB();
+}
+function renderFullB(){
+  const box = $('ps-fullb');
+  if (!box) return;
+  if (!psFullB){
+    if (psFbState === 'loading' || psFbState === 'idle'){
+      box.innerHTML = '<h3>全量 B 搜索</h3><div class="skel"><i></i>全量 B 搜索加载中…（spread-full-b.json）</div>';
+      return;
+    }
+    box.innerHTML = '<h3>全量 B 搜索</h3><p class="ps-hint">spread-full-b.json 还没生成或线上未发布（不影响上方价差卡）。</p>' +
+      '<button type="button" class="ps-more" data-fb-retry="1">重新拉取 spread-full-b.json</button>';
+    return;
+  }
+  const j = psFullB, s = j.summary || {}, q = s.qtyInsufficient || {}, qp = q.amongPositive || {};
+  const list = psFbSort === 'rate' ? (j.topByRate || [])
+    : (psFbSort === 'qty' ? (j.topByMaxQty || []) : (j.topByTotal || []));
+  const cmp = s.comparison || {};
+  const pill = (label, val) => '<span class="ps-pill">' + label + ' <b>' + val + '</b></span>';
+  const tab = (k, label) => '<button type="button" data-fb-sort="' + k + '"' +
+    (psFbSort === k ? ' class="on"' : '') + '>' + label + '</button>';
+  let h = '<h3>全量 B 搜索 <span class="ps-live">22,248 品</span></h3>';
+  h += '<div class="fb-sum">' +
+    pill('全量市场', fmtNum(s.universe, 0)) +
+    pill('有求购价', fmtNum(s.withBid, 0)) +
+    pill('可用', fmtNum(s.usableBid, 0)) +
+    '<span class="ps-pill good">净收益&gt;0 <b>' + fmtNum(s.positive, 0) + '</b> 品</span>' +
+    pill('旧现实 B 榜（松门槛）', cmp.oldRealBList == null ? '—' : cmp.oldRealBList) +
+    pill('两边量都≥5', fmtNum(s.positiveQtyEnough, 0) + ' 品') +
+    pill('量能不足（任一&lt;5）', fmtNum(qp.either, 0) + ' 品') +
+    pill('Steam在售&lt;5 / 悠悠求购&lt;5', fmtNum(qp.steamLt5, 0) + ' / ' + fmtNum(qp.yyypBidLt5, 0)) +
+    pill('正收益中位净收益率', s.medianNetRatePositive == null ? '—' : psPct(s.medianNetRatePositive)) +
+    pill('折价率', Math.round(((j.params && j.params.discount) || 0.88) * 100) + '%') +
+    '</div>';
+  h += '<div class="ps-seg" style="margin:0 0 8px">' +
+    tab('total', '按总可赚') + tab('rate', '按单件净收益率') + tab('qty', '按可成交量') + '</div>';
+  h += '<div class="ps-scroll"><table class="ps-tbl fb-tbl"><thead><tr>' +
+    '<th>#</th><th>品名（Steam在售 / 悠悠求购）</th><th>Steam<br>在售量</th><th>悠悠<br>求购量</th>' +
+    '<th>可成<br>交量</th><th>单件<br>净赚</th><th>总可赚</th><th>净<br>收益率</th></tr></thead><tbody>';
+  for (let i = 0; i < list.length; i++){
+    const x = list[i];
+    h += '<tr>' +
+      '<td>' + (i + 1) + '</td>' +
+      '<td>' + esc(String(x.name || '—')) +
+        (x.qtyWarn ? '<span class="fb-flag" title="' + esc(String(x.qtyWarn)) + '">量能不足</span>' : '') +
+        psVerifyBadge(x.bidVerify) +
+        '<span class="fb-sub">Steam在售 ' + money(x.steamAsk) + ' · 悠悠求购 ' + money(x.yyypBid) +
+          ' · 折价 ' + Math.round((x.discount || 0.88) * 100) + '%</span></td>' +
+      '<td>' + fmtNum(x.steamQty, 0) + '</td>' +
+      '<td>' + fmtNum(x.yyypBidQty, 0) + '</td>' +
+      '<td>' + fmtNum(x.maxQty, 0) + '</td>' +
+      '<td>' + money(x.unitProfit, true) + '</td>' +
+      '<td class="pos">' + money(x.totalProfit) + '</td>' +
+      '<td class="' + (x.netRate > 0 ? 'pos' : 'neg') + '">' + psPct(x.netRate) + '</td>' +
+      '</tr>';
+  }
+  h += '</tbody></table></div>';
+  h += '<p class="ps-hint" style="margin-top:6px"><b>口径：</b>成本 = Steam在售 × 余额折价率；收入 = 悠悠求购 × (1−1.00%)；' +
+    '单件净赚 = 收入 − 成本；可成交量 = min(Steam在售量, 悠悠求购量)；总可赚 = 可成交量 × 单件净赚。' +
+    '★ 总可赚是【按当前最优一口价全额成交】的算术上界，不是稳赚；未扣 7 天交易冷却、成交概率、价格波动、滑点、平台风控。' +
+    '量能不足的品仍按算术值展示，但可能买不到/卖不掉。</p>';
+  h += '<p class="ps-hint">数据时间 ' + esc(String(j.atText || '—')) + ' · 全量名单 = market.json ' + fmtNum(s.universe, 0) +
+    ' 品 · 求购价 = rank-buy-full（全站 53 页，未编造）· 复核 = A/B 榜前 10 + 复核品 + 本榜前 10（单品接口）。' +
+    (cmp.oldRealBList != null ? ' 对比：旧现实口径 B 榜（松门槛两平台在售≥50）当前 ' + cmp.oldRealBList + ' 个。' : '') + '</p>';
+  box.innerHTML = h;
 }
 
 function psFilters(){
@@ -12178,6 +12329,7 @@ function psRealDetailHTML(p, r){
     'ask 时间：' + (p.askAt ? esc(new Date(p.askAt).toLocaleString('zh-CN')) : '—') + '<br>' +
     'bid 时间：' + (tgt ? esc(tgt.atText || '—') : '—') + '<br>' +
     'Steam/悠悠 在售比值 <b>' + ratio.toFixed(3) + '</b>' +
+    (p.bidVerify ? '<br>求购价复核：' + psVerifyNote(p.bidVerify) : '') +
     '</div></div>';
   h += '<div class="ps-math">' + (isA
     ? '★ 现实口径 A：成本 = 悠悠在售 ' + money(yy.price) + '；收入 = Steam求购 ' + money(sb ? sb.price : NaN) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(r.income) + '；净收益 = ' + psPct(r.rate) + '。直接砸 Steam 求购单，几秒成交（以当时有买盘为限）。'
@@ -12215,6 +12367,7 @@ function psDetailHTML(p, r){
       ? '净收益（余额面值）<b class="pos">' + psPct(r.rate) + '</b>；折现金额 <b>' + psPct(r.cash) + '</b><br>'
       : '净收益（人民币）<b class="pos">' + psPct(r.rate) + '</b>；余额面值 <b>' + psPct(r.face) + '</b><br>') +
     '单件净赚 <b>' + money(r.unitProfit, true) + '</b>' + (isA ? '（Steam 余额）' : '（人民币）') +
+    (p.bidVerify ? '<br>求购价复核：' + psVerifyNote(p.bidVerify) : '') +
     '</div></div>';
   h += '<div class="ps-math">' + (isA
     ? '公式：成本 = 悠悠 ' + money(yy.price) + '；收入 = Steam ' + money(st.price) + ' × (1 − ' + psFeePct(fees.s) + ') = ' + money(st.price * (1 - fees.s)) + '（Steam 余额面值）；净收益 = 收入 ÷ 成本 − 1 = ' + psPct(r.rate) + '。折现 = 收入 × ' + dPct + ' = ' + money(st.price * (1 - fees.s) * psDisc) + '。'
@@ -12312,6 +12465,9 @@ function psFocusHTML(){
       ' · <span class="' + (rB.rate > 0 ? 'fpos' : 'fneg') + '">挂单B(' + Math.round(psDisc * 100) + '%) ' + psPct(rB.rate) + '</span>' +
       ' · <span class="' + (realA > 0 ? 'fpos' : 'fneg') + '">现实A ' + (realA == null ? '—' : psPct(realA)) + '</span>' +
       ' · <span class="' + (realB > 0 ? 'fpos' : 'fneg') + '">现实B(' + Math.round(psDisc * 100) + '%) ' + (realB == null ? '—' : psPct(realB)) + '</span>' +
+      ((f.bidVerifySteam || f.bidVerifyYyyp)
+        ? (' · 复核 Steam ' + (psVerifyBadge(f.bidVerifySteam) || '—') + ' / 悠悠 ' + (psVerifyBadge(f.bidVerifyYyyp) || '—'))
+        : '') +
       '<em>' + esc(why.join('；')) + '</em></div>';
   }
   return h;
@@ -12417,7 +12573,7 @@ function renderPlatformSpread(){
     const c2 = realMode ? (targetBid ? targetBid.price : NaN) : p.steam.price;
     h += '<div class="ps-row" role="button" tabindex="0" data-key="' + esc(key) + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
       '<div class="rk">' + (i + 1) + '</div>' +
-      '<div class="nm">' + esc(String(p.name || '—')) +
+      '<div class="nm">' + esc(String(p.name || '—')) + psVerifyBadge(p.bidVerify) +
         '<span class="ps-px">' + (realMode
           ? ('成本 ' + money(c1) + ' · 收入 ' + money(c2) + ' · 净赚 ' + money(r.unitProfit, true) + ' · 买盘 ' + (targetBid ? targetBid.qty : '—'))
           : ('悠 ' + money(p.yyyp.price) + ' · S ' + money(p.steam.price) + ' · 净赚 ' + money(r.unitProfit, true))) + '</span></div>' +
