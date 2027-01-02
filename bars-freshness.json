@@ -1,7 +1,7 @@
 {
  "v": 2,
- "at": 1798822146991,
- "atText": "2027/1/2 00:49:06",
+ "at": 1798846331656,
+ "atText": "2027/1/2 07:32:11",
  "script": "build_bars_freshness.cjs",
  "purpose": "S5 时效闸门：把「结论基于哪一天的日线 / 数据实际截止到哪天」写成显式文件，落后或口径有差异时页面告警 + watchdog 检查",
  "spec": {
@@ -13,39 +13,31 @@
   "note": "lagDays 含源端固有滞后；extraLagDays = lagDays − sourceLagDays，才是我们自己漏跑的天数。★ 2026-10-20 实测：官方日线 timestamp 全在 16:00Z（= UTC+8 次日 00:00），项目标签 L 真正代表 UTC+8 交易日 L+1，所以真实滞后 = 1 天。★ 2026-11-17：level 只按 extraLagDays 分级；自建 vs 官方差异超门槛走 conflict 段，不再把 level 降级"
  },
  "bars": {
-  "latest": "2026-12-29",
-  "gidsAtLatest": 264,
+  "latest": "2026-12-31",
+  "gidsAtLatest": 1658,
   "gids": 1658,
   "noSeries": 0,
   "tailDist": [
    {
-    "date": "2026-12-27",
-    "gids": 1267
-   },
-   {
-    "date": "2026-12-29",
-    "gids": 264
-   },
-   {
-    "date": "2026-12-28",
-    "gids": 127
+    "date": "2026-12-31",
+    "gids": 1658
    }
   ],
   "byKey": {
    "p": {
-    "date": "2026-12-29",
-    "gids": 264,
-    "trueDay": "2026-12-30"
+    "date": "2026-12-31",
+    "gids": 1658,
+    "trueDay": "2027-01-01"
    },
    "n": {
-    "date": "2026-12-29",
-    "gids": 264,
-    "trueDay": "2026-12-30"
+    "date": "2026-12-31",
+    "gids": 1658,
+    "trueDay": "2027-01-01"
    },
    "b": {
-    "date": "2026-12-27",
-    "gids": 152,
-    "trueDay": "2026-12-28"
+    "date": "2026-12-31",
+    "gids": 428,
+    "trueDay": "2027-01-01"
    },
    "bp": {
     "date": "2026-11-15",
@@ -53,7 +45,7 @@
     "trueDay": "2026-11-16"
    }
   },
-  "latestTrueDay": "2026-12-30",
+  "latestTrueDay": "2027-01-01",
   "source": "csqaq 官方日线（_harvest，只读，一个字节都没动）"
  },
  "rt": {
@@ -647,14 +639,6 @@
   },
   "points": 11803,
   "appendedDays": [
-   {
-    "trueDay": "2026-12-31",
-    "label": "2026-12-30"
-   },
-   {
-    "trueDay": "2027-01-01",
-    "label": "2026-12-31"
-   },
    {
     "trueDay": "2027-01-02",
     "label": "2027-01-01"
@@ -1408,7 +1392,7 @@
    "2027-01-02"
   ],
   "coversLatest": true,
-  "coversDays": 3
+  "coversDays": 1
  },
  "effective": {
   "latestLabel": "2027-01-01",
@@ -1417,7 +1401,7 @@
  },
  "live": {
   "date": "2027-01-01",
-  "atText": "2027/1/2 00:41:54",
+  "atText": "2027/1/2 07:29:51",
   "n": 2110
  },
  "lagDays": 0,
@@ -1456,7 +1440,7 @@
    "asOf": "2027-01-01",
    "via": "asOfSeries",
    "asOfDate": "2027-01-01",
-   "generatedAt": "2027/1/2 00:41:24",
+   "generatedAt": "2027/1/2 07:29:21",
    "basedOnBars": "2027-01-01",
    "staleVsBars": false
   },
@@ -1467,7 +1451,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:45:45",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1477,7 +1461,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:45:10",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1487,7 +1471,7 @@
    "via": "atText",
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:42:26",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1497,7 +1481,7 @@
    "via": "atText",
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:37:41",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1507,7 +1491,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:33:05",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1527,7 +1511,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": null,
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1537,7 +1521,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:35:02",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   },
   {
@@ -1547,7 +1531,7 @@
    "via": null,
    "asOfDate": null,
    "generatedAt": "2027/1/2 00:44:45",
-   "basedOnBars": "2026-12-29",
+   "basedOnBars": "2026-12-31",
    "staleVsBars": null
   }
  ],
@@ -1592,7 +1576,7 @@
   ],
   "atText": "2027/1/2 00:32:30"
  },
- "message": "官方日线标签 2026-12-29（= UTC+8 交易日 2026-12-30） → 生效最新 2027-01-01 = UTC+8 交易日 2027-01-02；自建日线覆盖 82 天（已补到 2027-01-02，追加 3 天）；⚠️ 自建日线与官方差异台账 level=bad（58 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
+ "message": "官方日线标签 2026-12-31（= UTC+8 交易日 2027-01-01） → 生效最新 2027-01-01 = UTC+8 交易日 2027-01-02；自建日线覆盖 82 天（已补到 2027-01-02，追加 1 天）；⚠️ 自建日线与官方差异台账 level=bad（58 个品 >5%，这是口径/数据质量维度，不影响时效判定）（见下方红字）",
  "conflictText": "⚠️ 自建日线与 csqaq 官方有 58 个品差异 >5%，请确认口径",
  "alarm": {
   "level": "bad",
